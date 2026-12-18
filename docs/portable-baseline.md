@@ -37,7 +37,7 @@ Maven started with an empty worktree-local dependency cache. The local run reuse
 
 The [archived manifest](portable-baseline-2026-12-03.json) records the earlier 2.5.1 experiment and its contemporary CI comparison.
 
-The unmodified Guice probes and the patched Guice probes exercise different compiler paths. The [CI run at the same source revision](https://github.com/GuicedEE/guicedee-wasi-experiment/actions/runs/44818891217) ran all eleven jobs in its legacy matrix. Its six passing jobs were `jvm`, `baseline`, `c-baseline`, `c-runtime`, `c-reflection` and `c-concurrency`.
+The unmodified Guice probes and the patched Guice probes exercise different compiler paths. The [CI run at the same source revision](https://github.com/GuicedEE/WebAssembly/actions/runs/44818891217) ran all eleven jobs in its legacy matrix. Its six passing jobs were `jvm`, `baseline`, `c-baseline`, `c-runtime`, `c-reflection` and `c-concurrency`.
 
 | CI probe | Where it stopped | Lines in missing-API report |
 | --- | --- | ---: |
@@ -46,7 +46,7 @@ The unmodified Guice probes and the patched Guice probes exercise different comp
 | `c-guice-compat` | Reflection profile, Java to C | 27 |
 | `c-guice-classlib` | Reflection and class library profiles, Java to C | 11 |
 
-All five failures precede Wasmtime execution. The standalone metadata and scope probes add the compiler backport and metadata required for real constructor injection. The experiment's CI uploads each failing probe's diagnostics alongside the successful artifacts. Retrieve the exact bundle with `gh run download 44818891217 -R GuicedEE/guicedee-wasi-experiment -D target/upstream-ci`.
+All five failures precede Wasmtime execution. The standalone metadata and scope probes add the compiler backport and metadata required for real constructor injection. The WebAssembly CI workflow uploads each failing probe's diagnostics alongside the successful artifacts. Retrieve the exact bundle with `gh run download 44818891217 -R GuicedEE/WebAssembly -D target/upstream-ci`.
 
 ## Unpublished prototype handoff
 

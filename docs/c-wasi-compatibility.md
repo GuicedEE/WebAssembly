@@ -1,4 +1,4 @@
-# C-to-WASI compatibility experiment
+# C-to-WASI compatibility history
 
 This records the initial C-route milestone. See the later [class-library continuation](classlib-compatibility.md)
 for queue, atomic-array and restricted-lock support, and the current Guice diagnostic count.
@@ -23,7 +23,7 @@ These diagnostic counts are observations from one graph, not a completeness perc
 No Guice Wasm execution, HTTP component or full GuicedEE bootstrap passed in this experiment.
 Machine-readable snapshots and missing-API lists are in [c-evidence](c-evidence/).
 
-[GitHub Actions run 43737015632](https://github.com/GuicedEE/guicedee-wasi-experiment/actions/runs/43737015632)
+[GitHub Actions run 43737015632](https://github.com/GuicedEE/WebAssembly/actions/runs/43737015632)
 confirmed every result above on Ubuntu 24.04 at source commit `8bafcb8d389b2be5d406245c5bcafd664d796185`.
 All five JVM tests passed with zero failures or skips. All four Java/WASI baseline, runtime and reflection jobs
 passed execution in Wasmtime. The four Guice jobs failed at compilation, with 38 diagnostics on each original
@@ -35,8 +35,8 @@ are not byte-identical across the Windows and Linux builds. Logs, generated C an
 
 [TeaVM 0.14](https://teavm.org/docs/release-notes/0.14.0.html) introduced generic reflection while removing the old WASI backend.
 [TeaVM 0.16](https://teavm.org/docs/release-notes/0.16.0.html) brought reflective construction and invocation to its C backend.
-The experiment therefore uses Java 25 bytecode → TeaVM C → wasi-sdk clang → Wasmtime, with no JavaScript host.
-This is a local experimental port, not an upstream-supported TeaVM WASI target.
+The standalone build therefore uses Java 25 bytecode → TeaVM C → wasi-sdk clang → Wasmtime, with no JavaScript host.
+GuicedEE maintains this compiler route separately from upstream TeaVM.
 
 ## Platform adapters implemented
 

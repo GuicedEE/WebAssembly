@@ -17,7 +17,7 @@ The Guice compiler now resolves the queue, atomic array and inherited Guava lock
 has **not** passed. A lower diagnostic count is not a compatibility percentage; resolving one dependency can expose
 additional missing APIs or runtime failures. Snapshots are in [classlib-evidence](classlib-evidence/).
 
-[GitHub Actions run 43738224885](https://github.com/GuicedEE/guicedee-wasi-experiment/actions/runs/43738224885)
+[GitHub Actions run 43738224885](https://github.com/GuicedEE/WebAssembly/actions/runs/43738224885)
 confirmed these results on Ubuntu 24.04 at source commit `8887af8c12351e2fada790551aae411627b2f49e`.
 The JVM suite passed all six tests with zero failures/errors/skips. The original baseline and all four C-route
 runtime/reflection/concurrency probes passed. All five Guice compilation jobs remained red, including the 28-to-17

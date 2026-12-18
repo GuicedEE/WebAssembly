@@ -1,4 +1,4 @@
-# Java 25 browser Wasm fixture
+# GuicedEE WebAssembly browser example
 
 TeaVM 0.16.0 compiles the Java entry point and its exported `twice(int)` method to a Wasm GC module. Its matching loader runs in the page. A static loopback server supplies files on an ephemeral port. The page calls Java with 21 and the test calls the same export with 13, checks the actual WebAssembly instance, and observes the console marker from Java. A missing binary (404) and an invalid binary (200) each produce a visible failure and no guest instance.
 

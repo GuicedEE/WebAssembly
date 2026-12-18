@@ -1,6 +1,10 @@
-# GuicedEE WASI experiment
+# GuicedEE WebAssembly
 
-Java 25 fixtures for Guiced browser WebAssembly and standalone WASI. The [Guiced 2.7.0-SNAPSHOT support matrix](docs/browser-candidate-2.7.0-snapshot.md) lists the qualified browser components, standalone Guice probes, JVM comparisons, hosted hashes and reproduction commands.
+WebAssembly is a core GuicedEE capability. Run Java in a browser with Wasm GC or build a standalone WASI command for Wasmtime. This repository maintains the runtime, compiler integrations, examples and compatibility checks.
+
+**[Start with the step-by-step examples](https://github.com/GuicedEE/Examples/tree/master/WebAssembly)** · [Browser build](browser/README.md) · [Standalone setup](#reproduce) · [Support matrix](docs/browser-candidate-2.7.0-snapshot.md)
+
+The matrix records the exact 2.7 snapshot dependencies, browser versions, tested operations and build hashes. Use it to check which features apply to each host.
 
 **Current result.** The TeaVM 0.16 C → wasi-sdk route runs the real Guice
 constructor, provider, singleton, scope and registered method-interception probes in Wasmtime with Guiced **2.7.0-SNAPSHOT**. Two separate WASI HTTP components
@@ -10,7 +14,7 @@ A separate [inbound JSON reactor](docs/inbound-json-proof.md) exercises one
 bounded Guice-injected route behind WASI HTTP.
 
 The [class-library continuation](docs/classlib-compatibility.md),
-[C/WASI experiment](docs/c-wasi-compatibility.md), and
+[C/WASI compatibility history](docs/c-wasi-compatibility.md), and
 [original baseline](docs/results-2026-11-15.md) record the earlier gates.
 The [Native Image assessment](docs/native-image-route.md) covers the executable,
 Web Image, and LLVM-intermediate alternatives.
