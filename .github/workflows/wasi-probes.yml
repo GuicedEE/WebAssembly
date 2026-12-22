@@ -7,10 +7,11 @@ permissions:
 jobs:
   probe:
     name: ${{ matrix.probe }}
-    runs-on: ubuntu-24.04
+    runs-on: ${{ vars.GUICED_CI_RUNNER || 'ubuntu-24.04' }}
     timeout-minutes: 20
     strategy:
       fail-fast: false
+      max-parallel: 2
       matrix:
         probe: [jvm, c-http, c-jackson, c-jackson-stock, c-typed-http, c-numeric, c-numeric-stock, c-typed-compiler, c-typed-compiler-legacy, baseline, guice-minimal, guice, c-baseline, c-runtime, c-reflection, c-guice-minimal, c-guice-compat, c-concurrency, c-guice-classlib, c-parking, c-future, c-future-patched, c-metadata, c-annotations, c-keyset, c-guice-metadata, c-coroutine, c-coroutine-patched, c-properties, c-guice-scopes, c-monitor, c-monitor-legacy, c-fiber-failure, c-fiber-failure-legacy]
     steps:
@@ -18,7 +19,7 @@ jobs:
       - uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
         with:
           distribution: temurin
-          java-version: '25.0.5+8'
+          java-version: '25.0.5'
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: '3.13'
