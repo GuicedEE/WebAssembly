@@ -1,0 +1,1253 @@
+{
+  "status": "PASS",
+  "wasm": "780a98ce8f68324e0f295961ff9456084a036730526c1792bc5953f0f20b6ccf",
+  "scopes": "a1a3b6dddf2d64724423e78fae7693898aaecc3e61f4d4f30f974102ac98e4fa",
+  "loader": "4fa1e0e0d686cc6e0a0d111e606cb876f7168bd695d9e3d639e7d5684453089b",
+  "browsers": [
+    {
+      "engine": "chromium",
+      "version": "159.0.8154.6",
+      "cases": [
+        {
+          "name": "valid",
+          "status": "Result 42",
+          "guest": {
+            "instantiated": true,
+            "value": 26
+          },
+          "responses": [
+            {
+              "path": "/",
+              "status": 200
+            },
+            {
+              "path": "/fixture.wasm-runtime.js",
+              "status": 200
+            },
+            {
+              "path": "/host.js",
+              "status": 200
+            },
+            {
+              "path": "/serial.js",
+              "status": 200
+            },
+            {
+              "path": "/fixture.wasm",
+              "status": 200
+            }
+          ],
+          "console": [
+            "GUICED_BROWSER_READY",
+            "Failed to load resource: the server responded with a status of 404 (Not Found)"
+          ]
+        },
+        {
+          "name": "missing",
+          "status": "Module load failed",
+          "guest": {
+            "instantiated": false,
+            "value": null
+          },
+          "responses": [
+            {
+              "path": "/",
+              "status": 200
+            },
+            {
+              "path": "/fixture.wasm-runtime.js",
+              "status": 200
+            },
+            {
+              "path": "/host.js",
+              "status": 200
+            },
+            {
+              "path": "/serial.js",
+              "status": 200
+            },
+            {
+              "path": "/missing.wasm",
+              "status": 404
+            }
+          ],
+          "console": [
+            "Failed to load resource: the server responded with a status of 404 (Not Found)"
+          ]
+        },
+        {
+          "name": "invalid",
+          "status": "Module load failed",
+          "guest": {
+            "instantiated": false,
+            "value": null
+          },
+          "responses": [
+            {
+              "path": "/",
+              "status": 200
+            },
+            {
+              "path": "/fixture.wasm-runtime.js",
+              "status": 200
+            },
+            {
+              "path": "/host.js",
+              "status": 200
+            },
+            {
+              "path": "/serial.js",
+              "status": 200
+            },
+            {
+              "path": "/invalid.wasm",
+              "status": 200
+            }
+          ],
+          "console": []
+        },
+        {
+          "name": "missing-import",
+          "status": "Module load failed",
+          "guest": {
+            "instantiated": false,
+            "value": null
+          },
+          "responses": [
+            {
+              "path": "/",
+              "status": 200
+            },
+            {
+              "path": "/fixture.wasm-runtime.js",
+              "status": 200
+            },
+            {
+              "path": "/host.js",
+              "status": 200
+            },
+            {
+              "path": "/serial.js",
+              "status": 200
+            },
+            {
+              "path": "/fixture.wasm",
+              "status": 200
+            }
+          ],
+          "console": []
+        }
+      ],
+      "host": {
+        "dom": 7,
+        "text": "7",
+        "fetch": 37,
+        "denied": -2,
+        "echo": 23,
+        "worker": 14,
+        "unsupported": -1,
+        "stale": -1,
+        "socketLifecycle": {
+          "failed": "socket closed 1011",
+          "bytes": [
+            1,
+            27,
+            255
+          ],
+          "closed": 1000
+        },
+        "resilience": [
+          {
+            "state": "recovered",
+            "attempt": 2
+          },
+          {
+            "state": "HTTP 503",
+            "attempt": 3
+          },
+          {
+            "state": "HTTP 400",
+            "attempt": 1
+          },
+          {
+            "state": "timeout",
+            "attempt": 1
+          },
+          {
+            "state": "cancelled",
+            "attempt": 1
+          }
+        ],
+        "checkpoints": [
+          "BROWSER_GUICE_PROVIDERS_SINGLETON_OK",
+          "BROWSER_GUICE_SCOPE_LIFECYCLE_OK",
+          "BROWSER_GUICE_PROVISION_FAILURES_OK",
+          "BROWSER_GUICE_CLEANUP_RECOVERY_OK"
+        ],
+        "scopesInstantiated": true,
+        "components": {
+          "events": [
+            "callback-13",
+            "timer-42"
+          ],
+          "delay": 5,
+          "xml": [
+            "<item>tea &amp; Ω</item>",
+            "invalid XML",
+            "invalid XML",
+            "invalid XML",
+            "invalid XML",
+            "<item>again</item>"
+          ],
+          "configuration": [
+            2,
+            "/health/ready",
+            4,
+            "/health/live",
+            2,
+            "unsupported route",
+            -1,
+            2
+          ],
+          "coroutine": [
+            "suspended",
+            "resumed:42,cleanup,complete",
+            "suspended",
+            "cancelled,cleanup,failed",
+            "idle"
+          ],
+          "cdi": "created,started,reused,destroyed,released",
+          "lifecycle": "client lifecycle ok",
+          "baud": 9600,
+          "invalidBaud": -1,
+          "serialAvailable": true,
+          "json": {
+            "single": "{\"name\":\"tea \\\"leaf\\\" Ω\",\"enabled\":true}",
+            "list": "[{\"name\":\"tea \\\"leaf\\\" Ω\",\"enabled\":true},{\"name\":\"line\\nbreak\",\"enabled\":false}]",
+            "malformed": "invalid JSON",
+            "wrongType": "invalid JSON",
+            "invalidMember": "invalid JSON",
+            "recovered": "{\"name\":\"tea \\\"leaf\\\" Ω\",\"enabled\":true}",
+            "empty": "[]"
+          },
+          "grantedPorts": 0,
+          "restrictedEnumeration": -4,
+          "chooserWithoutActivation": "SecurityError",
+          "unavailable": -1
+        },
+        "metadata": {
+          "registered": "metadata ok",
+          "missing": "class unavailable"
+        },
+        "cancelled": -3,
+        "active": 0,
+        "wire": [
+          {
+            "path": "/ft-recover",
+            "credentials": false
+          },
+          {
+            "path": "/ft-recover",
+            "credentials": false
+          },
+          {
+            "path": "/ft-exhaust",
+            "credentials": false
+          },
+          {
+            "path": "/ft-exhaust",
+            "credentials": false
+          },
+          {
+            "path": "/ft-exhaust",
+            "credentials": false
+          },
+          {
+            "path": "/ft-400",
+            "credentials": false
+          },
+          {
+            "path": "/ft-timeout",
+            "credentials": false
+          },
+          {
+            "path": "/ft-cancel",
+            "credentials": false
+          },
+          {
+            "path": "/allowed",
+            "credentials": false
+          },
+          {
+            "path": "/denied",
+            "credentials": false
+          },
+          {
+            "path": "/slow",
+            "credentials": false
+          }
+        ]
+      },
+      "backend": {
+        "instantiated": true,
+        "dom": 27,
+        "status": 200,
+        "item": "{\"name\":\"Ω\",\"enabled\":true}",
+        "workbook": [
+          200,
+          "Guiced/27",
+          422
+        ],
+        "badMedia": 415,
+        "malformed": "invalid JSON",
+        "missing": [
+          404,
+          "client error"
+        ],
+        "cancelled": true,
+        "services": {
+          "graphql": "{\"name\":\"browser Ω\",\"enabled\":true}",
+          "invalidVariables": true,
+          "identity": [
+            401,
+            "fixture reader",
+            [
+              "preferred_username"
+            ],
+            false
+          ],
+          "operation": "readiness",
+          "states": [
+            [
+              200,
+              "UP"
+            ],
+            [
+              503,
+              "DOWN"
+            ],
+            [
+              200,
+              "UP"
+            ]
+          ],
+          "diagnostics": [
+            "disabled",
+            0,
+            204,
+            404,
+            400,
+            1,
+            3
+          ],
+          "registry": [
+            "/catalog/inventory",
+            "/catalog/alternate",
+            "",
+            ""
+          ]
+        },
+        "rendering": {
+          "outputsCompared": 5,
+          "outputSha256": "91a049c9787bd5ed35403afa26057832e7e89756bb666f340f5b931487d4cdb7",
+          "wasiModule": "4da05fab17a894e45361d572d19adb4c9d3041d5772e57b1122664bb42ff59c7",
+          "legacy": {
+            "text": "Item",
+            "color": "rgba(0, 0, 0, 0)",
+            "radius": 6,
+            "opens": false
+          },
+          "bootstrap5": {
+            "text": "Tea & <leaf>",
+            "color": "rgb(13, 110, 253)",
+            "radius": 800,
+            "opensAndCloses": true
+          },
+          "angularSource": "82418f95770dc12ae4982cb1646df985ae2a8955e58dfb93914d4109ea9a1b1e",
+          "values": [
+            "1",
+            "2",
+            "4"
+          ]
+        },
+        "discovery": {
+          "entry": {
+            "path": "/catalog/inventory"
+          },
+          "item": {
+            "name": "inventory",
+            "enabled": true
+          },
+          "missing": 404,
+          "unavailable": 503,
+          "privateApi": 404,
+          "otherOriginDenied": true
+        },
+        "swagger": {
+          "document": "/openapi.json",
+          "request": "/health/ready",
+          "status": 200
+        },
+        "receipts": [
+          [
+            "/",
+            200
+          ],
+          [
+            "/fixture.wasm-runtime.js",
+            200
+          ],
+          [
+            "/host.js",
+            200
+          ],
+          [
+            "/serial.js",
+            200
+          ],
+          [
+            "/fixture.wasm",
+            200
+          ],
+          [
+            "/sample.xlsx",
+            200
+          ],
+          [
+            "/workbook",
+            200
+          ],
+          [
+            "/workbook",
+            422
+          ],
+          [
+            "/item",
+            200
+          ],
+          [
+            "/item",
+            415
+          ],
+          [
+            "/invalid-json",
+            200
+          ],
+          [
+            "/absent-item",
+            404
+          ],
+          [
+            "/graphql",
+            200
+          ],
+          [
+            "/graphql",
+            200
+          ],
+          [
+            "/identity",
+            401
+          ],
+          [
+            "/fixture/session",
+            204
+          ],
+          [
+            "/identity",
+            200
+          ],
+          [
+            "/openapi.json",
+            200
+          ],
+          [
+            "/readiness.js",
+            200
+          ],
+          [
+            "/fixture/readiness/up",
+            204
+          ],
+          [
+            "/health/ready",
+            200
+          ],
+          [
+            "/fixture/readiness/down",
+            204
+          ],
+          [
+            "/health/ready",
+            503
+          ],
+          [
+            "/fixture/readiness/up",
+            204
+          ],
+          [
+            "/health/ready",
+            200
+          ],
+          [
+            "/fixture/observation-count",
+            200
+          ],
+          [
+            "/fixture/observation-count",
+            200
+          ],
+          [
+            "/health/ready",
+            200
+          ],
+          [
+            "/observations",
+            204
+          ],
+          [
+            "/health/ready",
+            200
+          ],
+          [
+            "/unavailable-collector",
+            404
+          ],
+          [
+            "/observations",
+            400
+          ],
+          [
+            "/fixture/observation-count",
+            200
+          ],
+          [
+            "/bootstrap.css",
+            200
+          ],
+          [
+            "/bootstrap.js",
+            200
+          ],
+          [
+            "/angular/",
+            200
+          ],
+          [
+            "/fixture.wasm-runtime.js",
+            200
+          ],
+          [
+            "/angular/main.js",
+            200
+          ],
+          [
+            "/fixture.wasm",
+            200
+          ],
+          [
+            "/swagger/index.html",
+            200
+          ],
+          [
+            "/swagger/swagger-ui.css",
+            200
+          ],
+          [
+            "/swagger/index.css",
+            200
+          ],
+          [
+            "/swagger/swagger-initializer.js",
+            200
+          ],
+          [
+            "/swagger/swagger-ui-standalone-preset.js",
+            200
+          ],
+          [
+            "/swagger/swagger-ui-bundle.js",
+            200
+          ],
+          [
+            "/openapi.json",
+            200
+          ],
+          [
+            "/swagger/favicon-32x32.png",
+            200
+          ],
+          [
+            "/swagger/favicon-32x32.png",
+            200
+          ],
+          [
+            "/health/ready",
+            200
+          ],
+          [
+            "/discovery/inventory",
+            200
+          ],
+          [
+            "/catalog/inventory",
+            200
+          ],
+          [
+            "/discovery/missing",
+            404
+          ],
+          [
+            "/discovery/empty",
+            503
+          ],
+          [
+            "/v1/health/service/inventory",
+            404
+          ],
+          [
+            "/",
+            200
+          ],
+          [
+            "/fixture.wasm-runtime.js",
+            200
+          ],
+          [
+            "/host.js",
+            200
+          ],
+          [
+            "/serial.js",
+            200
+          ],
+          [
+            "/fixture.wasm",
+            200
+          ]
+        ]
+      }
+    },
+    {
+      "engine": "firefox",
+      "version": "159.0",
+      "cases": [
+        {
+          "name": "valid",
+          "status": "Result 42",
+          "guest": {
+            "instantiated": true,
+            "value": 26
+          },
+          "responses": [
+            {
+              "path": "/",
+              "status": 200
+            },
+            {
+              "path": "/fixture.wasm-runtime.js",
+              "status": 200
+            },
+            {
+              "path": "/host.js",
+              "status": 200
+            },
+            {
+              "path": "/serial.js",
+              "status": 200
+            },
+            {
+              "path": "/fixture.wasm",
+              "status": 200
+            }
+          ],
+          "console": [
+            "GUICED_BROWSER_READY"
+          ]
+        },
+        {
+          "name": "missing",
+          "status": "Module load failed",
+          "guest": {
+            "instantiated": false,
+            "value": null
+          },
+          "responses": [
+            {
+              "path": "/",
+              "status": 200
+            },
+            {
+              "path": "/fixture.wasm-runtime.js",
+              "status": 200
+            },
+            {
+              "path": "/host.js",
+              "status": 200
+            },
+            {
+              "path": "/serial.js",
+              "status": 200
+            },
+            {
+              "path": "/missing.wasm",
+              "status": 404
+            }
+          ],
+          "console": []
+        },
+        {
+          "name": "invalid",
+          "status": "Module load failed",
+          "guest": {
+            "instantiated": false,
+            "value": null
+          },
+          "responses": [
+            {
+              "path": "/",
+              "status": 200
+            },
+            {
+              "path": "/fixture.wasm-runtime.js",
+              "status": 200
+            },
+            {
+              "path": "/host.js",
+              "status": 200
+            },
+            {
+              "path": "/serial.js",
+              "status": 200
+            },
+            {
+              "path": "/invalid.wasm",
+              "status": 200
+            }
+          ],
+          "console": []
+        },
+        {
+          "name": "missing-import",
+          "status": "Module load failed",
+          "guest": {
+            "instantiated": false,
+            "value": null
+          },
+          "responses": [
+            {
+              "path": "/",
+              "status": 200
+            },
+            {
+              "path": "/fixture.wasm-runtime.js",
+              "status": 200
+            },
+            {
+              "path": "/host.js",
+              "status": 200
+            },
+            {
+              "path": "/serial.js",
+              "status": 200
+            },
+            {
+              "path": "/fixture.wasm",
+              "status": 200
+            }
+          ],
+          "console": []
+        }
+      ],
+      "host": {
+        "dom": 7,
+        "text": "7",
+        "fetch": 37,
+        "denied": -2,
+        "echo": 23,
+        "worker": 14,
+        "unsupported": -1,
+        "stale": -1,
+        "socketLifecycle": {
+          "failed": "socket closed 1011",
+          "bytes": [
+            1,
+            27,
+            255
+          ],
+          "closed": 1000
+        },
+        "resilience": [
+          {
+            "state": "recovered",
+            "attempt": 2
+          },
+          {
+            "state": "HTTP 503",
+            "attempt": 3
+          },
+          {
+            "state": "HTTP 400",
+            "attempt": 1
+          },
+          {
+            "state": "timeout",
+            "attempt": 1
+          },
+          {
+            "state": "cancelled",
+            "attempt": 1
+          }
+        ],
+        "checkpoints": [
+          "BROWSER_GUICE_PROVIDERS_SINGLETON_OK",
+          "BROWSER_GUICE_SCOPE_LIFECYCLE_OK",
+          "BROWSER_GUICE_PROVISION_FAILURES_OK",
+          "BROWSER_GUICE_CLEANUP_RECOVERY_OK"
+        ],
+        "scopesInstantiated": true,
+        "components": {
+          "events": [
+            "callback-13",
+            "timer-42"
+          ],
+          "delay": 5,
+          "xml": [
+            "<item>tea &amp; Ω</item>",
+            "invalid XML",
+            "invalid XML",
+            "invalid XML",
+            "invalid XML",
+            "<item>again</item>"
+          ],
+          "configuration": [
+            2,
+            "/health/ready",
+            4,
+            "/health/live",
+            2,
+            "unsupported route",
+            -1,
+            2
+          ],
+          "coroutine": [
+            "suspended",
+            "resumed:42,cleanup,complete",
+            "suspended",
+            "cancelled,cleanup,failed",
+            "idle"
+          ],
+          "cdi": "created,started,reused,destroyed,released",
+          "lifecycle": "client lifecycle ok",
+          "baud": 9600,
+          "invalidBaud": -1,
+          "serialAvailable": true,
+          "json": {
+            "single": "{\"name\":\"tea \\\"leaf\\\" Ω\",\"enabled\":true}",
+            "list": "[{\"name\":\"tea \\\"leaf\\\" Ω\",\"enabled\":true},{\"name\":\"line\\nbreak\",\"enabled\":false}]",
+            "malformed": "invalid JSON",
+            "wrongType": "invalid JSON",
+            "invalidMember": "invalid JSON",
+            "recovered": "{\"name\":\"tea \\\"leaf\\\" Ω\",\"enabled\":true}",
+            "empty": "[]"
+          },
+          "grantedPorts": 0,
+          "restrictedEnumeration": 0,
+          "chooserWithoutActivation": "SecurityError",
+          "unavailable": -1
+        },
+        "metadata": {
+          "registered": "metadata ok",
+          "missing": "class unavailable"
+        },
+        "cancelled": -3,
+        "active": 0,
+        "wire": [
+          {
+            "path": "/ft-recover",
+            "credentials": false
+          },
+          {
+            "path": "/ft-recover",
+            "credentials": false
+          },
+          {
+            "path": "/ft-exhaust",
+            "credentials": false
+          },
+          {
+            "path": "/ft-exhaust",
+            "credentials": false
+          },
+          {
+            "path": "/ft-exhaust",
+            "credentials": false
+          },
+          {
+            "path": "/ft-400",
+            "credentials": false
+          },
+          {
+            "path": "/ft-timeout",
+            "credentials": false
+          },
+          {
+            "path": "/ft-cancel",
+            "credentials": false
+          },
+          {
+            "path": "/allowed",
+            "credentials": false
+          },
+          {
+            "path": "/denied",
+            "credentials": false
+          },
+          {
+            "path": "/slow",
+            "credentials": false
+          }
+        ]
+      },
+      "backend": {
+        "instantiated": true,
+        "dom": 27,
+        "status": 200,
+        "item": "{\"name\":\"Ω\",\"enabled\":true}",
+        "workbook": [
+          200,
+          "Guiced/27",
+          422
+        ],
+        "badMedia": 415,
+        "malformed": "invalid JSON",
+        "missing": [
+          404,
+          "client error"
+        ],
+        "cancelled": true,
+        "services": {
+          "graphql": "{\"name\":\"browser Ω\",\"enabled\":true}",
+          "invalidVariables": true,
+          "identity": [
+            401,
+            "fixture reader",
+            [
+              "preferred_username"
+            ],
+            false
+          ],
+          "operation": "readiness",
+          "states": [
+            [
+              200,
+              "UP"
+            ],
+            [
+              503,
+              "DOWN"
+            ],
+            [
+              200,
+              "UP"
+            ]
+          ],
+          "diagnostics": [
+            "disabled",
+            0,
+            204,
+            404,
+            400,
+            1,
+            3
+          ],
+          "registry": [
+            "/catalog/inventory",
+            "/catalog/alternate",
+            "",
+            ""
+          ]
+        },
+        "rendering": {
+          "outputsCompared": 5,
+          "outputSha256": "91a049c9787bd5ed35403afa26057832e7e89756bb666f340f5b931487d4cdb7",
+          "wasiModule": "4da05fab17a894e45361d572d19adb4c9d3041d5772e57b1122664bb42ff59c7",
+          "legacy": {
+            "text": "Item",
+            "color": "rgba(0, 0, 0, 0)",
+            "radius": 6,
+            "opens": false
+          },
+          "bootstrap5": {
+            "text": "Tea & <leaf>",
+            "color": "rgb(13, 110, 253)",
+            "radius": 800,
+            "opensAndCloses": true
+          },
+          "angularSource": "82418f95770dc12ae4982cb1646df985ae2a8955e58dfb93914d4109ea9a1b1e",
+          "values": [
+            "1",
+            "2",
+            "4"
+          ]
+        },
+        "discovery": {
+          "entry": {
+            "path": "/catalog/inventory"
+          },
+          "item": {
+            "name": "inventory",
+            "enabled": true
+          },
+          "missing": 404,
+          "unavailable": 503,
+          "privateApi": 404,
+          "otherOriginDenied": true
+        },
+        "swagger": {
+          "document": "/openapi.json",
+          "request": "/health/ready",
+          "status": 200
+        },
+        "receipts": [
+          [
+            "/",
+            200
+          ],
+          [
+            "/fixture.wasm-runtime.js",
+            200
+          ],
+          [
+            "/host.js",
+            200
+          ],
+          [
+            "/serial.js",
+            200
+          ],
+          [
+            "/fixture.wasm",
+            200
+          ],
+          [
+            "/sample.xlsx",
+            200
+          ],
+          [
+            "/workbook",
+            200
+          ],
+          [
+            "/workbook",
+            422
+          ],
+          [
+            "/item",
+            200
+          ],
+          [
+            "/item",
+            415
+          ],
+          [
+            "/invalid-json",
+            200
+          ],
+          [
+            "/absent-item",
+            404
+          ],
+          [
+            "/graphql",
+            200
+          ],
+          [
+            "/graphql",
+            200
+          ],
+          [
+            "/identity",
+            401
+          ],
+          [
+            "/fixture/session",
+            204
+          ],
+          [
+            "/identity",
+            200
+          ],
+          [
+            "/openapi.json",
+            200
+          ],
+          [
+            "/readiness.js",
+            200
+          ],
+          [
+            "/fixture/readiness/up",
+            204
+          ],
+          [
+            "/health/ready",
+            200
+          ],
+          [
+            "/fixture/readiness/down",
+            204
+          ],
+          [
+            "/health/ready",
+            503
+          ],
+          [
+            "/fixture/readiness/up",
+            204
+          ],
+          [
+            "/health/ready",
+            200
+          ],
+          [
+            "/fixture/observation-count",
+            200
+          ],
+          [
+            "/fixture/observation-count",
+            200
+          ],
+          [
+            "/health/ready",
+            200
+          ],
+          [
+            "/observations",
+            204
+          ],
+          [
+            "/health/ready",
+            200
+          ],
+          [
+            "/unavailable-collector",
+            404
+          ],
+          [
+            "/observations",
+            400
+          ],
+          [
+            "/fixture/observation-count",
+            200
+          ],
+          [
+            "/bootstrap.css",
+            200
+          ],
+          [
+            "/bootstrap.js",
+            200
+          ],
+          [
+            "/angular/",
+            200
+          ],
+          [
+            "/fixture.wasm-runtime.js",
+            200
+          ],
+          [
+            "/angular/main.js",
+            200
+          ],
+          [
+            "/fixture.wasm",
+            200
+          ],
+          [
+            "/swagger/index.html",
+            200
+          ],
+          [
+            "/swagger/swagger-ui.css",
+            200
+          ],
+          [
+            "/swagger/index.css",
+            200
+          ],
+          [
+            "/swagger/swagger-ui-bundle.js",
+            200
+          ],
+          [
+            "/swagger/swagger-ui-standalone-preset.js",
+            200
+          ],
+          [
+            "/swagger/swagger-initializer.js",
+            200
+          ],
+          [
+            "/swagger/favicon-16x16.png",
+            200
+          ],
+          [
+            "/openapi.json",
+            200
+          ],
+          [
+            "/health/ready",
+            200
+          ],
+          [
+            "/discovery/inventory",
+            200
+          ],
+          [
+            "/catalog/inventory",
+            200
+          ],
+          [
+            "/discovery/missing",
+            404
+          ],
+          [
+            "/discovery/empty",
+            503
+          ],
+          [
+            "/v1/health/service/inventory",
+            404
+          ],
+          [
+            "/",
+            200
+          ],
+          [
+            "/fixture.wasm-runtime.js",
+            200
+          ],
+          [
+            "/host.js",
+            200
+          ],
+          [
+            "/serial.js",
+            200
+          ],
+          [
+            "/fixture.wasm",
+            200
+          ],
+          [
+            "/discovery/inventory",
+            403
+          ]
+        ]
+      }
+    }
+  ]
+}

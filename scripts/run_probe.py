@@ -8,13 +8,14 @@ import re
 from pathlib import Path
 import subprocess
 import sys
-import time
 import tempfile
+import time
 from wasmtime_tool import ROOT, install
 from wasi_sdk_tool import install as install_sdk
 from prepare_c import prepare
 
 PROBES = {
+    "c-inbound-json": ("InboundCalculation", None),
     "c-project-file": ("ProjectFileProbe", "WASI_PROJECT_FILE_OK directory read write escape-denied"),
     "c-array-gc": ("ArrayGcProbe", "WASI_ARRAY_GC_OK long double signed-zero subnormal decimal-tables twelve-collections"),
     "c-array-gc-legacy": ("ArrayGcProbe", "WASI_ARRAY_GC_OK long double signed-zero subnormal decimal-tables twelve-collections"),
@@ -48,22 +49,71 @@ PROBES = {
     "c-future-patched": ("FutureProbe", "WASI_FUTURE_OK completion listeners failure cancellation delegation timeout multi-waiter interruption permits"),
     "c-future": ("FutureProbe", "WASI_FUTURE_OK completion listeners failure cancellation delegation timeout multi-waiter interruption permits"),
     "c-concurrency": ("ConcurrencyProbe", "WASI_CONCURRENCY_OK queue identity-cas update-retry lock-owner cooperative-thread"),
-    "c-guice-classlib": ("GuiceMinimalProbe", "WASI_GUICE_MINIMAL_OK constructor"),
+    "c-guice-classlib": ("GuiceMinimalProbe$WithClassLibrary", "WASI_GUICE_MINIMAL_OK constructor"),
     "c-baseline": ("BaselineProbe", "WASI_BASELINE_OK sum=42 exception=caught"),
     "c-runtime": ("RuntimeProbe", "WASI_RUNTIME_OK heap-gc array-clone timer"),
     "c-reflection": ("ReflectionProbe", "WASI_REFLECTION_OK constructor annotation generic-field method"),
     "c-guice-minimal": ("GuiceMinimalProbe", "WASI_GUICE_MINIMAL_OK constructor"),
-    "c-guice-compat": ("GuiceMinimalProbe", "WASI_GUICE_MINIMAL_OK constructor"),
+    "c-guice-compat": ("GuiceMinimalProbe$WithReflection", "WASI_GUICE_MINIMAL_OK constructor"),
     "guice-minimal": ("GuiceMinimalProbe", "WASI_GUICE_MINIMAL_OK constructor"),
     "baseline": ("BaselineProbe", "WASI_BASELINE_OK sum=42 exception=caught"),
     "guice": ("GuiceProbe", "WASI_GUICE_OK constructor provider singleton scope interceptor"),
 }
 
 
+def verify_guice_inputs(classpath):
+    """Check the jars actually supplied to the host or guest compiler against the portable baseline."""
+    pins = json.loads((ROOT / "docs/portable-baseline-2.7.0-snapshot.json").read_text())
+    files = {Path(entry).resolve() for entry in classpath.split(os.pathsep)}
+    for relative, expected in pins["inputs"].items():
+        pinned = ROOT / ".cache/m2" / relative
+        # Maven may present the timestamped download under its SNAPSHOT filename.
+        alias = pinned.with_name(f"{pinned.parent.parent.name}-{pinned.parent.name}.jar")
+        selected = files.intersection({pinned, alias})
+        if len(selected) != 1 or hashlib.sha256(selected.pop().read_bytes()).hexdigest() != expected:
+            raise RuntimeError(f"Unexpected Guiced input for {relative}")
+    return pins["inputs"]
+
+
+def prepare_enhancer(step, maven):
+    """Run Guice's enhancer emitter on the build JVM, and install only its guest output."""
+    def checked(name, command):
+        code, _ = step(name, command)
+        if code:
+            raise RuntimeError(f"{name} failed")
+
+    with tempfile.TemporaryDirectory(dir=ROOT / "target", prefix="aot-") as directory:
+        tools = Path(directory)
+        guest = tools / "guest"
+        guest.mkdir()
+        cp_file = tools / "classpath.txt"
+        checked("resolve-enhancer-inputs", [*maven, "compile",
+                "org.apache.maven.plugins:maven-dependency-plugin:3.11.0:build-classpath",
+                "-DincludeScope=runtime", f"-Dmdep.outputFile={cp_file}"])
+        dependencies = cp_file.read_text().strip()
+        verify_guice_inputs(dependencies)
+        classpath = os.pathsep.join([str(ROOT / "target/classes"), dependencies])
+        checked("compile-enhancer-tool", ["javac", "-cp", classpath, "-d", tools,
+                "scripts/aot/PrepareServiceEnhancer.java"])
+        source = tools / "PreparedCalls.java"
+        checked("generate-enhancer", ["java", "-cp", str(tools) + os.pathsep + classpath,
+                "com.google.inject.internal.aop.PrepareServiceEnhancer", guest, source])
+        checked("compile-enhancer-registration", ["javac", "-cp", str(guest) + os.pathsep + classpath,
+                "-d", guest, source, "scripts/aot/PreparedServiceBuilder.java"])
+        jar = tools / "enhancer.jar"
+        checked("package-enhancer", ["jar", "--create", "--file", jar, "-C", guest, "."])
+        checked("install-enhancer", [*maven, "org.apache.maven.plugins:maven-install-plugin:3.1.4:install-file",
+                f"-Dfile={jar}", "-DgroupId=com.guicedee.experimental", "-DartifactId=wasi-service-enhancer",
+                "-Dversion=0.1.0-SNAPSHOT", "-Dpackaging=jar", "-DgeneratePom=true"])
+
+
 def run(probe, compiler_revision=None):
     if compiler_revision is not None and probe not in (
             "c-coroutine-patched", "c-typed-compiler", "c-metadata", "c-annotations", "c-guice-scopes", "c-typed-http", "c-deep-reflection", "c-reflective-annotation"):
         raise ValueError("Compiler override is supported only on positive compiler/metadata/injection gates")
+    if probe == "c-inbound-json":
+        from run_inbound_probe import run as run_inbound
+        return run_inbound()
     if probe in ("c-jwebmp-render", "c-bootstrap-render", "c-angular-render"):
         from run_render_probe import run as run_render
         return run_render(bootstrap=probe == "c-bootstrap-render", angular=probe == "c-angular-render")
@@ -107,8 +157,8 @@ def run(probe, compiler_revision=None):
             code, _ = step("jvm-tests", [*maven, "test"])
             result["status"] = "PASS" if code == 0 else "FAIL"
         else:
-            c_backend = probe.startswith("c-")
-            injector = probe in ("c-guice-metadata", "c-guice-scopes", "c-jackson", "c-jackson-stock")
+            c_backend = probe.startswith("c-") or probe in ("guice", "guice-minimal")
+            injector = probe in ("guice", "guice-minimal", "c-guice-minimal", "c-guice-compat", "c-guice-classlib", "c-guice-metadata", "c-guice-scopes", "c-jackson", "c-jackson-stock")
             metadata = injector or probe in ("c-metadata", "c-annotations", "c-keyset", "c-typed-compiler", "c-typed-compiler-legacy", "c-deep-reflection", "c-deep-reflection-legacy", "c-reflective-annotation", "c-reflective-annotation-legacy", "c-monitor-gc", "c-monitor-gc-legacy", "c-array-gc", "c-array-gc-legacy")
             compatibility = metadata or probe in ("c-numeric", "c-fiber-failure", "c-monitor", "c-reflection", "c-guice-compat", "c-guice-classlib", "c-future", "c-future-patched")
             classlib = metadata or probe in ("c-concurrency", "c-guice-classlib", "c-future", "c-future-patched", "c-parking")
@@ -169,6 +219,11 @@ def run(probe, compiler_revision=None):
                 profiles.append("compiler-fix")
                 maven.append(f"-Dcompiler.fix.version={version}")
             extra = ["-Dteavm.version=0.16.0", "-Dprobe.targetType=C", f"-Dprobe.outputDirectory={directory}"] if c_backend else []
+            if probe == "guice":
+                prepare_enhancer(step, maven)
+                profiles.append("prepared-aop")
+                extra.append("-Dguicedee.wasi.preparedAop=true")
+                result["aot_interception"] = "GuiceProbe.Service.value"
             if injector:
                 extra.append("-e")
             compiler_env = None
@@ -185,6 +240,13 @@ def run(probe, compiler_revision=None):
                                                         compile_log.read_text(encoding="utf-8", errors="replace"), re.M)))
                 result["missing_api_diagnostics"] = len(missing)
                 (evidence / "missing-apis.txt").write_text("\n".join(missing) + "\n", encoding="utf-8")
+            if code == 0 and injector:
+                classpath = re.search(r"Using the following classpath for TeaVM: (.+)",
+                                      compile_log.read_text(encoding="utf-8", errors="replace"))
+                if not classpath:
+                    raise RuntimeError("Missing TeaVM input classpath")
+                result["guiced_inputs"] = verify_guice_inputs(classpath[1].strip())
+                result["guiced_release"] = "2.7.0-SNAPSHOT"
             if code == 0 and c_backend:
                 sdk = install_sdk()
                 clang = sdk / "bin" / ("clang.exe" if os.name == "nt" else "clang")
@@ -206,7 +268,7 @@ def run(probe, compiler_revision=None):
             if code == 0:
                 result["wasm_bytes"] = artifact.stat().st_size
                 result["wasm_sha256"] = hashlib.sha256(artifact.read_bytes()).hexdigest()
-                arguments = ["--wasi-limits"] if probe in ("c-concurrency", "c-metadata") else []
+                arguments = ["--wasi-limits"] if probe in ("c-concurrency", "c-guice-classlib", "c-metadata") else []
                 if probe in ("c-jackson", "c-jackson-stock", "c-numeric", "c-numeric-stock"): arguments = ["--wasi"]
                 if probe == "c-properties":
                     arguments = ["/", "/tmp"]
@@ -230,7 +292,10 @@ def run(probe, compiler_revision=None):
                                    "WASI_GUICE_SCOPE_THREADS_OK"]
                     result["checkpoints"] = {marker: marker in lines for marker in checkpoints}
                     result["marker_found"] = result["marker_found"] and all(result["checkpoints"].values())
-                if probe == "c-concurrency":
+                if probe in ("c-guice-compat", "c-guice-classlib"):
+                    required = PROBES["c-reflection" if probe == "c-guice-compat" else "c-concurrency"][1]
+                    result["marker_found"] = result["marker_found"] and required in log.read_text(encoding="utf-8", errors="replace").splitlines()
+                if probe in ("c-concurrency", "c-guice-classlib"):
                     result["limits_marker_found"] = "WASI_CONCURRENCY_LIMITS_OK blocking timed condition fair rejected" in log.read_text(encoding="utf-8", errors="replace").splitlines()
                     result["marker_found"] = result["marker_found"] and result["limits_marker_found"]
                 if probe == "c-metadata":
