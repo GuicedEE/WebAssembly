@@ -1,0 +1,43 @@
+--- upstream/tools/jackson/databind/deser/jdk/JDKFromStringDeserializer.java
++++ wasi/tools/jackson/databind/deser/jdk/JDKFromStringDeserializer.java
+@@ -112,39 +112,7 @@
+      */
+     public static JDKFromStringDeserializer findDeserializer(Class<?> rawType)
+     {
+-        int kind = 0;
+-        if (rawType == File.class) {
+-            kind = STD_FILE;
+-        } else if (rawType == URL.class) {
+-            kind = STD_URL;
+-        } else if (rawType == URI.class) {
+-            kind = STD_URI;
+-        } else if (rawType == Path.class) {
+-            return new NioPathDeserializer();
+-        } else if (rawType == Class.class) {
+-            kind = STD_CLASS;
+-        } else if (rawType == JavaType.class) {
+-            kind = STD_JAVA_TYPE;
+-        } else if (rawType == Currency.class) {
+-            kind = STD_CURRENCY;
+-        } else if (rawType == Locale.class) {
+-            kind = STD_LOCALE;
+-        } else if (rawType == Charset.class) {
+-            kind = STD_CHARSET;
+-        } else if (rawType == TimeZone.class) {
+-            kind = STD_TIME_ZONE;
+-        } else if (rawType == InetAddress.class) {
+-            kind = STD_INET_ADDRESS;
+-        } else if (rawType == InetSocketAddress.class) {
+-            kind = STD_INET_SOCKET_ADDRESS;
+-        } else if (rawType == StringBuilder.class) {
+-            return new StringBuilderDeserializer();
+-        } else if (rawType == StringBuffer.class) {
+-            return new StringBufferDeserializer();
+-        } else {
+-            return null;
+-        }
+-        return new JDKFromStringDeserializer(rawType, kind);
++        throw new UnsupportedOperationException("JDK string-converted types outside WASI DTO profile");
+     }
+ 
+     /*

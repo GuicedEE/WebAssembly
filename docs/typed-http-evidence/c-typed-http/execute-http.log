@@ -1,0 +1,184 @@
+WASI_JACKSON_OK dto annotation generic-list unicode null malformed recovery
+[FINE] Module execution: 0ms
+[FINE] Interceptors creation: 0ms
+[FINE] TypeListeners & ProvisionListener creation: 0ms
+[FINE] Scopes creation: 0ms
+[FINE] Converters creation: 0ms
+[FINE] Binding creation: 0ms
+[FINE] Module annotated method scanners creation: 0ms
+[FINE] Private environment creation: 0ms
+[FINE] Injector construction: 0ms
+[FINE] Binding initialization: 0ms
+[FINE] Binding indexing: 0ms
+[FINE] Collecting injection requests: 0ms
+[FINE] Binding validation: 0ms
+[FINE] Static validation: 0ms
+[FINE] Instance member validation: 0ms
+[FINE] Provider verification: 0ms
+[FINE] Delayed Binding initialization: 0ms
+[FINE] Static member injection: 0ms
+[FINE] Instance injection: 0ms
+[FINE] Preloading singletons: 0ms
+TYPED_HTTP_RESULT path=/dto/caf%C3%A9%20%2F%3F?search=a%20b%26c outcome=0 status=200 live=0
+TYPED_HTTP_RESULT path=/post outcome=0 status=201 live=0
+TYPED_HTTP_RESULT path=/list outcome=0 status=200 live=0
+TYPED_HTTP_RESULT path=/empty outcome=0 status=204 live=0
+WASI_TYPED_HTTP_INJECTION_OK named provider singleton full-generic-types
+TYPED_HTTP_RESULT path=/dto/caf%C3%A9%20%2F%3F?search=a%20b%26c outcome=0 status=200 live=0
+TYPED_HTTP_RESULT path=/dto/caf%C3%A9%20%2F%3F?search=a%20b%26c outcome=0 status=200 live=0
+TYPED_HTTP_RESULT path=/status/404 outcome=0 status=404 live=0
+TYPED_HTTP_RESULT path=/dto/caf%C3%A9%20%2F%3F?search=a%20b%26c outcome=0 status=200 live=0
+TYPED_HTTP_RESULT path=/status/500 outcome=0 status=500 live=0
+TYPED_HTTP_RESULT path=/dto/caf%C3%A9%20%2F%3F?search=a%20b%26c outcome=0 status=200 live=0
+TYPED_HTTP_RESULT path=/malformed outcome=0 status=200 live=0
+TYPED_HTTP_RESULT path=/dto/caf%C3%A9%20%2F%3F?search=a%20b%26c outcome=0 status=200 live=0
+TYPED_HTTP_RESULT path=/wrong-shape outcome=0 status=200 live=0
+TYPED_HTTP_RESULT path=/dto/caf%C3%A9%20%2F%3F?search=a%20b%26c outcome=0 status=200 live=0
+TYPED_HTTP_RESULT path=/slow-headers outcome=4 status=0 live=0
+TYPED_HTTP_RESULT path=/dto/caf%C3%A9%20%2F%3F?search=a%20b%26c outcome=0 status=200 live=0
+TYPED_HTTP_RESULT path=/slow-body outcome=4 status=200 live=0
+TYPED_HTTP_RESULT path=/dto/caf%C3%A9%20%2F%3F?search=a%20b%26c outcome=0 status=200 live=0
+TYPED_HTTP_RESULT path=/large outcome=3 status=200 live=0
+TYPED_HTTP_RESULT path=/dto/caf%C3%A9%20%2F%3F?search=a%20b%26c outcome=0 status=200 live=0
+HTTP_STREAM_ERROR hyper error: error reading a body from connection
+TYPED_HTTP_RESULT path=/truncated outcome=1 status=200 live=0
+TYPED_HTTP_RESULT path=/dto/caf%C3%A9%20%2F%3F?search=a%20b%26c outcome=0 status=200 live=0
+TYPED_HTTP_RESULT path=/status/404 outcome=0 status=404 live=0
+TYPED_HTTP_RESULT path=/dto/caf%C3%A9%20%2F%3F?search=a%20b%26c outcome=0 status=200 live=0
+TYPED_HTTP_RESULT path=/status/500 outcome=0 status=500 live=0
+TYPED_HTTP_RESULT path=/dto/caf%C3%A9%20%2F%3F?search=a%20b%26c outcome=0 status=200 live=0
+TYPED_HTTP_RESULT path=/malformed outcome=0 status=200 live=0
+TYPED_HTTP_RESULT path=/dto/caf%C3%A9%20%2F%3F?search=a%20b%26c outcome=0 status=200 live=0
+TYPED_HTTP_RESULT path=/wrong-shape outcome=0 status=200 live=0
+TYPED_HTTP_RESULT path=/dto/caf%C3%A9%20%2F%3F?search=a%20b%26c outcome=0 status=200 live=0
+TYPED_HTTP_RESULT path=/slow-headers outcome=4 status=0 live=0
+TYPED_HTTP_RESULT path=/dto/caf%C3%A9%20%2F%3F?search=a%20b%26c outcome=0 status=200 live=0
+TYPED_HTTP_RESULT path=/slow-body outcome=4 status=200 live=0
+TYPED_HTTP_RESULT path=/dto/caf%C3%A9%20%2F%3F?search=a%20b%26c outcome=0 status=200 live=0
+TYPED_HTTP_RESULT path=/large outcome=3 status=200 live=0
+TYPED_HTTP_RESULT path=/dto/caf%C3%A9%20%2F%3F?search=a%20b%26c outcome=0 status=200 live=0
+HTTP_STREAM_ERROR hyper error: error reading a body from connection
+TYPED_HTTP_RESULT path=/truncated outcome=1 status=200 live=0
+TYPED_HTTP_RESULT path=/dto/caf%C3%A9%20%2F%3F?search=a%20b%26c outcome=0 status=200 live=0
+TYPED_HTTP_RESULT path=/status/404 outcome=0 status=404 live=0
+TYPED_HTTP_RESULT path=/dto/caf%C3%A9%20%2F%3F?search=a%20b%26c outcome=0 status=200 live=0
+TYPED_HTTP_RESULT path=/status/500 outcome=0 status=500 live=0
+TYPED_HTTP_RESULT path=/dto/caf%C3%A9%20%2F%3F?search=a%20b%26c outcome=0 status=200 live=0
+TYPED_HTTP_RESULT path=/malformed outcome=0 status=200 live=0
+TYPED_HTTP_RESULT path=/dto/caf%C3%A9%20%2F%3F?search=a%20b%26c outcome=0 status=200 live=0
+TYPED_HTTP_RESULT path=/wrong-shape outcome=0 status=200 live=0
+TYPED_HTTP_RESULT path=/dto/caf%C3%A9%20%2F%3F?search=a%20b%26c outcome=0 status=200 live=0
+TYPED_HTTP_RESULT path=/slow-headers outcome=4 status=0 live=0
+TYPED_HTTP_RESULT path=/dto/caf%C3%A9%20%2F%3F?search=a%20b%26c outcome=0 status=200 live=0
+TYPED_HTTP_RESULT path=/slow-body outcome=4 status=200 live=0
+TYPED_HTTP_RESULT path=/dto/caf%C3%A9%20%2F%3F?search=a%20b%26c outcome=0 status=200 live=0
+TYPED_HTTP_RESULT path=/large outcome=3 status=200 live=0
+TYPED_HTTP_RESULT path=/dto/caf%C3%A9%20%2F%3F?search=a%20b%26c outcome=0 status=200 live=0
+HTTP_STREAM_ERROR hyper error: error reading a body from connection
+TYPED_HTTP_RESULT path=/truncated outcome=1 status=200 live=0
+TYPED_HTTP_RESULT path=/dto/caf%C3%A9%20%2F%3F?search=a%20b%26c outcome=0 status=200 live=0
+TYPED_HTTP_RESULT path=/status/404 outcome=0 status=404 live=0
+TYPED_HTTP_RESULT path=/dto/caf%C3%A9%20%2F%3F?search=a%20b%26c outcome=0 status=200 live=0
+TYPED_HTTP_RESULT path=/status/500 outcome=0 status=500 live=0
+TYPED_HTTP_RESULT path=/dto/caf%C3%A9%20%2F%3F?search=a%20b%26c outcome=0 status=200 live=0
+TYPED_HTTP_RESULT path=/malformed outcome=0 status=200 live=0
+TYPED_HTTP_RESULT path=/dto/caf%C3%A9%20%2F%3F?search=a%20b%26c outcome=0 status=200 live=0
+TYPED_HTTP_RESULT path=/wrong-shape outcome=0 status=200 live=0
+TYPED_HTTP_RESULT path=/dto/caf%C3%A9%20%2F%3F?search=a%20b%26c outcome=0 status=200 live=0
+TYPED_HTTP_RESULT path=/slow-headers outcome=4 status=0 live=0
+TYPED_HTTP_RESULT path=/dto/caf%C3%A9%20%2F%3F?search=a%20b%26c outcome=0 status=200 live=0
+TYPED_HTTP_RESULT path=/slow-body outcome=4 status=200 live=0
+TYPED_HTTP_RESULT path=/dto/caf%C3%A9%20%2F%3F?search=a%20b%26c outcome=0 status=200 live=0
+TYPED_HTTP_RESULT path=/large outcome=3 status=200 live=0
+TYPED_HTTP_RESULT path=/dto/caf%C3%A9%20%2F%3F?search=a%20b%26c outcome=0 status=200 live=0
+HTTP_STREAM_ERROR hyper error: error reading a body from connection
+TYPED_HTTP_RESULT path=/truncated outcome=1 status=200 live=0
+TYPED_HTTP_RESULT path=/dto/caf%C3%A9%20%2F%3F?search=a%20b%26c outcome=0 status=200 live=0
+TYPED_HTTP_RESULT path=/status/404 outcome=0 status=404 live=0
+TYPED_HTTP_RESULT path=/dto/caf%C3%A9%20%2F%3F?search=a%20b%26c outcome=0 status=200 live=0
+TYPED_HTTP_RESULT path=/status/500 outcome=0 status=500 live=0
+TYPED_HTTP_RESULT path=/dto/caf%C3%A9%20%2F%3F?search=a%20b%26c outcome=0 status=200 live=0
+TYPED_HTTP_RESULT path=/malformed outcome=0 status=200 live=0
+TYPED_HTTP_RESULT path=/dto/caf%C3%A9%20%2F%3F?search=a%20b%26c outcome=0 status=200 live=0
+TYPED_HTTP_RESULT path=/wrong-shape outcome=0 status=200 live=0
+TYPED_HTTP_RESULT path=/dto/caf%C3%A9%20%2F%3F?search=a%20b%26c outcome=0 status=200 live=0
+TYPED_HTTP_RESULT path=/slow-headers outcome=4 status=0 live=0
+TYPED_HTTP_RESULT path=/dto/caf%C3%A9%20%2F%3F?search=a%20b%26c outcome=0 status=200 live=0
+TYPED_HTTP_RESULT path=/slow-body outcome=4 status=200 live=0
+TYPED_HTTP_RESULT path=/dto/caf%C3%A9%20%2F%3F?search=a%20b%26c outcome=0 status=200 live=0
+TYPED_HTTP_RESULT path=/large outcome=3 status=200 live=0
+TYPED_HTTP_RESULT path=/dto/caf%C3%A9%20%2F%3F?search=a%20b%26c outcome=0 status=200 live=0
+HTTP_STREAM_ERROR hyper error: error reading a body from connection
+TYPED_HTTP_RESULT path=/truncated outcome=1 status=200 live=0
+TYPED_HTTP_RESULT path=/dto/caf%C3%A9%20%2F%3F?search=a%20b%26c outcome=0 status=200 live=0
+TYPED_HTTP_RESULT path=/status/404 outcome=0 status=404 live=0
+TYPED_HTTP_RESULT path=/dto/caf%C3%A9%20%2F%3F?search=a%20b%26c outcome=0 status=200 live=0
+TYPED_HTTP_RESULT path=/status/500 outcome=0 status=500 live=0
+TYPED_HTTP_RESULT path=/dto/caf%C3%A9%20%2F%3F?search=a%20b%26c outcome=0 status=200 live=0
+TYPED_HTTP_RESULT path=/malformed outcome=0 status=200 live=0
+TYPED_HTTP_RESULT path=/dto/caf%C3%A9%20%2F%3F?search=a%20b%26c outcome=0 status=200 live=0
+TYPED_HTTP_RESULT path=/wrong-shape outcome=0 status=200 live=0
+TYPED_HTTP_RESULT path=/dto/caf%C3%A9%20%2F%3F?search=a%20b%26c outcome=0 status=200 live=0
+TYPED_HTTP_RESULT path=/slow-headers outcome=4 status=0 live=0
+TYPED_HTTP_RESULT path=/dto/caf%C3%A9%20%2F%3F?search=a%20b%26c outcome=0 status=200 live=0
+TYPED_HTTP_RESULT path=/slow-body outcome=4 status=200 live=0
+TYPED_HTTP_RESULT path=/dto/caf%C3%A9%20%2F%3F?search=a%20b%26c outcome=0 status=200 live=0
+TYPED_HTTP_RESULT path=/large outcome=3 status=200 live=0
+TYPED_HTTP_RESULT path=/dto/caf%C3%A9%20%2F%3F?search=a%20b%26c outcome=0 status=200 live=0
+HTTP_STREAM_ERROR hyper error: error reading a body from connection
+TYPED_HTTP_RESULT path=/truncated outcome=1 status=200 live=0
+TYPED_HTTP_RESULT path=/dto/caf%C3%A9%20%2F%3F?search=a%20b%26c outcome=0 status=200 live=0
+TYPED_HTTP_RESULT path=/status/404 outcome=0 status=404 live=0
+TYPED_HTTP_RESULT path=/dto/caf%C3%A9%20%2F%3F?search=a%20b%26c outcome=0 status=200 live=0
+TYPED_HTTP_RESULT path=/status/500 outcome=0 status=500 live=0
+TYPED_HTTP_RESULT path=/dto/caf%C3%A9%20%2F%3F?search=a%20b%26c outcome=0 status=200 live=0
+TYPED_HTTP_RESULT path=/malformed outcome=0 status=200 live=0
+TYPED_HTTP_RESULT path=/dto/caf%C3%A9%20%2F%3F?search=a%20b%26c outcome=0 status=200 live=0
+TYPED_HTTP_RESULT path=/wrong-shape outcome=0 status=200 live=0
+TYPED_HTTP_RESULT path=/dto/caf%C3%A9%20%2F%3F?search=a%20b%26c outcome=0 status=200 live=0
+TYPED_HTTP_RESULT path=/slow-headers outcome=4 status=0 live=0
+TYPED_HTTP_RESULT path=/dto/caf%C3%A9%20%2F%3F?search=a%20b%26c outcome=0 status=200 live=0
+TYPED_HTTP_RESULT path=/slow-body outcome=4 status=200 live=0
+TYPED_HTTP_RESULT path=/dto/caf%C3%A9%20%2F%3F?search=a%20b%26c outcome=0 status=200 live=0
+TYPED_HTTP_RESULT path=/large outcome=3 status=200 live=0
+TYPED_HTTP_RESULT path=/dto/caf%C3%A9%20%2F%3F?search=a%20b%26c outcome=0 status=200 live=0
+HTTP_STREAM_ERROR hyper error: error reading a body from connection
+TYPED_HTTP_RESULT path=/truncated outcome=1 status=200 live=0
+TYPED_HTTP_RESULT path=/dto/caf%C3%A9%20%2F%3F?search=a%20b%26c outcome=0 status=200 live=0
+TYPED_HTTP_RESULT path=/status/404 outcome=0 status=404 live=0
+TYPED_HTTP_RESULT path=/dto/caf%C3%A9%20%2F%3F?search=a%20b%26c outcome=0 status=200 live=0
+TYPED_HTTP_RESULT path=/status/500 outcome=0 status=500 live=0
+TYPED_HTTP_RESULT path=/dto/caf%C3%A9%20%2F%3F?search=a%20b%26c outcome=0 status=200 live=0
+TYPED_HTTP_RESULT path=/malformed outcome=0 status=200 live=0
+TYPED_HTTP_RESULT path=/dto/caf%C3%A9%20%2F%3F?search=a%20b%26c outcome=0 status=200 live=0
+TYPED_HTTP_RESULT path=/wrong-shape outcome=0 status=200 live=0
+TYPED_HTTP_RESULT path=/dto/caf%C3%A9%20%2F%3F?search=a%20b%26c outcome=0 status=200 live=0
+TYPED_HTTP_RESULT path=/slow-headers outcome=4 status=0 live=0
+TYPED_HTTP_RESULT path=/dto/caf%C3%A9%20%2F%3F?search=a%20b%26c outcome=0 status=200 live=0
+TYPED_HTTP_RESULT path=/slow-body outcome=4 status=200 live=0
+TYPED_HTTP_RESULT path=/dto/caf%C3%A9%20%2F%3F?search=a%20b%26c outcome=0 status=200 live=0
+TYPED_HTTP_RESULT path=/large outcome=3 status=200 live=0
+TYPED_HTTP_RESULT path=/dto/caf%C3%A9%20%2F%3F?search=a%20b%26c outcome=0 status=200 live=0
+HTTP_STREAM_ERROR hyper error: error reading a body from connection
+TYPED_HTTP_RESULT path=/truncated outcome=1 status=200 live=0
+TYPED_HTTP_RESULT path=/dto/caf%C3%A9%20%2F%3F?search=a%20b%26c outcome=0 status=200 live=0
+TYPED_HTTP_RESULT path=/status/404 outcome=0 status=404 live=0
+TYPED_HTTP_RESULT path=/dto/caf%C3%A9%20%2F%3F?search=a%20b%26c outcome=0 status=200 live=0
+TYPED_HTTP_RESULT path=/status/500 outcome=0 status=500 live=0
+TYPED_HTTP_RESULT path=/dto/caf%C3%A9%20%2F%3F?search=a%20b%26c outcome=0 status=200 live=0
+TYPED_HTTP_RESULT path=/malformed outcome=0 status=200 live=0
+TYPED_HTTP_RESULT path=/dto/caf%C3%A9%20%2F%3F?search=a%20b%26c outcome=0 status=200 live=0
+TYPED_HTTP_RESULT path=/wrong-shape outcome=0 status=200 live=0
+TYPED_HTTP_RESULT path=/dto/caf%C3%A9%20%2F%3F?search=a%20b%26c outcome=0 status=200 live=0
+TYPED_HTTP_RESULT path=/slow-headers outcome=4 status=0 live=0
+TYPED_HTTP_RESULT path=/dto/caf%C3%A9%20%2F%3F?search=a%20b%26c outcome=0 status=200 live=0
+TYPED_HTTP_RESULT path=/slow-body outcome=4 status=200 live=0
+TYPED_HTTP_RESULT path=/dto/caf%C3%A9%20%2F%3F?search=a%20b%26c outcome=0 status=200 live=0
+TYPED_HTTP_RESULT path=/large outcome=3 status=200 live=0
+TYPED_HTTP_RESULT path=/dto/caf%C3%A9%20%2F%3F?search=a%20b%26c outcome=0 status=200 live=0
+HTTP_STREAM_ERROR hyper error: error reading a body from connection
+TYPED_HTTP_RESULT path=/truncated outcome=1 status=200 live=0
+TYPED_HTTP_RESULT path=/dto/caf%C3%A9%20%2F%3F?search=a%20b%26c outcome=0 status=200 live=0
+WASI_TYPED_HTTP_FAILURES_OK prepare encode status decode timeout size stream recovery
+WASI_TYPED_HTTP_CLEANUP_OK calls=150
+WASI_TYPED_HTTP_OK jackson3 real-guice get post errors cleanup

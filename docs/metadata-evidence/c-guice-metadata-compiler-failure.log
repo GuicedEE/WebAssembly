@@ -1,0 +1,1882 @@
+[WARNING] Detected deprecated option use in CLI
+[WARNING] The option -gs,--global-settings is deprecated and will be removed in a future version since Maven 4.0.0
+[INFO] Error stacktraces are turned on.
+[INFO] Scanning for projects...
+[INFO] Loaded 24500 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[INFO] 
+[INFO] -------------< com.guicedee.experimental:wasi-experiment >--------------
+[INFO] Building GuicedEE WASI feasibility experiment 0.1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] Loaded 24500 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[INFO] Loaded 50 auto-discovered prefixes for remote repository ow2-snapshot (prefixes-ow2-snapshot.txt)
+[INFO] 
+[INFO] --- enforcer:3.6.3:enforce (baseline) @ wasi-experiment ---
+[INFO] Rule 0: org.apache.maven.enforcer.rules.version.RequireMavenVersion passed
+[INFO] Rule 1: org.apache.maven.enforcer.rules.version.RequireJavaVersion passed
+[INFO] 
+[INFO] --- resources:3.5.0:resources (default-resources) @ wasi-experiment ---
+[INFO] skip non existing resourceDirectory C:\Java\guicedee-wasi-experiment\src\main\resources
+[INFO] 
+[INFO] --- compiler:3.14.1:compile (default-compile) @ wasi-experiment ---
+[INFO] Loaded 64 auto-discovered prefixes for remote repository apache.snapshots (prefixes-apache.snapshots.txt)
+[INFO] Loaded 64 auto-discovered prefixes for remote repository apache.snapshots (prefixes-apache.snapshots.txt)
+[WARNING] Can't extract module name from teavm-relocated-libs-asm-0.16.0.jar: Module 'org.objectweb.asm' is already on the module path!
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- org.teavm:teavm-maven-plugin:0.16.0:compile (wasi-compile) @ wasi-experiment ---
+[INFO] Preparing classpath for TeaVM
+[INFO] Using the following classpath for TeaVM: C:\Java\guicedee-wasi-experiment\.cache\m2\com\guicedee\modules\services\guice\2.5.1\guice-2.5.1.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\com\guicedee\modules\services\aopalliance-core\2.5.1\aopalliance-core-2.5.1.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\com\google\guava\guava\33.8.0-jre\guava-33.8.0-jre.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\com\google\guava\failureaccess\1.0.3\failureaccess-1.0.3.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\org\jspecify\jspecify\1.0.1\jspecify-1.0.1.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\com\google\errorprone\error_prone_annotations\2.52.0\error_prone_annotations-2.52.0.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\com\google\j2objc\j2objc-annotations\3.1\j2objc-annotations-3.1.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\jakarta\annotation\jakarta.annotation-api\3.0.0\jakarta.annotation-api-3.0.0.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\org\ow2\asm\asm\9.11.1\asm-9.11.1.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\jakarta\inject\jakarta.inject-api\2.0.1\jakarta.inject-api-2.0.1.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\org\junit\platform\junit-platform-commons\6.1.3\junit-platform-commons-6.1.3.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\org\junit\platform\junit-platform-engine\6.1.3\junit-platform-engine-6.1.3.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\org\teavm\teavm-classlib\0.16.0\teavm-classlib-0.16.0.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\org\teavm\teavm-core\0.16.0\teavm-core-0.16.0.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\org\teavm\teavm-interop\0.16.0\teavm-interop-0.16.0.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\org\teavm\teavm-metaprogramming-api\0.16.0\teavm-metaprogramming-api-0.16.0.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\org\teavm\teavm-extension-apis\0.16.0\teavm-extension-apis-0.16.0.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\org\teavm\teavm-relocated-libs-asm-commons\0.16.0\teavm-relocated-libs-asm-commons-0.16.0.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\org\ow2\asm\asm-commons\9.10.1\asm-commons-9.10.1.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\org\ow2\asm\asm-tree\9.10.1\asm-tree-9.10.1.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\org\teavm\teavm-relocated-libs-asm-tree\0.16.0\teavm-relocated-libs-asm-tree-0.16.0.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\org\teavm\teavm-relocated-libs-asm-util\0.16.0\teavm-relocated-libs-asm-util-0.16.0.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\org\ow2\asm\asm-util\9.10.1\asm-util-9.10.1.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\org\ow2\asm\asm-analysis\9.10.1\asm-analysis-9.10.1.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\org\teavm\teavm-relocated-libs-asm-analysis\0.16.0\teavm-relocated-libs-asm-analysis-0.16.0.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\org\teavm\teavm-relocated-libs-hppc\0.16.0\teavm-relocated-libs-hppc-0.16.0.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\com\carrotsearch\hppc\0.10.0\hppc-0.10.0.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\org\teavm\teavm-relocated-libs-rhino\0.16.0\teavm-relocated-libs-rhino-0.16.0.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\org\mozilla\rhino\1.9.1\rhino-1.9.1.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\org\teavm\teavm-platform\0.16.0\teavm-platform-0.16.0.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\org\teavm\teavm-jso-apis\0.16.0\teavm-jso-apis-0.16.0.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\org\teavm\teavm-jso\0.16.0\teavm-jso-0.16.0.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\org\teavm\teavm-jso-impl\0.16.0\teavm-jso-impl-0.16.0.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\org\teavm\teavm-metaprogramming-impl\0.16.0\teavm-metaprogramming-impl-0.16.0.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\org\teavm\teavm-relocated-libs-asm\0.16.0\teavm-relocated-libs-asm-0.16.0.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\com\jcraft\jzlib\1.1.3\jzlib-1.1.3.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\joda-time\joda-time\2.12.2\joda-time-2.12.2.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\org\teavm\teavm-extension-spi\0.16.0\teavm-extension-spi-0.16.0.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\org\teavm\teavm-extension-spi-util\0.16.0\teavm-extension-spi-util-0.16.0.jar:C:\Java\guicedee-wasi-experiment\.mvn\target\project-local-repo\com.guicedee.experimental\teavm-guice-compatibility\0.1.0-SNAPSHOT\teavm-guice-compatibility-0.1.0-SNAPSHOT.jar:C:\Java\guicedee-wasi-experiment\.mvn\target\project-local-repo\com.guicedee.experimental\wasi-classlib\0.1.0-SNAPSHOT\wasi-classlib-0.1.0-SNAPSHOT.jar:C:\Java\guicedee-wasi-experiment\.mvn\target\project-local-repo\com.guicedee.experimental\wasi-reflection-metadata\0.1.0-SNAPSHOT\wasi-reflection-metadata-0.1.0-SNAPSHOT.jar:C:\Java\guicedee-wasi-experiment\target\classes
+[INFO] Running TeaVM
+[INFO] [stdout] WASI_METADATA_INPUT com.google.inject.TypeLiteral sha256=e518b373833545b269759df2596f552f7796eb407f8c42cb223ce181d47e180a
+[INFO] [stdout] Guice compatibility: selected reflection-only construction; interception disabled
+[INFO] [stdout] Guice compatibility: reflective invokers selected; enhancer requests fail explicitly
+[INFO] [stdout] Guava compatibility: selected existing AtomicReferenceFieldUpdater helper; cancellation causes disabled
+[INFO] [stdout] WASI_METADATA_INPUT com.google.common.util.concurrent.AbstractFuture sha256=de8b5f8c2462b547cfd11a9daa506ede4827339a7dee895d00c8f2d125595e32
+[WARNING] [stderr] Error optimizing program for method com.google.inject.gee.InjectionPoint.forMember(Lcom/google/inject/internal/Errors;Ljava/lang/reflect/Member;Lcom/google/inject/TypeLiteral;[Ljava/lang/reflect/AnnotatedType;[[Ljava/lang/annotation/Annotation;Ljava/util/function/Predicate;)Lcom/google/common/collect/ImmutableList;:
+var @this as this // 0
+var @errors as errors // 1
+var @member as member // 2
+var @type as type // 3
+var @annotatedTypes as annotatedTypes // 4
+var @parameterAnnotationsPerParameter as parameterAnnotationsPerParameter // 5
+var @isParameterKotlinNullable as isParameterKotlinNullable // 6
+var @dependencies as dependencies // 7
+var @index as index // 8
+var @parameterType as parameterType // 15
+var @typeAnnotations as typeAnnotations // 18
+var @parameterAnnotations as parameterAnnotations // 20
+var @key as key // 21
+var @isNullable as isNullable // 28
+var @e as e // 33
+var @e_1 as e // 36
+var @type_1 as type // 39
+var @annotatedTypes_1 as annotatedTypes // 42
+var @parameterAnnotationsPerParameter_1 as parameterAnnotationsPerParameter // 43
+var @errors_1 as errors // 44
+var @dependencies_1 as dependencies // 45
+var @isParameterKotlinNullable_1 as isParameterKotlinNullable // 46
+var @errors_2 as errors // 48
+var @annotatedTypes_2 as annotatedTypes // 49
+var @parameterAnnotationsPerParameter_2 as parameterAnnotationsPerParameter // 51
+var @isParameterKotlinNullable_2 as isParameterKotlinNullable // 52
+var @isParameterKotlinNullable_3 as isParameterKotlinNullable // 53
+var @isParameterKotlinNullable_4 as isParameterKotlinNullable // 54
+var @dependencies_2 as dependencies // 55
+var @errors_3 as errors // 56
+var @dependencies_3 as dependencies // 57
+var @isParameterKotlinNullable_5 as isParameterKotlinNullable // 58
+var @dependencies_4 as dependencies // 59
+var @isParameterKotlinNullable_6 as isParameterKotlinNullable // 60
+var @errors_4 as errors // 61
+var @dependencies_5 as dependencies // 62
+var @isParameterKotlinNullable_7 as isParameterKotlinNullable // 63
+var @errors_5 as errors // 64
+var @errors_6 as errors // 116
+var @isParameterKotlinNullable_8 as isParameterKotlinNullable // 117
+var @dependencies_6 as dependencies // 118
+var @member_1 as member // 121
+var @this_1 as this // 122
+var @errors_7 as errors // 124
+var @isParameterKotlinNullable_9 as isParameterKotlinNullable // 125
+var @dependencies_7 as dependencies // 126
+var @isParameterKotlinNullable_10 as isParameterKotlinNullable // 131
+var @dependencies_8 as dependencies // 132
+var @errors_8 as errors // 133
+var @key_1 as key // 134
+var @parameterAnnotations_1 as parameterAnnotations // 135
+var @typeAnnotations_1 as typeAnnotations // 136
+var @parameterType_1 as parameterType // 139
+var @dependencies_9 as dependencies // 141
+var @isParameterKotlinNullable_11 as isParameterKotlinNullable // 142
+var @isNullable_1 as isNullable // 147
+var @isParameterKotlinNullable_12 as isParameterKotlinNullable // 149
+var @index_1 as index // 156
+var @dependencies_10 as dependencies // 157
+var @isParameterKotlinNullable_13 as isParameterKotlinNullable // 158
+var @parameterAnnotationsPerParameter_3 as parameterAnnotationsPerParameter // 159
+var @annotatedTypes_3 as annotatedTypes // 160
+var @errors_9 as errors // 161
+var @type_2 as type // 162
+var @e_2 as e // 163
+var @e_3 as e // 164
+var @parameterAnnotationsPerParameter_4 as parameterAnnotationsPerParameter // 167
+var @annotatedTypes_4 as annotatedTypes // 168
+var @isParameterKotlinNullable_14 as isParameterKotlinNullable // 170
+var @dependencies_11 as dependencies // 171
+var @errors_10 as errors // 172
+var @key_2 as key // 173
+var @parameterAnnotations_2 as parameterAnnotations // 174
+var @typeAnnotations_2 as typeAnnotations // 175
+var @member_2 as member // 176
+var @this_2 as this // 177
+var @parameterType_2 as parameterType // 180
+var @isParameterKotlinNullable_15 as isParameterKotlinNullable // 182
+var @parameterAnnotationsPerParameter_5 as parameterAnnotationsPerParameter // 189
+var @annotatedTypes_5 as annotatedTypes // 190
+var @isParameterKotlinNullable_16 as isParameterKotlinNullable // 192
+var @dependencies_12 as dependencies // 193
+var @errors_11 as errors // 194
+var @key_3 as key // 195
+var @parameterAnnotations_3 as parameterAnnotations // 196
+var @typeAnnotations_3 as typeAnnotations // 197
+var @member_3 as member // 198
+var @this_3 as this // 199
+var @parameterType_3 as parameterType // 202
+var @isParameterKotlinNullable_17 as isParameterKotlinNullable // 204
+var @errors_12 as errors // 210
+var @isParameterKotlinNullable_18 as isParameterKotlinNullable // 211
+var @dependencies_13 as dependencies // 212
+var @parameterAnnotationsPerParameter_6 as parameterAnnotationsPerParameter // 213
+var @annotatedTypes_6 as annotatedTypes // 214
+var @member_4 as member // 218
+var @this_4 as this // 219
+var @errors_13 as errors // 221
+var @isParameterKotlinNullable_19 as isParameterKotlinNullable // 222
+var @dependencies_14 as dependencies // 223
+var @isParameterKotlinNullable_20 as isParameterKotlinNullable // 228
+var @dependencies_15 as dependencies // 229
+var @errors_14 as errors // 230
+var @key_4 as key // 231
+var @parameterAnnotations_4 as parameterAnnotations // 232
+var @typeAnnotations_4 as typeAnnotations // 233
+var @parameterType_4 as parameterType // 236
+var @dependencies_16 as dependencies // 238
+var @isParameterKotlinNullable_21 as isParameterKotlinNullable // 239
+var @isNullable_2 as isNullable // 244
+var @isParameterKotlinNullable_22 as isParameterKotlinNullable // 246
+var @e_4 as e // 253
+var @e_5 as e // 254
+var @parameterAnnotationsPerParameter_7 as parameterAnnotationsPerParameter // 256
+var @annotatedTypes_7 as annotatedTypes // 257
+var @isParameterKotlinNullable_23 as isParameterKotlinNullable // 259
+var @dependencies_17 as dependencies // 260
+var @errors_15 as errors // 261
+var @key_5 as key // 262
+var @parameterAnnotations_5 as parameterAnnotations // 263
+var @typeAnnotations_5 as typeAnnotations // 264
+var @member_5 as member // 265
+var @this_5 as this // 266
+var @parameterType_5 as parameterType // 270
+var @isNullable_3 as isNullable // 275
+var @isParameterKotlinNullable_24 as isParameterKotlinNullable // 277
+var @parameterAnnotationsPerParameter_8 as parameterAnnotationsPerParameter // 285
+var @annotatedTypes_8 as annotatedTypes // 286
+var @isParameterKotlinNullable_25 as isParameterKotlinNullable // 288
+var @dependencies_18 as dependencies // 289
+var @errors_16 as errors // 290
+var @key_6 as key // 291
+var @parameterAnnotations_6 as parameterAnnotations // 292
+var @typeAnnotations_6 as typeAnnotations // 293
+var @member_6 as member // 294
+var @this_6 as this // 295
+var @parameterType_6 as parameterType // 299
+var @isNullable_4 as isNullable // 304
+var @isParameterKotlinNullable_26 as isParameterKotlinNullable // 306
+var @type_3 as type // 314
+var @index_2 as index // 315
+var @dependencies_19 as dependencies // 316
+var @isParameterKotlinNullable_27 as isParameterKotlinNullable // 317
+var @parameterAnnotationsPerParameter_9 as parameterAnnotationsPerParameter // 318
+var @annotatedTypes_9 as annotatedTypes // 319
+var @member_7 as member // 320
+var @errors_17 as errors // 321
+var @this_7 as this // 322
+var @index_3 as index // 323
+var @dependencies_20 as dependencies // 324
+var @isParameterKotlinNullable_28 as isParameterKotlinNullable // 325
+var @parameterAnnotationsPerParameter_10 as parameterAnnotationsPerParameter // 326
+var @annotatedTypes_10 as annotatedTypes // 327
+var @member_8 as member // 328
+var @errors_18 as errors // 329
+var @this_8 as this // 330
+var @dependencies_21 as dependencies // 331
+var @dependencies_22 as dependencies // 332
+var @isParameterKotlinNullable_29 as isParameterKotlinNullable // 334
+var @dependencies_23 as dependencies // 335
+var @errors_19 as errors // 336
+var @parameterAnnotationsPerParameter_11 as parameterAnnotationsPerParameter // 337
+var @annotatedTypes_11 as annotatedTypes // 338
+var @member_9 as member // 340
+var @this_9 as this // 341
+var @parameterAnnotationsPerParameter_12 as parameterAnnotationsPerParameter // 343
+var @annotatedTypes_12 as annotatedTypes // 344
+var @isParameterKotlinNullable_30 as isParameterKotlinNullable // 346
+var @dependencies_24 as dependencies // 347
+var @errors_20 as errors // 348
+var @key_7 as key // 349
+var @parameterAnnotations_7 as parameterAnnotations // 350
+var @typeAnnotations_7 as typeAnnotations // 351
+var @member_10 as member // 352
+var @this_10 as this // 353
+var @parameterType_7 as parameterType // 356
+var @isParameterKotlinNullable_31 as isParameterKotlinNullable // 359
+var @dependencies_25 as dependencies // 360
+var @errors_21 as errors // 361
+var @member_11 as member // 362
+var @this_11 as this // 363
+var @parameterAnnotationsPerParameter_13 as parameterAnnotationsPerParameter // 365
+var @annotatedTypes_13 as annotatedTypes // 366
+var @isParameterKotlinNullable_32 as isParameterKotlinNullable // 368
+var @dependencies_26 as dependencies // 369
+var @errors_22 as errors // 370
+var @key_8 as key // 371
+var @parameterAnnotations_8 as parameterAnnotations // 372
+var @typeAnnotations_8 as typeAnnotations // 373
+var @member_12 as member // 374
+var @this_12 as this // 375
+var @parameterType_8 as parameterType // 378
+var @isParameterKotlinNullable_33 as isParameterKotlinNullable // 380
+var @isParameterKotlinNullable_34 as isParameterKotlinNullable // 385
+var @parameterAnnotationsPerParameter_14 as parameterAnnotationsPerParameter // 386
+var @annotatedTypes_14 as annotatedTypes // 387
+var @isParameterKotlinNullable_35 as isParameterKotlinNullable // 389
+var @dependencies_27 as dependencies // 390
+var @errors_23 as errors // 391
+var @key_9 as key // 393
+var @member_13 as member // 394
+var @this_13 as this // 395
+var @parameterAnnotationsPerParameter_15 as parameterAnnotationsPerParameter // 397
+var @annotatedTypes_15 as annotatedTypes // 398
+var @isParameterKotlinNullable_36 as isParameterKotlinNullable // 400
+var @dependencies_28 as dependencies // 401
+var @errors_24 as errors // 402
+var @key_10 as key // 403
+var @parameterAnnotations_9 as parameterAnnotations // 404
+var @typeAnnotations_9 as typeAnnotations // 405
+var @member_14 as member // 406
+var @this_14 as this // 407
+var @parameterType_9 as parameterType // 410
+var @isParameterKotlinNullable_37 as isParameterKotlinNullable // 412
+var @isNullable_5 as isNullable // 413
+var @isParameterKotlinNullable_38 as isParameterKotlinNullable // 414
+var @isParameterKotlinNullable_39 as isParameterKotlinNullable // 421
+var @parameterAnnotationsPerParameter_16 as parameterAnnotationsPerParameter // 422
+var @annotatedTypes_16 as annotatedTypes // 423
+var @dependencies_29 as dependencies // 425
+var @errors_25 as errors // 426
+var @isNullable_6 as isNullable // 427
+var @key_11 as key // 428
+var @member_15 as member // 429
+var @this_15 as this // 430
+var @parameterAnnotationsPerParameter_17 as parameterAnnotationsPerParameter // 432
+var @annotatedTypes_17 as annotatedTypes // 433
+var @isParameterKotlinNullable_40 as isParameterKotlinNullable // 435
+var @dependencies_30 as dependencies // 436
+var @errors_26 as errors // 437
+var @key_12 as key // 438
+var @parameterAnnotations_10 as parameterAnnotations // 439
+var @typeAnnotations_10 as typeAnnotations // 440
+var @member_16 as member // 441
+var @this_16 as this // 442
+var @parameterType_10 as parameterType // 445
+var @dependencies_31 as dependencies // 447
+var @isParameterKotlinNullable_41 as isParameterKotlinNullable // 448
+var @isNullable_7 as isNullable // 450
+var @isParameterKotlinNullable_42 as isParameterKotlinNullable // 452
+var @dependencies_32 as dependencies // 459
+var @isParameterKotlinNullable_43 as isParameterKotlinNullable // 460
+var @parameterAnnotationsPerParameter_18 as parameterAnnotationsPerParameter // 461
+var @annotatedTypes_18 as annotatedTypes // 462
+var @dependencies_33 as dependencies // 464
+var @errors_27 as errors // 465
+var @member_17 as member // 467
+var @this_17 as this // 468
+var @isParameterKotlinNullable_44 as isParameterKotlinNullable // 470
+var @dependencies_34 as dependencies // 471
+var @errors_28 as errors // 472
+var @parameterAnnotationsPerParameter_19 as parameterAnnotationsPerParameter // 473
+var @annotatedTypes_19 as annotatedTypes // 474
+var @member_18 as member // 476
+var @this_18 as this // 477
+var @annotatedTypes_20 as annotatedTypes // 478
+var @isParameterKotlinNullable_45 as isParameterKotlinNullable // 480
+var @dependencies_35 as dependencies // 481
+var @errors_29 as errors // 482
+var @parameterAnnotationsPerParameter_20 as parameterAnnotationsPerParameter // 483
+var @member_19 as member // 484
+var @this_19 as this // 485
+var @parameterAnnotationsPerParameter_21 as parameterAnnotationsPerParameter // 487
+var @annotatedTypes_21 as annotatedTypes // 488
+var @isParameterKotlinNullable_46 as isParameterKotlinNullable // 490
+var @dependencies_36 as dependencies // 491
+var @errors_30 as errors // 492
+var @typeAnnotations_11 as typeAnnotations // 493
+var @parameterType_11 as parameterType // 494
+var @member_20 as member // 495
+var @this_20 as this // 496
+var @key_13 as key // 497
+var @parameterAnnotationsPerParameter_22 as parameterAnnotationsPerParameter // 499
+var @annotatedTypes_22 as annotatedTypes // 500
+var @isParameterKotlinNullable_47 as isParameterKotlinNullable // 502
+var @dependencies_37 as dependencies // 503
+var @errors_31 as errors // 504
+var @key_14 as key // 505
+var @parameterAnnotations_11 as parameterAnnotations // 506
+var @typeAnnotations_12 as typeAnnotations // 507
+var @member_21 as member // 508
+var @this_21 as this // 509
+var @parameterType_12 as parameterType // 510
+var @parameterAnnotationsPerParameter_23 as parameterAnnotationsPerParameter // 513
+var @annotatedTypes_23 as annotatedTypes // 514
+var @isParameterKotlinNullable_48 as isParameterKotlinNullable // 516
+var @dependencies_38 as dependencies // 517
+var @errors_32 as errors // 518
+var @key_15 as key // 519
+var @parameterAnnotations_12 as parameterAnnotations // 520
+var @typeAnnotations_13 as typeAnnotations // 521
+var @member_22 as member // 522
+var @this_22 as this // 523
+var @errors_33 as errors // 524
+var @isParameterKotlinNullable_49 as isParameterKotlinNullable // 525
+var @dependencies_39 as dependencies // 526
+var @parameterAnnotationsPerParameter_24 as parameterAnnotationsPerParameter // 527
+var @annotatedTypes_24 as annotatedTypes // 528
+var @member_23 as member // 532
+var @this_23 as this // 533
+var @isParameterKotlinNullable_50 as isParameterKotlinNullable // 534
+var @dependencies_40 as dependencies // 535
+var @errors_34 as errors // 536
+var @key_16 as key // 537
+var @parameterAnnotations_13 as parameterAnnotations // 538
+var @typeAnnotations_14 as typeAnnotations // 539
+var @parameterType_13 as parameterType // 543
+var @isNullable_8 as isNullable // 548
+var @isParameterKotlinNullable_51 as isParameterKotlinNullable // 550
+var @e_6 as e // 557
+var @errors_35 as errors // 559
+var @isParameterKotlinNullable_52 as isParameterKotlinNullable // 560
+var @dependencies_41 as dependencies // 561
+var @parameterAnnotationsPerParameter_25 as parameterAnnotationsPerParameter // 562
+var @annotatedTypes_25 as annotatedTypes // 563
+var @member_24 as member // 567
+var @this_24 as this // 568
+var @errors_36 as errors // 569
+var @isParameterKotlinNullable_53 as isParameterKotlinNullable // 570
+var @dependencies_42 as dependencies // 571
+var @parameterAnnotationsPerParameter_26 as parameterAnnotationsPerParameter // 572
+var @annotatedTypes_26 as annotatedTypes // 573
+var @member_25 as member // 577
+var @this_25 as this // 578
+var @isParameterKotlinNullable_54 as isParameterKotlinNullable // 579
+var @dependencies_43 as dependencies // 580
+var @errors_37 as errors // 581
+var @key_17 as key // 582
+var @parameterAnnotations_14 as parameterAnnotations // 583
+var @typeAnnotations_15 as typeAnnotations // 584
+var @parameterType_14 as parameterType // 588
+var @isNullable_9 as isNullable // 593
+var @isParameterKotlinNullable_55 as isParameterKotlinNullable // 595
+var @e_7 as e // 602
+var @errors_38 as errors // 604
+var @isParameterKotlinNullable_56 as isParameterKotlinNullable // 605
+var @dependencies_44 as dependencies // 606
+var @parameterAnnotationsPerParameter_27 as parameterAnnotationsPerParameter // 607
+var @annotatedTypes_27 as annotatedTypes // 608
+var @member_26 as member // 612
+var @this_26 as this // 613
+var @type_4 as type // 614
+var @index_4 as index // 615
+var @dependencies_45 as dependencies // 616
+var @isParameterKotlinNullable_57 as isParameterKotlinNullable // 617
+var @parameterAnnotationsPerParameter_28 as parameterAnnotationsPerParameter // 618
+var @annotatedTypes_28 as annotatedTypes // 619
+var @member_27 as member // 620
+var @errors_39 as errors // 621
+var @this_27 as this // 622
+var @index_5 as index // 625
+var @dependencies_46 as dependencies // 626
+var @isParameterKotlinNullable_58 as isParameterKotlinNullable // 627
+var @parameterAnnotationsPerParameter_29 as parameterAnnotationsPerParameter // 628
+var @annotatedTypes_29 as annotatedTypes // 629
+var @member_28 as member // 630
+var @errors_40 as errors // 631
+var @this_28 as this // 632
+var @type_5 as type // 633
+var @typeAnnotations_16 as typeAnnotations // 634
+var @errors_41 as errors // 636
+var @dependencies_47 as dependencies // 637
+var @isParameterKotlinNullable_59 as isParameterKotlinNullable // 638
+var @annotatedTypes_30 as annotatedTypes // 641
+var @parameterAnnotationsPerParameter_30 as parameterAnnotationsPerParameter // 642
+var @errors_42 as errors // 643
+var @dependencies_48 as dependencies // 644
+var @isParameterKotlinNullable_60 as isParameterKotlinNullable // 645
+var @parameterType_15 as parameterType // 651
+var @annotatedTypes_31 as annotatedTypes // 652
+var @e_8 as e // 657
+var @dependencies_49 as dependencies // 659
+var @isParameterKotlinNullable_61 as isParameterKotlinNullable // 660
+var @errors_43 as errors // 662
+var @e_9 as e // 664
+var @dependencies_50 as dependencies // 666
+var @isParameterKotlinNullable_62 as isParameterKotlinNullable // 667
+var @errors_44 as errors // 669
+var @errors_45 as errors // 671
+var @parameterAnnotationsPerParameter_31 as parameterAnnotationsPerParameter // 672
+var @parameterAnnotations_15 as parameterAnnotations // 674
+var @key_18 as key // 675
+var @isParameterKotlinNullable_63 as isParameterKotlinNullable // 682
+var @isNullable_10 as isNullable // 686
+var @isParameterKotlinNullable_64 as isParameterKotlinNullable // 687
+var @dependencies_51 as dependencies // 690
+var @member_29 as member // 696
+var @this_29 as this // 697
+var @index_6 as index // 698
+var @dependencies_52 as dependencies // 699
+var @isParameterKotlinNullable_65 as isParameterKotlinNullable // 700
+var @parameterAnnotationsPerParameter_32 as parameterAnnotationsPerParameter // 701
+var @annotatedTypes_32 as annotatedTypes // 702
+var @errors_46 as errors // 703
+var @type_6 as type // 704
+var @typeAnnotations_17 as typeAnnotations // 705
+var @errors_47 as errors // 707
+var @dependencies_53 as dependencies // 708
+var @isParameterKotlinNullable_66 as isParameterKotlinNullable // 709
+var @annotatedTypes_33 as annotatedTypes // 712
+var @parameterAnnotationsPerParameter_33 as parameterAnnotationsPerParameter // 713
+var @errors_48 as errors // 714
+var @dependencies_54 as dependencies // 715
+var @isParameterKotlinNullable_67 as isParameterKotlinNullable // 716
+var @parameterType_16 as parameterType // 722
+var @annotatedTypes_34 as annotatedTypes // 723
+var @e_10 as e // 728
+var @dependencies_55 as dependencies // 730
+var @isParameterKotlinNullable_68 as isParameterKotlinNullable // 731
+var @errors_49 as errors // 733
+var @e_11 as e // 735
+var @dependencies_56 as dependencies // 737
+var @isParameterKotlinNullable_69 as isParameterKotlinNullable // 738
+var @errors_50 as errors // 740
+var @errors_51 as errors // 742
+var @parameterAnnotationsPerParameter_34 as parameterAnnotationsPerParameter // 743
+var @parameterAnnotations_16 as parameterAnnotations // 745
+var @key_19 as key // 746
+var @isParameterKotlinNullable_70 as isParameterKotlinNullable // 753
+var @isNullable_11 as isNullable // 757
+var @isParameterKotlinNullable_71 as isParameterKotlinNullable // 758
+var @dependencies_57 as dependencies // 761
+var @member_30 as member // 767
+var @this_30 as this // 768
+var @index_7 as index // 769
+var @dependencies_58 as dependencies // 770
+var @isParameterKotlinNullable_72 as isParameterKotlinNullable // 771
+var @parameterAnnotationsPerParameter_35 as parameterAnnotationsPerParameter // 772
+var @annotatedTypes_35 as annotatedTypes // 773
+var @errors_52 as errors // 774
+var @type_7 as type // 775
+var @parameterType_17 as parameterType // 780
+var @annotatedTypes_36 as annotatedTypes // 781
+var @errors_53 as errors // 787
+var @dependencies_59 as dependencies // 788
+var @isParameterKotlinNullable_73 as isParameterKotlinNullable // 789
+var @annotatedTypes_37 as annotatedTypes // 792
+var @parameterAnnotationsPerParameter_36 as parameterAnnotationsPerParameter // 793
+var @errors_54 as errors // 794
+var @dependencies_60 as dependencies // 795
+var @isParameterKotlinNullable_74 as isParameterKotlinNullable // 796
+var @e_12 as e // 798
+var @dependencies_61 as dependencies // 800
+var @isParameterKotlinNullable_75 as isParameterKotlinNullable // 801
+var @errors_55 as errors // 803
+var @e_13 as e // 805
+var @dependencies_62 as dependencies // 807
+var @isParameterKotlinNullable_76 as isParameterKotlinNullable // 808
+var @errors_56 as errors // 810
+var @member_31 as member // 813
+var @this_31 as this // 814
+var @key_20 as key // 816
+var @parameterAnnotations_17 as parameterAnnotations // 817
+var @typeAnnotations_18 as typeAnnotations // 818
+var @dependencies_63 as dependencies // 822
+var @isParameterKotlinNullable_77 as isParameterKotlinNullable // 823
+var @isNullable_12 as isNullable // 828
+var @isParameterKotlinNullable_78 as isParameterKotlinNullable // 830
+var @index_8 as index // 837
+var @dependencies_64 as dependencies // 838
+var @isParameterKotlinNullable_79 as isParameterKotlinNullable // 839
+var @parameterAnnotationsPerParameter_37 as parameterAnnotationsPerParameter // 840
+var @annotatedTypes_38 as annotatedTypes // 841
+var @errors_57 as errors // 842
+var @type_8 as type // 843
+var @parameterType_18 as parameterType // 845
+var @annotatedTypes_39 as annotatedTypes // 846
+var @e_14 as e // 849
+var @annotatedTypes_40 as annotatedTypes // 850
+var @dependencies_65 as dependencies // 856
+var @isParameterKotlinNullable_80 as isParameterKotlinNullable // 857
+var @errors_58 as errors // 859
+$0
+    @fiber := invokeStatic `org.teavm.runtime.Fiber.current()Lorg/teavm/runtime/Fiber;`
+    @68 := invoke `org.teavm.runtime.Fiber.isResuming()Z` @fiber
+    if @68 != 0 then goto $15 else goto $14
+$1
+  at 'com/google/inject/gee/InjectionPoint.java' 153
+    @errors_2 := nullCheck @errors_1
+    goto $24
+$2
+  at 'com/google/inject/gee/InjectionPoint.java' 135
+    goto $32
+$3
+    @isParameterKotlinNullable_2 := phi @isParameterKotlinNullable_47 from $65, @isParameterKotlinNullable_30 from $37, @isParameterKotlinNullable_33 from $41
+  at 'com/google/inject/gee/InjectionPoint.java' 143
+    @23 := 1
+    goto $7
+    catch com.google.inject.ConfigurationException goto $12
+    catch com.google.inject.internal.ErrorsException goto $13
+$4
+  at 'com/google/inject/gee/InjectionPoint.java' 142
+    goto $36
+    catch com.google.inject.ConfigurationException goto $12
+    catch com.google.inject.internal.ErrorsException goto $13
+$5
+  at 'com/google/inject/gee/InjectionPoint.java' 143
+    @25 := invokeStatic `java.lang.Integer.valueOf(I)Ljava/lang/Integer;` @342
+    @isParameterKotlinNullable_3 := nullCheck @isParameterKotlinNullable_30
+    goto $40
+    catch com.google.inject.ConfigurationException goto $12
+    catch com.google.inject.internal.ErrorsException goto $13
+$6
+  at 'com/google/inject/gee/InjectionPoint.java' 143
+    @27 := 0
+  at unknown location
+    goto $7
+    catch com.google.inject.ConfigurationException goto $12
+    catch com.google.inject.internal.ErrorsException goto $13
+$7
+    @isNullable := phi @23 from $3, @27 from $6
+    @isParameterKotlinNullable_4 := phi @isParameterKotlinNullable_2 from $3, @isParameterKotlinNullable_33 from $6
+  at 'com/google/inject/gee/InjectionPoint.java' 144
+    nop
+    goto $44
+    catch com.google.inject.ConfigurationException goto $12
+    catch com.google.inject.internal.ErrorsException goto $13
+$8
+    @32 := phi @31 from $11, @531 from $69, @576 from $73
+    @errors_3 := phi @errors_26 from $11, @errors_33 from $69, @errors_36 from $73
+    @dependencies_3 := phi @dependencies_31 from $11, @dependencies_39 from $69, @dependencies_42 from $73
+    @isParameterKotlinNullable_5 := phi @isParameterKotlinNullable_41 from $11, @isParameterKotlinNullable_49 from $69, @isParameterKotlinNullable_53 from $73
+  at 'com/google/inject/gee/InjectionPoint.java' 151
+    goto $9
+$9
+    @11 := phi @index_5 from $21, @32 from $8
+    @41 := phi @10 from $21, @215 from $8
+    @annotatedTypes_1 := phi @annotatedTypes_29 from $21, @annotatedTypes_6 from $8
+    @parameterAnnotationsPerParameter_1 := phi @parameterAnnotationsPerParameter_29 from $21, @parameterAnnotationsPerParameter_6 from $8
+    @errors_1 := phi @errors_40 from $21, @errors_3 from $8
+    @dependencies_1 := phi @dependencies_46 from $21, @dependencies_3 from $8
+    @isParameterKotlinNullable_1 := phi @isParameterKotlinNullable_58 from $21, @isParameterKotlinNullable_5 from $8
+  at 'com/google/inject/gee/InjectionPoint.java' 135
+    @47 := nullCheck @41
+    goto $52
+$10
+  at 'com/google/inject/gee/InjectionPoint.java' 137
+    nop
+    @annotatedTypes_39 := nullCheck @annotatedTypes_37
+    @16 := data @annotatedTypes_39 as object
+    @847 = boundCheck @790 upper @16 lower
+    @17 := @16[@847] as object
+    @848 := nullCheck @17
+    goto $56
+    catch com.google.inject.ConfigurationException goto $122
+    catch com.google.inject.internal.ErrorsException goto $123
+$11
+  at 'com/google/inject/gee/InjectionPoint.java' 150
+    goto $8
+$12
+    @e := exception
+    @34 := phi @166 from $3, @498 from $4, @342 from $5, @364 from $6, @188 from $7, @31 from $49, @486 from $60, @486 from $61, @498 from $64, @498 from $65, @342 from $36, @342 from $37, @364 from $40, @364 from $41, @396 from $44, @396 from $45, @431 from $48, @431 from $49
+    @dependencies_4 := phi @dependencies_11 from $3, @dependencies_37 from $4, @dependencies_24 from $5, @dependencies_26 from $6, @dependencies_12 from $7, @dependencies_2 from $45, @dependencies_36 from $60, @dependencies_36 from $61, @dependencies_37 from $64, @dependencies_37 from $65, @dependencies_24 from $36, @dependencies_24 from $37, @dependencies_26 from $40, @dependencies_26 from $41, @dependencies_28 from $44, @dependencies_28 from $45, @dependencies_31 from $48, @dependencies_31 from $49
+    @isParameterKotlinNullable_6 := phi @isParameterKotlinNullable_2 from $3, @isParameterKotlinNullable_47 from $4, @isParameterKotlinNullable_30 from $5, @isParameterKotlinNullable_3 from $5, @isParameterKotlinNullable_33 from $6, @isParameterKotlinNullable_4 from $7, @isParameterKotlinNullable_46 from $60, @isParameterKotlinNullable_46 from $61, @isParameterKotlinNullable_47 from $64, @isParameterKotlinNullable_47 from $65, @isParameterKotlinNullable_30 from $36, @isParameterKotlinNullable_30 from $37, @isParameterKotlinNullable_33 from $40, @isParameterKotlinNullable_33 from $41, @isParameterKotlinNullable_37 from $44, @isParameterKotlinNullable_37 from $45, @isParameterKotlinNullable_41 from $48, @isParameterKotlinNullable_41 from $49
+  at 'com/google/inject/gee/InjectionPoint.java' 147
+    nop
+    @35 := invoke `com.google.inject.ConfigurationException.getErrorMessages()Ljava/util/Collection;` @e
+    @errors_4 := nullCheck @errors_15
+    goto $68
+$13
+    @e_1 := exception
+    @37 := phi @166 from $3, @498 from $4, @342 from $5, @364 from $6, @188 from $7, @31 from $49, @486 from $60, @486 from $61, @498 from $64, @498 from $65, @342 from $36, @342 from $37, @364 from $40, @364 from $41, @396 from $44, @396 from $45, @431 from $48, @431 from $49
+    @dependencies_5 := phi @dependencies_11 from $3, @dependencies_37 from $4, @dependencies_24 from $5, @dependencies_26 from $6, @dependencies_12 from $7, @dependencies_2 from $45, @dependencies_36 from $60, @dependencies_36 from $61, @dependencies_37 from $64, @dependencies_37 from $65, @dependencies_24 from $36, @dependencies_24 from $37, @dependencies_26 from $40, @dependencies_26 from $41, @dependencies_28 from $44, @dependencies_28 from $45, @dependencies_31 from $48, @dependencies_31 from $49
+    @isParameterKotlinNullable_7 := phi @isParameterKotlinNullable_2 from $3, @isParameterKotlinNullable_47 from $4, @isParameterKotlinNullable_30 from $5, @isParameterKotlinNullable_3 from $5, @isParameterKotlinNullable_33 from $6, @isParameterKotlinNullable_4 from $7, @isParameterKotlinNullable_46 from $60, @isParameterKotlinNullable_46 from $61, @isParameterKotlinNullable_47 from $64, @isParameterKotlinNullable_47 from $65, @isParameterKotlinNullable_30 from $36, @isParameterKotlinNullable_30 from $37, @isParameterKotlinNullable_33 from $40, @isParameterKotlinNullable_33 from $41, @isParameterKotlinNullable_37 from $44, @isParameterKotlinNullable_37 from $45, @isParameterKotlinNullable_41 from $48, @isParameterKotlinNullable_41 from $49
+  at 'com/google/inject/gee/InjectionPoint.java' 149
+    nop
+    @38 := invokeVirtual `com.google.inject.internal.ErrorsException.getErrors()Lcom/google/inject/internal/Errors;` @e_1
+    @errors_5 := nullCheck @errors_16
+    goto $72
+$14
+  at 'com/google/inject/gee/InjectionPoint.java' 132
+    nop
+    @dependencies := invokeStatic `com.google.common.collect.Lists.newArrayList()Ljava/util/ArrayList;`
+  at 'com/google/inject/gee/InjectionPoint.java' 133
+    nop
+    @index := 0
+  at 'com/google/inject/gee/InjectionPoint.java' 135
+    nop
+    @type_1 := nullCheck @type
+    goto $16
+$15
+  at 'com/google/inject/gee/InjectionPoint.java' 135
+    @69 := invoke `org.teavm.runtime.Fiber.popInt()I` @fiber
+    switch @69 case 0 goto $18 case 1 goto $22 case 2 goto $26 case 3 goto $30 case 4 goto $34 case 5 goto $38 case 6 goto $42 case 7 goto $46 case 8 goto $50 case 9 goto $54 case 10 goto $58 case 11 goto $62 case 12 goto $66 case 13 goto $70 case 14 goto $74 else goto $14
+$16
+  at 'com/google/inject/gee/InjectionPoint.java' 135
+    @9 := invokeVirtual `com.google.inject.TypeLiteral.getParameterTypes(Ljava/lang/reflect/Member;)Ljava/util/List;` @type_4, @member_27
+    @70 := invoke `org.teavm.runtime.Fiber.isSuspending()Z` @fiber
+    if @70 != 0 then goto $19 else goto $17
+$17
+  at 'com/google/inject/gee/InjectionPoint.java' 135
+    @623 := nullCheck @9
+    goto $20
+$18
+  at 'com/google/inject/gee/InjectionPoint.java' 135
+    @type_3 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @index_2 := invoke `org.teavm.runtime.Fiber.popInt()I` @fiber
+    @dependencies_19 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @isParameterKotlinNullable_27 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @parameterAnnotationsPerParameter_9 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @annotatedTypes_9 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @member_7 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @errors_17 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @this_7 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    goto $16
+$19
+  at 'com/google/inject/gee/InjectionPoint.java' 135
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @this_27
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @errors_39
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @member_27
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @annotatedTypes_28
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @parameterAnnotationsPerParameter_28
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @isParameterKotlinNullable_57
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @dependencies_45
+    invoke `org.teavm.runtime.Fiber.push(I)V` @fiber, @index_4
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @type_4
+    @71 := 0
+    invoke `org.teavm.runtime.Fiber.push(I)V` @fiber, @71
+    @72 := null
+    return @72
+$20
+  at 'com/google/inject/gee/InjectionPoint.java' 135
+    @10 := invokeVirtual `java.util.List.iterator()Ljava/util/Iterator;` @624
+    @73 := invoke `org.teavm.runtime.Fiber.isSuspending()Z` @fiber
+    if @73 != 0 then goto $23 else goto $21
+$21
+  at 'com/google/inject/gee/InjectionPoint.java' 135
+    goto $9
+$22
+  at 'com/google/inject/gee/InjectionPoint.java' 135
+    @40 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @index_3 := invoke `org.teavm.runtime.Fiber.popInt()I` @fiber
+    @dependencies_20 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @isParameterKotlinNullable_28 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @parameterAnnotationsPerParameter_10 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @annotatedTypes_10 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @member_8 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @errors_18 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @this_8 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    goto $20
+$23
+  at 'com/google/inject/gee/InjectionPoint.java' 135
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @this_28
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @errors_40
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @member_28
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @annotatedTypes_29
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @parameterAnnotationsPerParameter_29
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @isParameterKotlinNullable_58
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @dependencies_46
+    invoke `org.teavm.runtime.Fiber.push(I)V` @fiber, @index_5
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @624
+    @74 := 1
+    invoke `org.teavm.runtime.Fiber.push(I)V` @fiber, @74
+    @75 := null
+    return @75
+$24
+  at 'com/google/inject/gee/InjectionPoint.java' 153
+    invoke `com.google.inject.internal.Errors.throwConfigurationExceptionIfErrorsExist()V` @errors_45
+    @76 := invoke `org.teavm.runtime.Fiber.isSuspending()Z` @fiber
+    if @76 != 0 then goto $27 else goto $25
+$25
+  at 'com/google/inject/gee/InjectionPoint.java' 154
+    goto $28
+$26
+  at 'com/google/inject/gee/InjectionPoint.java' 153
+    @errors_2 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @dependencies_21 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    goto $24
+$27
+  at 'com/google/inject/gee/InjectionPoint.java' 153
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @dependencies_48
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @errors_45
+    @77 := 2
+    invoke `org.teavm.runtime.Fiber.push(I)V` @fiber, @77
+    @78 := null
+    return @78
+$28
+  at 'com/google/inject/gee/InjectionPoint.java' 154
+    @13 := invokeStatic `com.google.common.collect.ImmutableList.copyOf(Ljava/util/Collection;)Lcom/google/common/collect/ImmutableList;` @dependencies_54
+    @79 := invoke `org.teavm.runtime.Fiber.isSuspending()Z` @fiber
+    if @79 != 0 then goto $31 else goto $29
+$29
+  at 'com/google/inject/gee/InjectionPoint.java' 154
+    return @13
+$30
+  at 'com/google/inject/gee/InjectionPoint.java' 154
+    @dependencies_22 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    goto $28
+$31
+  at 'com/google/inject/gee/InjectionPoint.java' 154
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @dependencies_54
+    @80 := 3
+    invoke `org.teavm.runtime.Fiber.push(I)V` @fiber, @80
+    @81 := null
+    return @81
+$32
+  at 'com/google/inject/gee/InjectionPoint.java' 135
+    @14 := invokeVirtual `java.util.Iterator.next()Ljava/lang/Object;` @797
+    @82 := invoke `org.teavm.runtime.Fiber.isSuspending()Z` @fiber
+    if @82 != 0 then goto $35 else goto $33
+$33
+  at 'com/google/inject/gee/InjectionPoint.java' 135
+    @parameterType_18 := cast @14 to `Lcom/google/inject/TypeLiteral;`
+  at unknown location
+    goto $10
+$34
+  at 'com/google/inject/gee/InjectionPoint.java' 135
+    @333 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @isParameterKotlinNullable_29 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @dependencies_23 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @errors_19 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @parameterAnnotationsPerParameter_11 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @annotatedTypes_11 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @339 := invoke `org.teavm.runtime.Fiber.popInt()I` @fiber
+    @member_9 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @this_9 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    goto $32
+$35
+  at 'com/google/inject/gee/InjectionPoint.java' 135
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @this
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @member
+    invoke `org.teavm.runtime.Fiber.push(I)V` @fiber, @11
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @annotatedTypes_1
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @parameterAnnotationsPerParameter_1
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @errors_1
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @dependencies_1
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @isParameterKotlinNullable_1
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @47
+    @83 := 4
+    invoke `org.teavm.runtime.Fiber.push(I)V` @fiber, @83
+    @84 := null
+    return @84
+$36
+  at 'com/google/inject/gee/InjectionPoint.java' 142
+    @24 := invokeStatic `com.google.inject.internal.Nullability.hasNullableAnnotation([Ljava/lang/annotation/Annotation;)Z` @typeAnnotations_7
+    @85 := invoke `org.teavm.runtime.Fiber.isSuspending()Z` @fiber
+    if @85 != 0 then goto $39 else goto $37
+    catch com.google.inject.ConfigurationException goto $12
+    catch com.google.inject.internal.ErrorsException goto $13
+$37
+  at 'com/google/inject/gee/InjectionPoint.java' 142
+    if @24 != 0 then goto $3 else goto $5
+    catch com.google.inject.ConfigurationException goto $12
+    catch com.google.inject.internal.ErrorsException goto $13
+$38
+  at 'com/google/inject/gee/InjectionPoint.java' 142
+    @66 := invoke `org.teavm.runtime.Fiber.popInt()I` @fiber
+    @parameterAnnotationsPerParameter_2 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @annotatedTypes_2 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @358 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @isParameterKotlinNullable_31 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @dependencies_25 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @errors_21 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @key := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @typeAnnotations := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @member_11 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @this_11 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    goto $36
+$39
+  at 'com/google/inject/gee/InjectionPoint.java' 142
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @this_10
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @member_10
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @typeAnnotations_7
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @key_7
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @errors_20
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @dependencies_24
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @isParameterKotlinNullable_30
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @345
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @annotatedTypes_12
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @parameterAnnotationsPerParameter_12
+    invoke `org.teavm.runtime.Fiber.push(I)V` @fiber, @342
+    @86 := 5
+    invoke `org.teavm.runtime.Fiber.push(I)V` @fiber, @86
+    @87 := null
+    return @87
+$40
+  at 'com/google/inject/gee/InjectionPoint.java' 143
+    @26 := invokeVirtual `java.util.function.Predicate.test(Ljava/lang/Object;)Z` @isParameterKotlinNullable_33, @381
+    @88 := invoke `org.teavm.runtime.Fiber.isSuspending()Z` @fiber
+    if @88 != 0 then goto $43 else goto $41
+    catch com.google.inject.ConfigurationException goto $12
+    catch com.google.inject.internal.ErrorsException goto $13
+$41
+  at 'com/google/inject/gee/InjectionPoint.java' 143
+    if @26 == 0 then goto $6 else goto $3
+    catch com.google.inject.ConfigurationException goto $12
+    catch com.google.inject.internal.ErrorsException goto $13
+$42
+  at 'com/google/inject/gee/InjectionPoint.java' 143
+    @384 := invoke `org.teavm.runtime.Fiber.popInt()I` @fiber
+    @isParameterKotlinNullable_34 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @parameterAnnotationsPerParameter_14 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @annotatedTypes_14 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @388 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @isParameterKotlinNullable_35 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @dependencies_27 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @errors_23 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @392 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @key_9 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @member_13 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @this_13 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    goto $40
+$43
+  at 'com/google/inject/gee/InjectionPoint.java' 143
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @this_12
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @member_12
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @key_8
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @381
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @errors_22
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @dependencies_26
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @isParameterKotlinNullable_32
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @367
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @annotatedTypes_13
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @parameterAnnotationsPerParameter_13
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @isParameterKotlinNullable_33
+    invoke `org.teavm.runtime.Fiber.push(I)V` @fiber, @364
+    @89 := 6
+    invoke `org.teavm.runtime.Fiber.push(I)V` @fiber, @89
+    @90 := null
+    return @90
+$44
+  at 'com/google/inject/gee/InjectionPoint.java' 144
+    @29 := invoke `com.google.inject.gee.InjectionPoint.newDependency(Lcom/google/inject/Key;ZI)Lcom/google/inject/spi/Dependency;` @this_14, @key_10, @isNullable_5, @396
+    @91 := invoke `org.teavm.runtime.Fiber.isSuspending()Z` @fiber
+    if @91 != 0 then goto $47 else goto $45
+    catch com.google.inject.ConfigurationException goto $12
+    catch com.google.inject.internal.ErrorsException goto $13
+$45
+  at 'com/google/inject/gee/InjectionPoint.java' 144
+    @dependencies_2 := nullCheck @dependencies_28
+    goto $48
+    catch com.google.inject.ConfigurationException goto $12
+    catch com.google.inject.internal.ErrorsException goto $13
+$46
+  at 'com/google/inject/gee/InjectionPoint.java' 144
+    @420 := invoke `org.teavm.runtime.Fiber.popInt()I` @fiber
+    @isParameterKotlinNullable_39 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @parameterAnnotationsPerParameter_16 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @annotatedTypes_16 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @424 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @dependencies_29 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @errors_25 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @isNullable_6 := invoke `org.teavm.runtime.Fiber.popInt()I` @fiber
+    @key_11 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @member_15 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @this_15 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    goto $44
+$47
+  at 'com/google/inject/gee/InjectionPoint.java' 144
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @this_14
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @member_14
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @key_10
+    invoke `org.teavm.runtime.Fiber.push(I)V` @fiber, @isNullable_5
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @errors_24
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @dependencies_28
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @399
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @annotatedTypes_15
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @parameterAnnotationsPerParameter_15
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @isParameterKotlinNullable_37
+    invoke `org.teavm.runtime.Fiber.push(I)V` @fiber, @396
+    @92 := 7
+    invoke `org.teavm.runtime.Fiber.push(I)V` @fiber, @92
+    @93 := null
+    return @93
+$48
+  at 'com/google/inject/gee/InjectionPoint.java' 144
+    invokeVirtual `java.util.List.add(Ljava/lang/Object;)Z` @dependencies_31, @449
+    @94 := invoke `org.teavm.runtime.Fiber.isSuspending()Z` @fiber
+    if @94 != 0 then goto $51 else goto $49
+    catch com.google.inject.ConfigurationException goto $12
+    catch com.google.inject.internal.ErrorsException goto $13
+$49
+  at 'com/google/inject/gee/InjectionPoint.java' 145
+    @30 := 1
+    @31 := @431 + @30 as int
+  at unknown location
+    goto $11
+    catch com.google.inject.ConfigurationException goto $12
+    catch com.google.inject.internal.ErrorsException goto $13
+$50
+  at 'com/google/inject/gee/InjectionPoint.java' 144
+    @458 := invoke `org.teavm.runtime.Fiber.popInt()I` @fiber
+    @dependencies_32 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @isParameterKotlinNullable_43 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @parameterAnnotationsPerParameter_18 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @annotatedTypes_18 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @463 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @dependencies_33 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @errors_27 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @466 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @member_17 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @this_17 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    goto $48
+$51
+  at 'com/google/inject/gee/InjectionPoint.java' 144
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @this_16
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @member_16
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @449
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @errors_26
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @dependencies_30
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @434
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @annotatedTypes_17
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @parameterAnnotationsPerParameter_17
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @isParameterKotlinNullable_41
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @dependencies_31
+    invoke `org.teavm.runtime.Fiber.push(I)V` @fiber, @431
+    @95 := 8
+    invoke `org.teavm.runtime.Fiber.push(I)V` @fiber, @95
+    @96 := null
+    return @96
+$52
+  at 'com/google/inject/gee/InjectionPoint.java' 135
+    @12 := invokeVirtual `java.util.Iterator.hasNext()Z` @47
+    @97 := invoke `org.teavm.runtime.Fiber.isSuspending()Z` @fiber
+    if @97 != 0 then goto $55 else goto $53
+$53
+  at 'com/google/inject/gee/InjectionPoint.java' 135
+    if @12 == 0 then goto $1 else goto $2
+$54
+  at 'com/google/inject/gee/InjectionPoint.java' 135
+    @469 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @isParameterKotlinNullable_44 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @dependencies_34 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @errors_28 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @parameterAnnotationsPerParameter_19 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @annotatedTypes_19 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @475 := invoke `org.teavm.runtime.Fiber.popInt()I` @fiber
+    @member_18 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @this_18 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    goto $52
+$55
+  at 'com/google/inject/gee/InjectionPoint.java' 135
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @this
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @member
+    invoke `org.teavm.runtime.Fiber.push(I)V` @fiber, @11
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @annotatedTypes_1
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @parameterAnnotationsPerParameter_1
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @errors_1
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @dependencies_1
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @isParameterKotlinNullable_1
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @47
+    @98 := 9
+    invoke `org.teavm.runtime.Fiber.push(I)V` @fiber, @98
+    @99 := null
+    return @99
+$56
+  at 'com/google/inject/gee/InjectionPoint.java' 137
+    @typeAnnotations := invokeVirtual `java.lang.reflect.AnnotatedType.getAnnotations()[Ljava/lang/annotation/Annotation;` @50
+    @100 := invoke `org.teavm.runtime.Fiber.isSuspending()Z` @fiber
+    if @100 != 0 then goto $59 else goto $57
+    catch com.google.inject.ConfigurationException goto $79
+    catch com.google.inject.internal.ErrorsException goto $80
+$57
+  at 'com/google/inject/gee/InjectionPoint.java' 138
+    nop
+    @parameterAnnotationsPerParameter_2 := nullCheck @parameterAnnotationsPerParameter_1
+    @19 := data @parameterAnnotationsPerParameter_2 as object
+    @66 = boundCheck @65 upper @19
+    @parameterAnnotations := @19[@66] as object
+  at 'com/google/inject/gee/InjectionPoint.java' 139
+    nop
+    goto $101
+    catch com.google.inject.ConfigurationException goto $79
+    catch com.google.inject.internal.ErrorsException goto $80
+$58
+  at 'com/google/inject/gee/InjectionPoint.java' 137
+    @65 := invoke `org.teavm.runtime.Fiber.popInt()I` @fiber
+    @50 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @annotatedTypes_20 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @479 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @isParameterKotlinNullable_45 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @dependencies_35 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @errors_29 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @parameterAnnotationsPerParameter_20 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @parameterType := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @member_19 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @this_19 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    goto $56
+$59
+  at 'com/google/inject/gee/InjectionPoint.java' 137
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @this
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @member
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @parameterType
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @parameterAnnotationsPerParameter_1
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @errors_1
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @dependencies_1
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @isParameterKotlinNullable_1
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @47
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @annotatedTypes_2
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @50
+    invoke `org.teavm.runtime.Fiber.push(I)V` @fiber, @65
+    @101 := 10
+    invoke `org.teavm.runtime.Fiber.push(I)V` @fiber, @101
+    @102 := null
+    return @102
+$60
+  at 'com/google/inject/gee/InjectionPoint.java' 139
+    @key_13 := invokeStatic `com.google.inject.internal.Annotations.getKey(Lcom/google/inject/TypeLiteral;Ljava/lang/reflect/Member;[Ljava/lang/annotation/Annotation;Lcom/google/inject/internal/Errors;)Lcom/google/inject/Key;` @parameterType_11, @member_20, @parameterAnnotations, @errors_30
+    @103 := invoke `org.teavm.runtime.Fiber.isSuspending()Z` @fiber
+    if @103 != 0 then goto $63 else goto $61
+    catch com.google.inject.ConfigurationException goto $12
+    catch com.google.inject.internal.ErrorsException goto $13
+$61
+  at 'com/google/inject/gee/InjectionPoint.java' 140
+    nop
+  at 'com/google/inject/gee/InjectionPoint.java' 141
+    goto $64
+    catch com.google.inject.ConfigurationException goto $12
+    catch com.google.inject.internal.ErrorsException goto $13
+$62
+  at 'com/google/inject/gee/InjectionPoint.java' 139
+    @486 := invoke `org.teavm.runtime.Fiber.popInt()I` @fiber
+    @parameterAnnotationsPerParameter_21 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @annotatedTypes_21 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @489 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @isParameterKotlinNullable_46 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @dependencies_36 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @errors_30 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @parameterAnnotations := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @typeAnnotations_11 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @parameterType_11 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @member_20 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @this_20 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    goto $60
+$63
+  at 'com/google/inject/gee/InjectionPoint.java' 139
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @this_20
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @member_20
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @parameterType_11
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @typeAnnotations_11
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @parameterAnnotations
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @errors_30
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @dependencies_36
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @isParameterKotlinNullable_46
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @489
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @annotatedTypes_21
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @parameterAnnotationsPerParameter_21
+    invoke `org.teavm.runtime.Fiber.push(I)V` @fiber, @486
+    @104 := 11
+    invoke `org.teavm.runtime.Fiber.push(I)V` @fiber, @104
+    @105 := null
+    return @105
+$64
+  at 'com/google/inject/gee/InjectionPoint.java' 141
+    @22 := invokeStatic `com.google.inject.internal.Nullability.hasNullableAnnotation([Ljava/lang/annotation/Annotation;)Z` @parameterAnnotations_11
+    @106 := invoke `org.teavm.runtime.Fiber.isSuspending()Z` @fiber
+    if @106 != 0 then goto $67 else goto $65
+    catch com.google.inject.ConfigurationException goto $12
+    catch com.google.inject.internal.ErrorsException goto $13
+$65
+  at 'com/google/inject/gee/InjectionPoint.java' 141
+    if @22 != 0 then goto $3 else goto $4
+    catch com.google.inject.ConfigurationException goto $12
+    catch com.google.inject.internal.ErrorsException goto $13
+$66
+  at 'com/google/inject/gee/InjectionPoint.java' 141
+    @512 := invoke `org.teavm.runtime.Fiber.popInt()I` @fiber
+    @parameterAnnotationsPerParameter_23 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @annotatedTypes_23 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @515 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @isParameterKotlinNullable_48 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @dependencies_38 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @errors_32 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @key_15 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @parameterAnnotations_12 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @typeAnnotations_13 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @member_22 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @this_22 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    goto $64
+$67
+  at 'com/google/inject/gee/InjectionPoint.java' 141
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @this_21
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @member_21
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @typeAnnotations_12
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @parameterAnnotations_11
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @key_14
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @errors_31
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @dependencies_37
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @isParameterKotlinNullable_47
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @501
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @annotatedTypes_22
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @parameterAnnotationsPerParameter_22
+    invoke `org.teavm.runtime.Fiber.push(I)V` @fiber, @498
+    @107 := 12
+    invoke `org.teavm.runtime.Fiber.push(I)V` @fiber, @107
+    @108 := null
+    return @108
+$68
+  at 'com/google/inject/gee/InjectionPoint.java' 147
+    invoke `com.google.inject.internal.Errors.merge(Ljava/util/Collection;)Lcom/google/inject/internal/Errors;` @errors_33, @530
+    @109 := invoke `org.teavm.runtime.Fiber.isSuspending()Z` @fiber
+    if @109 != 0 then goto $71 else goto $69
+$69
+  at 'com/google/inject/gee/InjectionPoint.java' 150
+    goto $8
+$70
+  at 'com/google/inject/gee/InjectionPoint.java' 147
+    @errors_35 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @isParameterKotlinNullable_52 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @dependencies_41 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @parameterAnnotationsPerParameter_25 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @annotatedTypes_25 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @564 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @565 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @566 := invoke `org.teavm.runtime.Fiber.popInt()I` @fiber
+    @member_24 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @this_24 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    goto $68
+$71
+  at 'com/google/inject/gee/InjectionPoint.java' 147
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @this_23
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @member_23
+    invoke `org.teavm.runtime.Fiber.push(I)V` @fiber, @531
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @530
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @529
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @annotatedTypes_24
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @parameterAnnotationsPerParameter_24
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @dependencies_39
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @isParameterKotlinNullable_49
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @errors_33
+    @110 := 13
+    invoke `org.teavm.runtime.Fiber.push(I)V` @fiber, @110
+    @111 := null
+    return @111
+$72
+  at 'com/google/inject/gee/InjectionPoint.java' 149
+    invoke `com.google.inject.internal.Errors.merge(Lcom/google/inject/internal/Errors;)Lcom/google/inject/internal/Errors;` @errors_36, @575
+    @112 := invoke `org.teavm.runtime.Fiber.isSuspending()Z` @fiber
+    if @112 != 0 then goto $75 else goto $73
+$73
+  at 'com/google/inject/gee/InjectionPoint.java' 149
+    goto $8
+$74
+  at 'com/google/inject/gee/InjectionPoint.java' 149
+    @errors_38 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @isParameterKotlinNullable_56 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @dependencies_44 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @parameterAnnotationsPerParameter_27 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @annotatedTypes_27 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @609 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @610 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @611 := invoke `org.teavm.runtime.Fiber.popInt()I` @fiber
+    @member_26 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @this_26 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    goto $72
+$75
+  at 'com/google/inject/gee/InjectionPoint.java' 149
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @this_25
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @member_25
+    invoke `org.teavm.runtime.Fiber.push(I)V` @fiber, @576
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @575
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @574
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @annotatedTypes_26
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @parameterAnnotationsPerParameter_26
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @dependencies_42
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @isParameterKotlinNullable_53
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @errors_36
+    @113 := 14
+    invoke `org.teavm.runtime.Fiber.push(I)V` @fiber, @113
+    @114 := null
+    return @114
+$76
+    @isParameterKotlinNullable_2 := phi @isParameterKotlinNullable_1 from $98, @isParameterKotlinNullable_1 from $94, @isParameterKotlinNullable_3 from $90
+  at 'com/google/inject/gee/InjectionPoint.java' 143
+    @23 := 1
+    goto $88
+    catch com.google.inject.ConfigurationException goto $79
+    catch com.google.inject.internal.ErrorsException goto $80
+$77
+  at 'com/google/inject/gee/InjectionPoint.java' 150
+    goto $111
+$78
+  at 'com/google/inject/gee/InjectionPoint.java' 147
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @this
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @member
+    invoke `org.teavm.runtime.Fiber.push(I)V` @fiber, @34
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @35
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @47
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @annotatedTypes_2
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @parameterAnnotationsPerParameter_2
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @dependencies_4
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @isParameterKotlinNullable_6
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @errors_4
+    @110 := 13
+    invoke `org.teavm.runtime.Fiber.push(I)V` @fiber, @110
+    @111 := null
+    return @111
+$79
+    @e := exception
+    @34 := phi @66 from $57, @66 from $76, @66 from $100, @66 from $96, @66 from $92, @66 from $88, @31 from $82, @66 from $101, @66 from $102, @66 from $97, @66 from $98, @66 from $93, @66 from $94, @66 from $89, @66 from $90, @66 from $85, @66 from $86, @66 from $81, @66 from $82
+    @dependencies_4 := phi @dependencies_1 from $76, @dependencies_1 from $100, @dependencies_1 from $96, @dependencies_1 from $92, @dependencies_1 from $88, @dependencies_2 from $86, @dependencies_1 from $56, @dependencies_1 from $57, @dependencies_1 from $101, @dependencies_1 from $102, @dependencies_1 from $97, @dependencies_1 from $98, @dependencies_1 from $93, @dependencies_1 from $94, @dependencies_1 from $89, @dependencies_1 from $90, @dependencies_1 from $85, @dependencies_1 from $86, @dependencies_2 from $81, @dependencies_2 from $82
+    @isParameterKotlinNullable_6 := phi @isParameterKotlinNullable_2 from $76, @isParameterKotlinNullable_1 from $100, @isParameterKotlinNullable_1 from $96, @isParameterKotlinNullable_3 from $96, @isParameterKotlinNullable_3 from $92, @isParameterKotlinNullable_4 from $88, @isParameterKotlinNullable_1 from $56, @isParameterKotlinNullable_1 from $57, @isParameterKotlinNullable_1 from $101, @isParameterKotlinNullable_1 from $102, @isParameterKotlinNullable_1 from $97, @isParameterKotlinNullable_1 from $98, @isParameterKotlinNullable_1 from $93, @isParameterKotlinNullable_1 from $94, @isParameterKotlinNullable_3 from $89, @isParameterKotlinNullable_3 from $90, @isParameterKotlinNullable_4 from $85, @isParameterKotlinNullable_4 from $86, @isParameterKotlinNullable_4 from $81, @isParameterKotlinNullable_4 from $82
+  at 'com/google/inject/gee/InjectionPoint.java' 147
+    nop
+    @35 := invoke `com.google.inject.ConfigurationException.getErrorMessages()Ljava/util/Collection;` @e
+    @errors_4 := nullCheck @errors_1
+    invoke `com.google.inject.internal.Errors.merge(Ljava/util/Collection;)Lcom/google/inject/internal/Errors;` @errors_4, @35
+    @109 := invoke `org.teavm.runtime.Fiber.isSuspending()Z` @fiber
+    if @109 != 0 then goto $78 else goto $77
+$80
+    @e_1 := exception
+    @37 := phi @66 from $57, @66 from $76, @66 from $100, @66 from $96, @66 from $92, @66 from $88, @31 from $82, @66 from $101, @66 from $102, @66 from $97, @66 from $98, @66 from $93, @66 from $94, @66 from $89, @66 from $90, @66 from $85, @66 from $86, @66 from $81, @66 from $82
+    @dependencies_5 := phi @dependencies_1 from $76, @dependencies_1 from $100, @dependencies_1 from $96, @dependencies_1 from $92, @dependencies_1 from $88, @dependencies_2 from $86, @dependencies_1 from $56, @dependencies_1 from $57, @dependencies_1 from $101, @dependencies_1 from $102, @dependencies_1 from $97, @dependencies_1 from $98, @dependencies_1 from $93, @dependencies_1 from $94, @dependencies_1 from $89, @dependencies_1 from $90, @dependencies_1 from $85, @dependencies_1 from $86, @dependencies_2 from $81, @dependencies_2 from $82
+    @isParameterKotlinNullable_7 := phi @isParameterKotlinNullable_2 from $76, @isParameterKotlinNullable_1 from $100, @isParameterKotlinNullable_1 from $96, @isParameterKotlinNullable_3 from $96, @isParameterKotlinNullable_3 from $92, @isParameterKotlinNullable_4 from $88, @isParameterKotlinNullable_1 from $56, @isParameterKotlinNullable_1 from $57, @isParameterKotlinNullable_1 from $101, @isParameterKotlinNullable_1 from $102, @isParameterKotlinNullable_1 from $97, @isParameterKotlinNullable_1 from $98, @isParameterKotlinNullable_1 from $93, @isParameterKotlinNullable_1 from $94, @isParameterKotlinNullable_3 from $89, @isParameterKotlinNullable_3 from $90, @isParameterKotlinNullable_4 from $85, @isParameterKotlinNullable_4 from $86, @isParameterKotlinNullable_4 from $81, @isParameterKotlinNullable_4 from $82
+  at 'com/google/inject/gee/InjectionPoint.java' 149
+    nop
+    @38 := invokeVirtual `com.google.inject.internal.ErrorsException.getErrors()Lcom/google/inject/internal/Errors;` @e_1
+    @errors_5 := nullCheck @errors_1
+    invoke `com.google.inject.internal.Errors.merge(Lcom/google/inject/internal/Errors;)Lcom/google/inject/internal/Errors;` @errors_5, @38
+    @112 := invoke `org.teavm.runtime.Fiber.isSuspending()Z` @fiber
+    if @112 != 0 then goto $113 else goto $112
+$81
+  at 'com/google/inject/gee/InjectionPoint.java' 144
+    invokeVirtual `java.util.List.add(Ljava/lang/Object;)Z` @dependencies_2, @29
+    @94 := invoke `org.teavm.runtime.Fiber.isSuspending()Z` @fiber
+    if @94 != 0 then goto $83 else goto $82
+    catch com.google.inject.ConfigurationException goto $79
+    catch com.google.inject.internal.ErrorsException goto $80
+$82
+  at 'com/google/inject/gee/InjectionPoint.java' 145
+    @30 := 1
+    @31 := @66 + @30 as int
+  at unknown location
+    goto $84
+    catch com.google.inject.ConfigurationException goto $79
+    catch com.google.inject.internal.ErrorsException goto $80
+$83
+  at 'com/google/inject/gee/InjectionPoint.java' 144
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @this
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @member
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @29
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @errors_1
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @dependencies_1
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @47
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @annotatedTypes_2
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @parameterAnnotationsPerParameter_2
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @isParameterKotlinNullable_4
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @dependencies_2
+    invoke `org.teavm.runtime.Fiber.push(I)V` @fiber, @66
+    @95 := 8
+    invoke `org.teavm.runtime.Fiber.push(I)V` @fiber, @95
+    @96 := null
+    return @96
+$84
+  at 'com/google/inject/gee/InjectionPoint.java' 150
+    goto $111
+$85
+  at 'com/google/inject/gee/InjectionPoint.java' 144
+    @29 := invoke `com.google.inject.gee.InjectionPoint.newDependency(Lcom/google/inject/Key;ZI)Lcom/google/inject/spi/Dependency;` @this, @key, @isNullable, @66
+    @91 := invoke `org.teavm.runtime.Fiber.isSuspending()Z` @fiber
+    if @91 != 0 then goto $87 else goto $86
+    catch com.google.inject.ConfigurationException goto $79
+    catch com.google.inject.internal.ErrorsException goto $80
+$86
+  at 'com/google/inject/gee/InjectionPoint.java' 144
+    @dependencies_2 := nullCheck @dependencies_1
+    goto $81
+    catch com.google.inject.ConfigurationException goto $79
+    catch com.google.inject.internal.ErrorsException goto $80
+$87
+  at 'com/google/inject/gee/InjectionPoint.java' 144
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @this
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @member
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @key
+    invoke `org.teavm.runtime.Fiber.push(I)V` @fiber, @isNullable
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @errors_1
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @dependencies_1
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @47
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @annotatedTypes_2
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @parameterAnnotationsPerParameter_2
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @isParameterKotlinNullable_4
+    invoke `org.teavm.runtime.Fiber.push(I)V` @fiber, @66
+    @92 := 7
+    invoke `org.teavm.runtime.Fiber.push(I)V` @fiber, @92
+    @93 := null
+    return @93
+$88
+    @isNullable := phi @23 from $76, @27 from $92
+    @isParameterKotlinNullable_4 := phi @isParameterKotlinNullable_2 from $76, @isParameterKotlinNullable_3 from $92
+  at 'com/google/inject/gee/InjectionPoint.java' 144
+    nop
+    goto $85
+    catch com.google.inject.ConfigurationException goto $79
+    catch com.google.inject.internal.ErrorsException goto $80
+$89
+  at 'com/google/inject/gee/InjectionPoint.java' 143
+    @26 := invokeVirtual `java.util.function.Predicate.test(Ljava/lang/Object;)Z` @isParameterKotlinNullable_3, @25
+    @88 := invoke `org.teavm.runtime.Fiber.isSuspending()Z` @fiber
+    if @88 != 0 then goto $91 else goto $90
+    catch com.google.inject.ConfigurationException goto $79
+    catch com.google.inject.internal.ErrorsException goto $80
+$90
+  at 'com/google/inject/gee/InjectionPoint.java' 143
+    if @26 == 0 then goto $92 else goto $76
+    catch com.google.inject.ConfigurationException goto $79
+    catch com.google.inject.internal.ErrorsException goto $80
+$91
+  at 'com/google/inject/gee/InjectionPoint.java' 143
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @this
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @member
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @key
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @25
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @errors_1
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @dependencies_1
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @isParameterKotlinNullable_1
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @47
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @annotatedTypes_2
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @parameterAnnotationsPerParameter_2
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @isParameterKotlinNullable_3
+    invoke `org.teavm.runtime.Fiber.push(I)V` @fiber, @66
+    @89 := 6
+    invoke `org.teavm.runtime.Fiber.push(I)V` @fiber, @89
+    @90 := null
+    return @90
+$92
+  at 'com/google/inject/gee/InjectionPoint.java' 143
+    @27 := 0
+  at unknown location
+    goto $88
+    catch com.google.inject.ConfigurationException goto $79
+    catch com.google.inject.internal.ErrorsException goto $80
+$93
+  at 'com/google/inject/gee/InjectionPoint.java' 142
+    @24 := invokeStatic `com.google.inject.internal.Nullability.hasNullableAnnotation([Ljava/lang/annotation/Annotation;)Z` @typeAnnotations
+    @85 := invoke `org.teavm.runtime.Fiber.isSuspending()Z` @fiber
+    if @85 != 0 then goto $95 else goto $94
+    catch com.google.inject.ConfigurationException goto $79
+    catch com.google.inject.internal.ErrorsException goto $80
+$94
+  at 'com/google/inject/gee/InjectionPoint.java' 142
+    if @24 != 0 then goto $76 else goto $96
+    catch com.google.inject.ConfigurationException goto $79
+    catch com.google.inject.internal.ErrorsException goto $80
+$95
+  at 'com/google/inject/gee/InjectionPoint.java' 142
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @this
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @member
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @typeAnnotations
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @key
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @errors_1
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @dependencies_1
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @isParameterKotlinNullable_1
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @47
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @annotatedTypes_2
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @parameterAnnotationsPerParameter_2
+    invoke `org.teavm.runtime.Fiber.push(I)V` @fiber, @66
+    @86 := 5
+    invoke `org.teavm.runtime.Fiber.push(I)V` @fiber, @86
+    @87 := null
+    return @87
+$96
+  at 'com/google/inject/gee/InjectionPoint.java' 143
+    @25 := invokeStatic `java.lang.Integer.valueOf(I)Ljava/lang/Integer;` @66
+    @isParameterKotlinNullable_3 := nullCheck @isParameterKotlinNullable_1
+    goto $89
+    catch com.google.inject.ConfigurationException goto $79
+    catch com.google.inject.internal.ErrorsException goto $80
+$97
+  at 'com/google/inject/gee/InjectionPoint.java' 141
+    @22 := invokeStatic `com.google.inject.internal.Nullability.hasNullableAnnotation([Ljava/lang/annotation/Annotation;)Z` @parameterAnnotations
+    @106 := invoke `org.teavm.runtime.Fiber.isSuspending()Z` @fiber
+    if @106 != 0 then goto $99 else goto $98
+    catch com.google.inject.ConfigurationException goto $79
+    catch com.google.inject.internal.ErrorsException goto $80
+$98
+  at 'com/google/inject/gee/InjectionPoint.java' 141
+    if @22 != 0 then goto $76 else goto $100
+    catch com.google.inject.ConfigurationException goto $79
+    catch com.google.inject.internal.ErrorsException goto $80
+$99
+  at 'com/google/inject/gee/InjectionPoint.java' 141
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @this
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @member
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @typeAnnotations
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @parameterAnnotations
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @key
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @errors_1
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @dependencies_1
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @isParameterKotlinNullable_1
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @47
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @annotatedTypes_2
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @parameterAnnotationsPerParameter_2
+    invoke `org.teavm.runtime.Fiber.push(I)V` @fiber, @66
+    @107 := 12
+    invoke `org.teavm.runtime.Fiber.push(I)V` @fiber, @107
+    @108 := null
+    return @108
+$100
+  at 'com/google/inject/gee/InjectionPoint.java' 142
+    goto $93
+    catch com.google.inject.ConfigurationException goto $79
+    catch com.google.inject.internal.ErrorsException goto $80
+$101
+  at 'com/google/inject/gee/InjectionPoint.java' 139
+    @key := invokeStatic `com.google.inject.internal.Annotations.getKey(Lcom/google/inject/TypeLiteral;Ljava/lang/reflect/Member;[Ljava/lang/annotation/Annotation;Lcom/google/inject/internal/Errors;)Lcom/google/inject/Key;` @parameterType, @member, @parameterAnnotations, @errors_1
+    @103 := invoke `org.teavm.runtime.Fiber.isSuspending()Z` @fiber
+    if @103 != 0 then goto $103 else goto $102
+    catch com.google.inject.ConfigurationException goto $79
+    catch com.google.inject.internal.ErrorsException goto $80
+$102
+  at 'com/google/inject/gee/InjectionPoint.java' 140
+    nop
+  at 'com/google/inject/gee/InjectionPoint.java' 141
+    goto $97
+    catch com.google.inject.ConfigurationException goto $79
+    catch com.google.inject.internal.ErrorsException goto $80
+$103
+  at 'com/google/inject/gee/InjectionPoint.java' 139
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @this
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @member
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @parameterType
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @typeAnnotations
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @parameterAnnotations
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @errors_1
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @dependencies_1
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @isParameterKotlinNullable_1
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @47
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @annotatedTypes_2
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @parameterAnnotationsPerParameter_2
+    invoke `org.teavm.runtime.Fiber.push(I)V` @fiber, @66
+    @104 := 11
+    invoke `org.teavm.runtime.Fiber.push(I)V` @fiber, @104
+    @105 := null
+    return @105
+$104
+  at 'com/google/inject/gee/InjectionPoint.java' 135
+    @parameterType := cast @14 to `Lcom/google/inject/TypeLiteral;`
+  at unknown location
+    goto $106
+$105
+  at 'com/google/inject/gee/InjectionPoint.java' 135
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @this
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @member
+    invoke `org.teavm.runtime.Fiber.push(I)V` @fiber, @11
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @annotatedTypes_1
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @parameterAnnotationsPerParameter_1
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @errors_1
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @dependencies_1
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @isParameterKotlinNullable_1
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @47
+    @83 := 4
+    invoke `org.teavm.runtime.Fiber.push(I)V` @fiber, @83
+    @84 := null
+    return @84
+$106
+  at 'com/google/inject/gee/InjectionPoint.java' 137
+    nop
+    @annotatedTypes_2 := nullCheck @annotatedTypes_1
+    @16 := data @annotatedTypes_2 as object
+    @65 = boundCheck @11 upper @16 lower
+    @17 := @16[@65] as object
+    @50 := nullCheck @17
+    goto $56
+    catch com.google.inject.ConfigurationException goto $116
+    catch com.google.inject.internal.ErrorsException goto $117
+$107
+  at 'com/google/inject/gee/InjectionPoint.java' 135
+    if @12 == 0 then goto $108 else goto $109
+$108
+  at 'com/google/inject/gee/InjectionPoint.java' 153
+    @errors_2 := nullCheck @errors_1
+    goto $24
+$109
+  at 'com/google/inject/gee/InjectionPoint.java' 135
+    @14 := invokeVirtual `java.util.Iterator.next()Ljava/lang/Object;` @47
+    @82 := invoke `org.teavm.runtime.Fiber.isSuspending()Z` @fiber
+    if @82 != 0 then goto $105 else goto $104
+$110
+  at 'com/google/inject/gee/InjectionPoint.java' 135
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @this
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @member
+    invoke `org.teavm.runtime.Fiber.push(I)V` @fiber, @11
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @annotatedTypes_1
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @parameterAnnotationsPerParameter_1
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @errors_1
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @dependencies_1
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @isParameterKotlinNullable_1
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @47
+    @98 := 9
+    invoke `org.teavm.runtime.Fiber.push(I)V` @fiber, @98
+    @99 := null
+    return @99
+$111
+    @32 := phi @31 from $84, @34 from $77, @37 from $112, @34 from $114, @37 from $118
+    @errors_3 := phi @errors_1 from $84, @errors_4 from $77, @errors_5 from $112, @errors_4 from $114, @errors_5 from $118
+    @dependencies_3 := phi @dependencies_2 from $84, @dependencies_4 from $77, @dependencies_5 from $112, @dependencies_4 from $114, @dependencies_5 from $118
+    @isParameterKotlinNullable_5 := phi @isParameterKotlinNullable_4 from $84, @isParameterKotlinNullable_6 from $77, @isParameterKotlinNullable_7 from $112, @isParameterKotlinNullable_6 from $114, @isParameterKotlinNullable_7 from $118
+  at 'com/google/inject/gee/InjectionPoint.java' 135
+    @11 := @32
+    @41 := @47
+    @annotatedTypes_1 := @annotatedTypes_2
+    @parameterAnnotationsPerParameter_1 := @parameterAnnotationsPerParameter_2
+    @errors_1 := @errors_3
+    @dependencies_1 := @dependencies_3
+    @isParameterKotlinNullable_1 := @isParameterKotlinNullable_5
+    @47 := nullCheck @41
+    @12 := invokeVirtual `java.util.Iterator.hasNext()Z` @47
+    @97 := invoke `org.teavm.runtime.Fiber.isSuspending()Z` @fiber
+    if @97 != 0 then goto $110 else goto $107
+$112
+  at 'com/google/inject/gee/InjectionPoint.java' 135
+    goto $111
+$113
+  at 'com/google/inject/gee/InjectionPoint.java' 149
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @this
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @member
+    invoke `org.teavm.runtime.Fiber.push(I)V` @fiber, @37
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @38
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @47
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @annotatedTypes_2
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @parameterAnnotationsPerParameter_2
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @dependencies_5
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @isParameterKotlinNullable_7
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @errors_5
+    @113 := 14
+    invoke `org.teavm.runtime.Fiber.push(I)V` @fiber, @113
+    @114 := null
+    return @114
+$114
+  at 'com/google/inject/gee/InjectionPoint.java' 150
+    goto $111
+$115
+  at 'com/google/inject/gee/InjectionPoint.java' 147
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @this
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @member
+    invoke `org.teavm.runtime.Fiber.push(I)V` @fiber, @34
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @35
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @47
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @annotatedTypes_2
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @parameterAnnotationsPerParameter_2
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @dependencies_4
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @isParameterKotlinNullable_6
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @errors_4
+    @110 := 13
+    invoke `org.teavm.runtime.Fiber.push(I)V` @fiber, @110
+    @111 := null
+    return @111
+$116
+    @e := exception
+    @34 := phi 
+    @dependencies_4 := phi @dependencies_1 from $106
+    @isParameterKotlinNullable_6 := phi @isParameterKotlinNullable_1 from $106
+  at 'com/google/inject/gee/InjectionPoint.java' 147
+    nop
+    @35 := invoke `com.google.inject.ConfigurationException.getErrorMessages()Ljava/util/Collection;` @e
+    @errors_4 := nullCheck @errors_1
+    invoke `com.google.inject.internal.Errors.merge(Ljava/util/Collection;)Lcom/google/inject/internal/Errors;` @errors_4, @35
+    @109 := invoke `org.teavm.runtime.Fiber.isSuspending()Z` @fiber
+    if @109 != 0 then goto $115 else goto $114
+$117
+    @e_1 := exception
+    @37 := phi 
+    @dependencies_5 := phi @dependencies_1 from $106
+    @isParameterKotlinNullable_7 := phi @isParameterKotlinNullable_1 from $106
+  at 'com/google/inject/gee/InjectionPoint.java' 149
+    nop
+    @38 := invokeVirtual `com.google.inject.internal.ErrorsException.getErrors()Lcom/google/inject/internal/Errors;` @e_1
+    @errors_5 := nullCheck @errors_1
+    invoke `com.google.inject.internal.Errors.merge(Lcom/google/inject/internal/Errors;)Lcom/google/inject/internal/Errors;` @errors_5, @38
+    @112 := invoke `org.teavm.runtime.Fiber.isSuspending()Z` @fiber
+    if @112 != 0 then goto $119 else goto $118
+$118
+  at 'com/google/inject/gee/InjectionPoint.java' 149
+    goto $111
+$119
+  at 'com/google/inject/gee/InjectionPoint.java' 149
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @this
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @member
+    invoke `org.teavm.runtime.Fiber.push(I)V` @fiber, @37
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @38
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @47
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @annotatedTypes_2
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @parameterAnnotationsPerParameter_2
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @dependencies_5
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @isParameterKotlinNullable_7
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @errors_5
+    @113 := 14
+    invoke `org.teavm.runtime.Fiber.push(I)V` @fiber, @113
+    @114 := null
+    return @114
+$120
+  at 'com/google/inject/gee/InjectionPoint.java' 150
+    goto $128
+$121
+  at 'com/google/inject/gee/InjectionPoint.java' 147
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @this_31
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @member_31
+    invoke `org.teavm.runtime.Fiber.push(I)V` @fiber, @855
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @858
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @797
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @annotatedTypes_40
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @parameterAnnotationsPerParameter_2
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @dependencies_4
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @isParameterKotlinNullable_6
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @errors_4
+    @110 := 13
+    invoke `org.teavm.runtime.Fiber.push(I)V` @fiber, @110
+    @111 := null
+    return @111
+$122
+    @e_14 := exception
+    @855 := phi 
+    @dependencies_65 := phi @dependencies_60 from $10
+    @isParameterKotlinNullable_80 := phi @isParameterKotlinNullable_74 from $10
+  at 'com/google/inject/gee/InjectionPoint.java' 147
+    nop
+    @858 := invoke `com.google.inject.ConfigurationException.getErrorMessages()Ljava/util/Collection;` @e_14
+    @errors_58 := nullCheck @errors_54
+    invoke `com.google.inject.internal.Errors.merge(Ljava/util/Collection;)Lcom/google/inject/internal/Errors;` @errors_58, @858
+    @860 := invoke `org.teavm.runtime.Fiber.isSuspending()Z` @fiber
+    if @860 != 0 then goto $121 else goto $120
+$123
+    @e_1 := exception
+    @37 := phi 
+    @dependencies_5 := phi @dependencies_60 from $10
+    @isParameterKotlinNullable_7 := phi @isParameterKotlinNullable_74 from $10
+  at 'com/google/inject/gee/InjectionPoint.java' 149
+    nop
+    @38 := invokeVirtual `com.google.inject.internal.ErrorsException.getErrors()Lcom/google/inject/internal/Errors;` @e_1
+    @errors_5 := nullCheck @errors_1
+    invoke `com.google.inject.internal.Errors.merge(Lcom/google/inject/internal/Errors;)Lcom/google/inject/internal/Errors;` @errors_5, @38
+    @112 := invoke `org.teavm.runtime.Fiber.isSuspending()Z` @fiber
+    if @112 != 0 then goto $130 else goto $129
+$124
+  at 'com/google/inject/gee/InjectionPoint.java' 135
+    if @12 == 0 then goto $125 else goto $126
+$125
+  at 'com/google/inject/gee/InjectionPoint.java' 153
+    @errors_2 := nullCheck @errors_1
+    goto $24
+$126
+  at 'com/google/inject/gee/InjectionPoint.java' 135
+    goto $32
+$127
+  at 'com/google/inject/gee/InjectionPoint.java' 135
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @this
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @member
+    invoke `org.teavm.runtime.Fiber.push(I)V` @fiber, @11
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @annotatedTypes_1
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @parameterAnnotationsPerParameter_1
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @errors_1
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @dependencies_1
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @isParameterKotlinNullable_1
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @47
+    @98 := 9
+    invoke `org.teavm.runtime.Fiber.push(I)V` @fiber, @98
+    @99 := null
+    return @99
+$128
+    @32 := phi @855 from $120, @37 from $129
+    @errors_3 := phi @errors_58 from $120, @errors_5 from $129
+    @dependencies_3 := phi @dependencies_65 from $120, @dependencies_5 from $129
+    @isParameterKotlinNullable_5 := phi @isParameterKotlinNullable_80 from $120, @isParameterKotlinNullable_7 from $129
+  at 'com/google/inject/gee/InjectionPoint.java' 135
+    @11 := @32
+    @41 := @47
+    @annotatedTypes_1 := @annotatedTypes_2
+    @parameterAnnotationsPerParameter_1 := @parameterAnnotationsPerParameter_2
+    @errors_1 := @errors_3
+    @dependencies_1 := @dependencies_3
+    @isParameterKotlinNullable_1 := @isParameterKotlinNullable_5
+    @47 := nullCheck @41
+    @12 := invokeVirtual `java.util.Iterator.hasNext()Z` @47
+    @97 := invoke `org.teavm.runtime.Fiber.isSuspending()Z` @fiber
+    if @97 != 0 then goto $127 else goto $124
+$129
+  at 'com/google/inject/gee/InjectionPoint.java' 135
+    goto $128
+$130
+  at 'com/google/inject/gee/InjectionPoint.java' 149
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @this
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @member
+    invoke `org.teavm.runtime.Fiber.push(I)V` @fiber, @37
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @38
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @47
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @annotatedTypes_2
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @parameterAnnotationsPerParameter_2
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @dependencies_5
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @isParameterKotlinNullable_7
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @errors_5
+    @113 := 14
+    invoke `org.teavm.runtime.Fiber.push(I)V` @fiber, @113
+    @114 := null
+    return @114
+
+[INFO] ------------------------------------------------------------------------
+[ERROR] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  24.579 s
+[INFO] Finished at: 2026-11-15T21:43:53+02:00
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.teavm:teavm-maven-plugin:0.16.0:compile (wasi-compile) on project wasi-experiment: Unexpected error occurred: java.lang.AssertionError: Variable used before definition: @parameterAnnotationsPerParameter at $121 -> [Help 1]
+org.apache.maven.lifecycle.LifecycleExecutionException: Failed to execute goal org.teavm:teavm-maven-plugin:0.16.0:compile (wasi-compile) on project wasi-experiment: Unexpected error occurred
+    at org.apache.maven.lifecycle.internal.MojoExecutor.doExecute2(MojoExecutor.java:346)
+    at org.apache.maven.lifecycle.internal.MojoExecutor.doExecute(MojoExecutor.java:310)
+    at org.apache.maven.lifecycle.internal.MojoExecutor.execute(MojoExecutor.java:214)
+    at org.apache.maven.lifecycle.internal.MojoExecutor.execute(MojoExecutor.java:179)
+    at org.apache.maven.lifecycle.internal.MojoExecutor$1.run(MojoExecutor.java:168)
+    at org.apache.maven.plugin.DefaultMojosExecutionStrategy.execute(DefaultMojosExecutionStrategy.java:39)
+    at org.apache.maven.lifecycle.internal.MojoExecutor.execute(MojoExecutor.java:165)
+    at org.apache.maven.lifecycle.internal.LifecycleModuleBuilder.buildProject(LifecycleModuleBuilder.java:110)
+    at org.apache.maven.lifecycle.internal.LifecycleModuleBuilder.buildProject(LifecycleModuleBuilder.java:76)
+    at org.apache.maven.lifecycle.internal.builder.singlethreaded.SingleThreadedBuilder.build(SingleThreadedBuilder.java:61)
+    at org.apache.maven.lifecycle.internal.DefaultLifecycleStarter.execute(DefaultLifecycleStarter.java:123)
+    at org.apache.maven.DefaultMaven.doExecute(DefaultMaven.java:311)
+    at org.apache.maven.DefaultMaven.doExecute(DefaultMaven.java:226)
+    at org.apache.maven.DefaultMaven.execute(DefaultMaven.java:149)
+    at org.apache.maven.cling.invoker.mvn.MavenInvoker.doExecute(MavenInvoker.java:452)
+    at org.apache.maven.cling.invoker.mvn.MavenInvoker.execute(MavenInvoker.java:97)
+    at org.apache.maven.cling.invoker.mvn.MavenInvoker.execute(MavenInvoker.java:81)
+    at org.apache.maven.cling.invoker.LookupInvoker.doInvoke(LookupInvoker.java:170)
+    at org.apache.maven.cling.invoker.LookupInvoker.invoke(LookupInvoker.java:139)
+    at org.apache.maven.cling.ClingSupport.run(ClingSupport.java:76)
+    at org.apache.maven.cling.MavenCling.main(MavenCling.java:72)
+    at jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+    at java.lang.reflect.Method.invoke(Method.java:565)
+    at org.codehaus.plexus.classworlds.launcher.Launcher.launchEnhanced(Launcher.java:255)
+    at org.codehaus.plexus.classworlds.launcher.Launcher.launch(Launcher.java:201)
+    at org.codehaus.plexus.classworlds.launcher.Launcher.mainWithExitCode(Launcher.java:362)
+    at org.codehaus.plexus.classworlds.launcher.Launcher.main(Launcher.java:314)
+Caused by: org.apache.maven.plugin.MojoExecutionException: Unexpected error occurred
+    at org.teavm.maven.TeaVMCompileMojo.executeWithBuilder(TeaVMCompileMojo.java:379)
+    at org.teavm.maven.TeaVMCompileMojo.execute(TeaVMCompileMojo.java:308)
+    at org.apache.maven.plugin.DefaultBuildPluginManager.executeMojo(DefaultBuildPluginManager.java:153)
+    at org.apache.maven.lifecycle.internal.MojoExecutor.doExecute2(MojoExecutor.java:339)
+    at org.apache.maven.lifecycle.internal.MojoExecutor.doExecute(MojoExecutor.java:310)
+    at org.apache.maven.lifecycle.internal.MojoExecutor.execute(MojoExecutor.java:214)
+    at org.apache.maven.lifecycle.internal.MojoExecutor.execute(MojoExecutor.java:179)
+    at org.apache.maven.lifecycle.internal.MojoExecutor$1.run(MojoExecutor.java:168)
+    at org.apache.maven.plugin.DefaultMojosExecutionStrategy.execute(DefaultMojosExecutionStrategy.java:39)
+    at org.apache.maven.lifecycle.internal.MojoExecutor.execute(MojoExecutor.java:165)
+    at org.apache.maven.lifecycle.internal.LifecycleModuleBuilder.buildProject(LifecycleModuleBuilder.java:110)
+    at org.apache.maven.lifecycle.internal.LifecycleModuleBuilder.buildProject(LifecycleModuleBuilder.java:76)
+    at org.apache.maven.lifecycle.internal.builder.singlethreaded.SingleThreadedBuilder.build(SingleThreadedBuilder.java:61)
+    at org.apache.maven.lifecycle.internal.DefaultLifecycleStarter.execute(DefaultLifecycleStarter.java:123)
+    at org.apache.maven.DefaultMaven.doExecute(DefaultMaven.java:311)
+    at org.apache.maven.DefaultMaven.doExecute(DefaultMaven.java:226)
+    at org.apache.maven.DefaultMaven.execute(DefaultMaven.java:149)
+    at org.apache.maven.cling.invoker.mvn.MavenInvoker.doExecute(MavenInvoker.java:452)
+    at org.apache.maven.cling.invoker.mvn.MavenInvoker.execute(MavenInvoker.java:97)
+    at org.apache.maven.cling.invoker.mvn.MavenInvoker.execute(MavenInvoker.java:81)
+    at org.apache.maven.cling.invoker.LookupInvoker.doInvoke(LookupInvoker.java:170)
+    at org.apache.maven.cling.invoker.LookupInvoker.invoke(LookupInvoker.java:139)
+    at org.apache.maven.cling.ClingSupport.run(ClingSupport.java:76)
+    at org.apache.maven.cling.MavenCling.main(MavenCling.java:72)
+    at jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+    at java.lang.reflect.Method.invoke(Method.java:565)
+    at org.codehaus.plexus.classworlds.launcher.Launcher.launchEnhanced(Launcher.java:255)
+    at org.codehaus.plexus.classworlds.launcher.Launcher.launch(Launcher.java:201)
+    at org.codehaus.plexus.classworlds.launcher.Launcher.mainWithExitCode(Launcher.java:362)
+    at org.codehaus.plexus.classworlds.launcher.Launcher.main(Launcher.java:314)
+Caused by: java.lang.RuntimeException: java.lang.AssertionError: Variable used before definition: @parameterAnnotationsPerParameter at $121
+    at org.teavm.vm.TeaVM.optimizeMethodCacheMiss(TeaVM.java:805)
+    at org.teavm.vm.TeaVM$PostProcessingClassHolderSource.lambda$get$2(TeaVM.java:1065)
+    at org.teavm.model.MethodHolder.getProgram(MethodHolder.java:157)
+    at org.teavm.model.classes.VirtualTableBuilder.getMethodsUsedOnCallSites(VirtualTableBuilder.java:582)
+    at org.teavm.backend.c.CTarget.createVirtualTableProvider(CTarget.java:917)
+    at org.teavm.backend.c.CTarget.emit(CTarget.java:427)
+    at org.teavm.vm.TeaVM.build(TeaVM.java:473)
+    at org.teavm.tooling.TeaVMTool.generate(TeaVMTool.java:497)
+    at org.teavm.tooling.builder.InProcessBuildStrategy.build(InProcessBuildStrategy.java:314)
+    at org.teavm.maven.TeaVMCompileMojo.executeWithBuilder(TeaVMCompileMojo.java:373)
+    at org.teavm.maven.TeaVMCompileMojo.execute(TeaVMCompileMojo.java:308)
+    at org.apache.maven.plugin.DefaultBuildPluginManager.executeMojo(DefaultBuildPluginManager.java:153)
+    at org.apache.maven.lifecycle.internal.MojoExecutor.doExecute2(MojoExecutor.java:339)
+    at org.apache.maven.lifecycle.internal.MojoExecutor.doExecute(MojoExecutor.java:310)
+    at org.apache.maven.lifecycle.internal.MojoExecutor.execute(MojoExecutor.java:214)
+    at org.apache.maven.lifecycle.internal.MojoExecutor.execute(MojoExecutor.java:179)
+    at org.apache.maven.lifecycle.internal.MojoExecutor$1.run(MojoExecutor.java:168)
+    at org.apache.maven.plugin.DefaultMojosExecutionStrategy.execute(DefaultMojosExecutionStrategy.java:39)
+    at org.apache.maven.lifecycle.internal.MojoExecutor.execute(MojoExecutor.java:165)
+    at org.apache.maven.lifecycle.internal.LifecycleModuleBuilder.buildProject(LifecycleModuleBuilder.java:110)
+    at org.apache.maven.lifecycle.internal.LifecycleModuleBuilder.buildProject(LifecycleModuleBuilder.java:76)
+    at org.apache.maven.lifecycle.internal.builder.singlethreaded.SingleThreadedBuilder.build(SingleThreadedBuilder.java:61)
+    at org.apache.maven.lifecycle.internal.DefaultLifecycleStarter.execute(DefaultLifecycleStarter.java:123)
+    at org.apache.maven.DefaultMaven.doExecute(DefaultMaven.java:311)
+    at org.apache.maven.DefaultMaven.doExecute(DefaultMaven.java:226)
+    at org.apache.maven.DefaultMaven.execute(DefaultMaven.java:149)
+    at org.apache.maven.cling.invoker.mvn.MavenInvoker.doExecute(MavenInvoker.java:452)
+    at org.apache.maven.cling.invoker.mvn.MavenInvoker.execute(MavenInvoker.java:97)
+    at org.apache.maven.cling.invoker.mvn.MavenInvoker.execute(MavenInvoker.java:81)
+    at org.apache.maven.cling.invoker.LookupInvoker.doInvoke(LookupInvoker.java:170)
+    at org.apache.maven.cling.invoker.LookupInvoker.invoke(LookupInvoker.java:139)
+    at org.apache.maven.cling.ClingSupport.run(ClingSupport.java:76)
+    at org.apache.maven.cling.MavenCling.main(MavenCling.java:72)
+    at jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+    at java.lang.reflect.Method.invoke(Method.java:565)
+    at org.codehaus.plexus.classworlds.launcher.Launcher.launchEnhanced(Launcher.java:255)
+    at org.codehaus.plexus.classworlds.launcher.Launcher.launch(Launcher.java:201)
+    at org.codehaus.plexus.classworlds.launcher.Launcher.mainWithExitCode(Launcher.java:362)
+    at org.codehaus.plexus.classworlds.launcher.Launcher.main(Launcher.java:314)
+Caused by: java.lang.AssertionError: Variable used before definition: @parameterAnnotationsPerParameter at $121
+    at org.teavm.model.util.PhiUpdater.use(PhiUpdater.java:582)
+    at org.teavm.model.util.PhiUpdater$1.lambda$visit$0(PhiUpdater.java:722)
+    at org.teavm.model.instructions.InvokeInstruction.replaceArguments(InvokeInstruction.java:55)
+    at org.teavm.model.util.PhiUpdater$1.visit(PhiUpdater.java:722)
+    at org.teavm.model.instructions.InvokeInstruction.acceptVisitor(InvokeInstruction.java:82)
+    at org.teavm.model.util.PhiUpdater.renameVariables(PhiUpdater.java:326)
+    at org.teavm.model.util.PhiUpdater.updatePhis(PhiUpdater.java:176)
+    at org.teavm.model.util.PhiUpdater.updatePhis(PhiUpdater.java:122)
+    at org.teavm.backend.lowlevel.transform.CoroutineTransformation.apply(CoroutineTransformation.java:130)
+    at org.teavm.backend.c.CTarget.afterOptimizations(CTarget.java:417)
+    at org.teavm.vm.TeaVM.optimizeMethodCacheMiss(TeaVM.java:788)
+    at org.teavm.vm.TeaVM$PostProcessingClassHolderSource.lambda$get$2(TeaVM.java:1065)
+    at org.teavm.model.MethodHolder.getProgram(MethodHolder.java:157)
+    at org.teavm.model.classes.VirtualTableBuilder.getMethodsUsedOnCallSites(VirtualTableBuilder.java:582)
+    at org.teavm.backend.c.CTarget.createVirtualTableProvider(CTarget.java:917)
+    at org.teavm.backend.c.CTarget.emit(CTarget.java:427)
+    at org.teavm.vm.TeaVM.build(TeaVM.java:473)
+    at org.teavm.tooling.TeaVMTool.generate(TeaVMTool.java:497)
+    at org.teavm.tooling.builder.InProcessBuildStrategy.build(InProcessBuildStrategy.java:314)
+    at org.teavm.maven.TeaVMCompileMojo.executeWithBuilder(TeaVMCompileMojo.java:373)
+    at org.teavm.maven.TeaVMCompileMojo.execute(TeaVMCompileMojo.java:308)
+    at org.apache.maven.plugin.DefaultBuildPluginManager.executeMojo(DefaultBuildPluginManager.java:153)
+    at org.apache.maven.lifecycle.internal.MojoExecutor.doExecute2(MojoExecutor.java:339)
+    at org.apache.maven.lifecycle.internal.MojoExecutor.doExecute(MojoExecutor.java:310)
+    at org.apache.maven.lifecycle.internal.MojoExecutor.execute(MojoExecutor.java:214)
+    at org.apache.maven.lifecycle.internal.MojoExecutor.execute(MojoExecutor.java:179)
+    at org.apache.maven.lifecycle.internal.MojoExecutor$1.run(MojoExecutor.java:168)
+    at org.apache.maven.plugin.DefaultMojosExecutionStrategy.execute(DefaultMojosExecutionStrategy.java:39)
+    at org.apache.maven.lifecycle.internal.MojoExecutor.execute(MojoExecutor.java:165)
+    at org.apache.maven.lifecycle.internal.LifecycleModuleBuilder.buildProject(LifecycleModuleBuilder.java:110)
+    at org.apache.maven.lifecycle.internal.LifecycleModuleBuilder.buildProject(LifecycleModuleBuilder.java:76)
+    at org.apache.maven.lifecycle.internal.builder.singlethreaded.SingleThreadedBuilder.build(SingleThreadedBuilder.java:61)
+    at org.apache.maven.lifecycle.internal.DefaultLifecycleStarter.execute(DefaultLifecycleStarter.java:123)
+    at org.apache.maven.DefaultMaven.doExecute(DefaultMaven.java:311)
+    at org.apache.maven.DefaultMaven.doExecute(DefaultMaven.java:226)
+    at org.apache.maven.DefaultMaven.execute(DefaultMaven.java:149)
+    at org.apache.maven.cling.invoker.mvn.MavenInvoker.doExecute(MavenInvoker.java:452)
+    at org.apache.maven.cling.invoker.mvn.MavenInvoker.execute(MavenInvoker.java:97)
+    at org.apache.maven.cling.invoker.mvn.MavenInvoker.execute(MavenInvoker.java:81)
+    at org.apache.maven.cling.invoker.LookupInvoker.doInvoke(LookupInvoker.java:170)
+    at org.apache.maven.cling.invoker.LookupInvoker.invoke(LookupInvoker.java:139)
+    at org.apache.maven.cling.ClingSupport.run(ClingSupport.java:76)
+    at org.apache.maven.cling.MavenCling.main(MavenCling.java:72)
+    at jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+    at java.lang.reflect.Method.invoke(Method.java:565)
+    at org.codehaus.plexus.classworlds.launcher.Launcher.launchEnhanced(Launcher.java:255)
+    at org.codehaus.plexus.classworlds.launcher.Launcher.launch(Launcher.java:201)
+    at org.codehaus.plexus.classworlds.launcher.Launcher.mainWithExitCode(Launcher.java:362)
+    at org.codehaus.plexus.classworlds.launcher.Launcher.main(Launcher.java:314)
+[ERROR] 
+[ERROR] Re-run Maven using the '-X' switch to enable verbose output
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoExecutionException

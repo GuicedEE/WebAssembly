@@ -1,0 +1,2320 @@
+[WARNING] Detected deprecated option use in CLI
+[WARNING] The option -gs,--global-settings is deprecated and will be removed in a future version since Maven 4.0.0
+[INFO] Scanning for projects...
+[INFO] Loaded 24506 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[INFO] 
+[INFO] -------------< com.guicedee.experimental:wasi-experiment >--------------
+[INFO] Building GuicedEE WASI feasibility experiment 0.1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] Loaded 24506 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[INFO] Loaded 50 auto-discovered prefixes for remote repository ow2-snapshot (prefixes-ow2-snapshot.txt)
+[INFO] 
+[INFO] --- enforcer:3.6.3:enforce (baseline) @ wasi-experiment ---
+[INFO] Rule 0: org.apache.maven.enforcer.rules.version.RequireMavenVersion passed
+[INFO] Rule 1: org.apache.maven.enforcer.rules.version.RequireJavaVersion passed
+[INFO] 
+[INFO] --- resources:3.5.0:resources (default-resources) @ wasi-experiment ---
+[INFO] skip non existing resourceDirectory C:\Java\guicedee-wasi-experiment\src\main\resources
+[INFO] 
+[INFO] --- compiler:3.14.1:compile (default-compile) @ wasi-experiment ---
+[INFO] Loaded 64 auto-discovered prefixes for remote repository apache.snapshots (prefixes-apache.snapshots.txt)
+[INFO] Loaded 64 auto-discovered prefixes for remote repository apache.snapshots (prefixes-apache.snapshots.txt)
+[WARNING] Can't extract module name from teavm-relocated-libs-asm-0.16.0.jar: Module 'org.objectweb.asm' is already on the module path!
+[WARNING] ************************************************************************************************************************************************
+[WARNING] * Required filename-based automodules detected: [teavm-interop-0.16.0.jar]. Please don't publish this project to a public artifact repository! *
+[WARNING] ************************************************************************************************************************************************
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- org.teavm:teavm-maven-plugin:0.16.0:compile (wasi-compile) @ wasi-experiment ---
+[INFO] Preparing classpath for TeaVM
+[INFO] Using the following classpath for TeaVM: C:\Java\guicedee-wasi-experiment\.cache\m2\tools\jackson\core\jackson-databind\3.3.0-guicedee-wasi-1\jackson-databind-3.3.0-guicedee-wasi-1.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\tools\jackson\core\jackson-core\3.3.0-guicedee-wasi-1\jackson-core-3.3.0-guicedee-wasi-1.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\com\fasterxml\jackson\core\jackson-annotations\2.22\jackson-annotations-2.22.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\org\teavm\teavm-interop\0.16.0\teavm-interop-0.16.0.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\com\guicedee\modules\services\guice\2.5.1\guice-2.5.1.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\com\guicedee\modules\services\aopalliance-core\2.5.1\aopalliance-core-2.5.1.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\com\google\guava\guava\33.8.0-jre\guava-33.8.0-jre.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\com\google\guava\failureaccess\1.0.3\failureaccess-1.0.3.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\org\jspecify\jspecify\1.0.1\jspecify-1.0.1.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\com\google\errorprone\error_prone_annotations\2.52.0\error_prone_annotations-2.52.0.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\com\google\j2objc\j2objc-annotations\3.1\j2objc-annotations-3.1.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\jakarta\annotation\jakarta.annotation-api\3.0.0\jakarta.annotation-api-3.0.0.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\org\ow2\asm\asm\9.11.1\asm-9.11.1.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\jakarta\inject\jakarta.inject-api\2.0.1\jakarta.inject-api-2.0.1.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\org\junit\platform\junit-platform-commons\6.1.3\junit-platform-commons-6.1.3.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\org\junit\platform\junit-platform-engine\6.1.3\junit-platform-engine-6.1.3.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\org\teavm\teavm-classlib\0.16.0\teavm-classlib-0.16.0.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\org\teavm\teavm-core\0.16.0\teavm-core-0.16.0.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\org\teavm\teavm-metaprogramming-api\0.16.0\teavm-metaprogramming-api-0.16.0.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\org\teavm\teavm-extension-apis\0.16.0\teavm-extension-apis-0.16.0.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\org\teavm\teavm-relocated-libs-asm-commons\0.16.0\teavm-relocated-libs-asm-commons-0.16.0.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\org\ow2\asm\asm-commons\9.10.1\asm-commons-9.10.1.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\org\ow2\asm\asm-tree\9.10.1\asm-tree-9.10.1.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\org\teavm\teavm-relocated-libs-asm-tree\0.16.0\teavm-relocated-libs-asm-tree-0.16.0.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\org\teavm\teavm-relocated-libs-asm-util\0.16.0\teavm-relocated-libs-asm-util-0.16.0.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\org\ow2\asm\asm-util\9.10.1\asm-util-9.10.1.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\org\ow2\asm\asm-analysis\9.10.1\asm-analysis-9.10.1.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\org\teavm\teavm-relocated-libs-asm-analysis\0.16.0\teavm-relocated-libs-asm-analysis-0.16.0.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\org\teavm\teavm-relocated-libs-hppc\0.16.0\teavm-relocated-libs-hppc-0.16.0.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\com\carrotsearch\hppc\0.10.0\hppc-0.10.0.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\org\teavm\teavm-relocated-libs-rhino\0.16.0\teavm-relocated-libs-rhino-0.16.0.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\org\mozilla\rhino\1.9.1\rhino-1.9.1.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\org\teavm\teavm-platform\0.16.0\teavm-platform-0.16.0.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\org\teavm\teavm-jso-apis\0.16.0\teavm-jso-apis-0.16.0.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\org\teavm\teavm-jso\0.16.0\teavm-jso-0.16.0.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\org\teavm\teavm-jso-impl\0.16.0\teavm-jso-impl-0.16.0.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\org\teavm\teavm-metaprogramming-impl\0.16.0\teavm-metaprogramming-impl-0.16.0.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\org\teavm\teavm-relocated-libs-asm\0.16.0\teavm-relocated-libs-asm-0.16.0.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\com\jcraft\jzlib\1.1.3\jzlib-1.1.3.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\joda-time\joda-time\2.12.2\joda-time-2.12.2.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\org\teavm\teavm-extension-spi\0.16.0\teavm-extension-spi-0.16.0.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\org\teavm\teavm-extension-spi-util\0.16.0\teavm-extension-spi-util-0.16.0.jar:C:\Java\guicedee-wasi-experiment\.mvn\target\project-local-repo\com.guicedee.experimental\teavm-guice-compatibility\0.1.0-SNAPSHOT\teavm-guice-compatibility-0.1.0-SNAPSHOT.jar:C:\Java\guicedee-wasi-experiment\.mvn\target\project-local-repo\com.guicedee.experimental\wasi-classlib\0.1.0-SNAPSHOT\wasi-classlib-0.1.0-SNAPSHOT.jar:C:\Java\guicedee-wasi-experiment\.mvn\target\project-local-repo\com.guicedee.experimental\wasi-reflection-metadata\0.1.0-SNAPSHOT\wasi-reflection-metadata-0.1.0-SNAPSHOT.jar:C:\Java\guicedee-wasi-experiment\target\classes
+[INFO] Running TeaVM
+[INFO] [stdout] Fiber compatibility: clear consumed async exception before rethrow
+[INFO] [stdout] WASI_METADATA_INPUT com.google.inject.TypeLiteral sha256=e518b373833545b269759df2596f552f7796eb407f8c42cb223ce181d47e180a
+[INFO] [stdout] Guice compatibility: selected reflection-only construction; interception disabled
+[INFO] [stdout] Guice compatibility: reflective invokers selected; enhancer requests fail explicitly
+[INFO] [stdout] Guava compatibility: selected existing AtomicReferenceFieldUpdater helper; cancellation causes disabled
+[INFO] [stdout] WASI_METADATA_INPUT com.google.common.util.concurrent.AbstractFuture sha256=de8b5f8c2462b547cfd11a9daa506ede4827339a7dee895d00c8f2d125595e32
+[WARNING] [stderr] Error optimizing program for method tools.jackson.databind.deser.bean.BuilderBasedDeserializer.deserializeWithExternalTypeId(Ltools/jackson/core/JsonParser;Ltools/jackson/databind/DeserializationContext;Ljava/lang/Object;)Ljava/lang/Object;:
+var @this as this // 0
+var @p as p // 1
+var @ctxt as ctxt // 2
+var @bean as bean // 3
+var @activeView as activeView // 7
+var @ext as ext // 9
+var @ix as ix // 12
+var @propName as propName // 18
+var @e as e // 25
+var @prop as prop // 31
+var @t as t // 32
+var @currentName as currentName // 33
+var @e_1 as e // 35
+var @ctxt_1 as ctxt // 44
+var @ctxt_2 as ctxt // 45
+var @p_1 as p // 47
+var @ext_1 as ext // 48
+var @ext_2 as ext // 49
+var @ext_3 as ext // 52
+var @ext_4 as ext // 54
+var @prop_1 as prop // 55
+var @prop_2 as prop // 56
+var @prop_3 as prop // 57
+var @prop_4 as prop // 59
+var @ext_5 as ext // 60
+var @ext_6 as ext // 61
+var @ix_1 as ix // 62
+var @ext_7 as ext // 113
+var @propName_1 as propName // 114
+var @ext_8 as ext // 118
+var @prop_5 as prop // 119
+var @prop_6 as prop // 120
+var @ext_9 as ext // 121
+var @p_2 as p // 122
+var @ctxt_3 as ctxt // 123
+var @currentName_1 as currentName // 124
+var @activeView_1 as activeView // 126
+var @this_1 as this // 127
+var @ext_10 as ext // 128
+var @ext_11 as ext // 129
+var @prop_7 as prop // 132
+var @prop_8 as prop // 133
+var @ext_12 as ext // 136
+var @propName_2 as propName // 137
+var @ext_13 as ext // 141
+var @prop_9 as prop // 142
+var @prop_10 as prop // 143
+var @ext_14 as ext // 144
+var @p_3 as p // 145
+var @ctxt_4 as ctxt // 146
+var @currentName_2 as currentName // 147
+var @activeView_2 as activeView // 149
+var @this_2 as this // 150
+var @ext_15 as ext // 151
+var @ext_16 as ext // 152
+var @prop_11 as prop // 155
+var @prop_12 as prop // 156
+var @ext_17 as ext // 159
+var @propName_3 as propName // 160
+var @ext_18 as ext // 164
+var @prop_13 as prop // 165
+var @prop_14 as prop // 166
+var @ext_19 as ext // 167
+var @p_4 as p // 168
+var @ctxt_5 as ctxt // 169
+var @currentName_3 as currentName // 170
+var @activeView_3 as activeView // 172
+var @this_3 as this // 173
+var @ext_20 as ext // 174
+var @ext_21 as ext // 175
+var @prop_15 as prop // 178
+var @prop_16 as prop // 179
+var @ext_22 as ext // 182
+var @propName_4 as propName // 183
+var @ext_23 as ext // 187
+var @prop_17 as prop // 188
+var @prop_18 as prop // 189
+var @ext_24 as ext // 190
+var @p_5 as p // 191
+var @ctxt_6 as ctxt // 192
+var @currentName_4 as currentName // 193
+var @activeView_4 as activeView // 195
+var @this_4 as this // 196
+var @ext_25 as ext // 197
+var @ext_26 as ext // 198
+var @prop_19 as prop // 201
+var @prop_20 as prop // 202
+var @ext_27 as ext // 205
+var @propName_5 as propName // 206
+var @ext_28 as ext // 210
+var @prop_21 as prop // 211
+var @prop_22 as prop // 212
+var @ext_29 as ext // 213
+var @p_6 as p // 214
+var @ctxt_7 as ctxt // 215
+var @currentName_5 as currentName // 216
+var @activeView_5 as activeView // 218
+var @this_5 as this // 219
+var @ext_30 as ext // 220
+var @ext_31 as ext // 221
+var @prop_23 as prop // 224
+var @prop_24 as prop // 225
+var @ext_32 as ext // 226
+var @p_7 as p // 227
+var @ctxt_8 as ctxt // 228
+var @prop_25 as prop // 229
+var @activeView_6 as activeView // 231
+var @this_6 as this // 232
+var @p_8 as p // 233
+var @ctxt_9 as ctxt // 234
+var @prop_26 as prop // 235
+var @activeView_7 as activeView // 237
+var @this_7 as this // 238
+var @prop_27 as prop // 239
+var @ext_33 as ext // 240
+var @p_9 as p // 241
+var @ctxt_10 as ctxt // 242
+var @activeView_8 as activeView // 244
+var @this_8 as this // 245
+var @ext_34 as ext // 246
+var @p_10 as p // 247
+var @ctxt_11 as ctxt // 248
+var @activeView_9 as activeView // 251
+var @this_9 as this // 252
+var @ext_35 as ext // 253
+var @p_11 as p // 254
+var @ctxt_12 as ctxt // 255
+var @ext_36 as ext // 257
+var @p_12 as p // 258
+var @ctxt_13 as ctxt // 259
+var @activeView_10 as activeView // 261
+var @this_10 as this // 262
+var @ext_37 as ext // 263
+var @p_13 as p // 264
+var @ctxt_14 as ctxt // 265
+var @activeView_11 as activeView // 267
+var @this_11 as this // 268
+var @p_14 as p // 269
+var @ctxt_15 as ctxt // 270
+var @this_12 as this // 272
+var @p_15 as p // 273
+var @ctxt_16 as ctxt // 274
+var @propName_6 as propName // 275
+var @activeView_12 as activeView // 277
+var @this_13 as this // 278
+var @ext_38 as ext // 279
+var @p_16 as p // 280
+var @ctxt_17 as ctxt // 281
+var @propName_7 as propName // 282
+var @activeView_13 as activeView // 284
+var @this_14 as this // 285
+var @ext_39 as ext // 286
+var @p_17 as p // 287
+var @ctxt_18 as ctxt // 288
+var @propName_8 as propName // 289
+var @activeView_14 as activeView // 291
+var @this_15 as this // 292
+var @ext_40 as ext // 293
+var @p_18 as p // 294
+var @ctxt_19 as ctxt // 295
+var @propName_9 as propName // 296
+var @activeView_15 as activeView // 298
+var @this_16 as this // 299
+var @prop_28 as prop // 300
+var @prop_29 as prop // 301
+var @ext_41 as ext // 302
+var @p_19 as p // 303
+var @ctxt_20 as ctxt // 304
+var @currentName_6 as currentName // 305
+var @activeView_16 as activeView // 307
+var @this_17 as this // 308
+var @ctxt_21 as ctxt // 309
+var @e_2 as e // 311
+var @this_18 as this // 312
+var @ctxt_22 as ctxt // 313
+var @e_3 as e // 314
+var @propName_10 as propName // 315
+var @this_19 as this // 317
+var @ext_42 as ext // 320
+var @propName_11 as propName // 321
+var @ext_43 as ext // 325
+var @prop_30 as prop // 326
+var @prop_31 as prop // 327
+var @ext_44 as ext // 328
+var @p_20 as p // 329
+var @ctxt_23 as ctxt // 330
+var @currentName_7 as currentName // 331
+var @activeView_17 as activeView // 333
+var @this_20 as this // 334
+var @ext_45 as ext // 335
+var @ext_46 as ext // 336
+var @prop_32 as prop // 339
+var @prop_33 as prop // 340
+var @ext_47 as ext // 342
+var @ext_48 as ext // 345
+var @propName_12 as propName // 346
+var @ext_49 as ext // 350
+var @prop_34 as prop // 351
+var @prop_35 as prop // 352
+var @ext_50 as ext // 353
+var @p_21 as p // 354
+var @ctxt_24 as ctxt // 355
+var @currentName_8 as currentName // 356
+var @activeView_18 as activeView // 358
+var @this_21 as this // 359
+var @ext_51 as ext // 360
+var @ext_52 as ext // 361
+var @prop_36 as prop // 364
+var @prop_37 as prop // 365
+var @ext_53 as ext // 368
+var @propName_13 as propName // 369
+var @ext_54 as ext // 373
+var @prop_38 as prop // 374
+var @prop_39 as prop // 375
+var @ext_55 as ext // 376
+var @p_22 as p // 377
+var @ctxt_25 as ctxt // 378
+var @currentName_9 as currentName // 379
+var @activeView_19 as activeView // 381
+var @this_22 as this // 382
+var @ext_56 as ext // 383
+var @ext_57 as ext // 384
+var @prop_40 as prop // 387
+var @prop_41 as prop // 388
+var @ext_58 as ext // 391
+var @propName_14 as propName // 392
+var @ext_59 as ext // 396
+var @prop_42 as prop // 397
+var @prop_43 as prop // 398
+var @ext_60 as ext // 399
+var @p_23 as p // 400
+var @ctxt_26 as ctxt // 401
+var @currentName_10 as currentName // 402
+var @activeView_20 as activeView // 404
+var @this_23 as this // 405
+var @ext_61 as ext // 406
+var @ext_62 as ext // 407
+var @prop_44 as prop // 410
+var @prop_45 as prop // 411
+var @ext_63 as ext // 414
+var @propName_15 as propName // 415
+var @ext_64 as ext // 419
+var @prop_46 as prop // 420
+var @prop_47 as prop // 421
+var @ext_65 as ext // 422
+var @p_24 as p // 423
+var @ctxt_27 as ctxt // 424
+var @currentName_11 as currentName // 425
+var @activeView_21 as activeView // 427
+var @this_24 as this // 428
+var @ext_66 as ext // 429
+var @ext_67 as ext // 430
+var @ext_68 as ext // 431
+var @prop_48 as prop // 434
+var @prop_49 as prop // 435
+var @ext_69 as ext // 438
+var @propName_16 as propName // 439
+var @ext_70 as ext // 443
+var @prop_50 as prop // 444
+var @prop_51 as prop // 445
+var @ext_71 as ext // 446
+var @p_25 as p // 447
+var @ctxt_28 as ctxt // 448
+var @currentName_12 as currentName // 449
+var @activeView_22 as activeView // 451
+var @this_25 as this // 452
+var @ext_72 as ext // 453
+var @ext_73 as ext // 454
+var @prop_52 as prop // 457
+var @prop_53 as prop // 458
+var @propName_17 as propName // 459
+var @ext_74 as ext // 464
+var @propName_18 as propName // 465
+var @ext_75 as ext // 469
+var @prop_54 as prop // 470
+var @prop_55 as prop // 471
+var @ext_76 as ext // 472
+var @p_26 as p // 473
+var @ctxt_29 as ctxt // 474
+var @currentName_13 as currentName // 475
+var @activeView_23 as activeView // 477
+var @this_26 as this // 478
+var @ext_77 as ext // 479
+var @ext_78 as ext // 480
+var @prop_56 as prop // 483
+var @prop_57 as prop // 484
+var @ext_79 as ext // 485
+var @ext_80 as ext // 488
+var @propName_19 as propName // 489
+var @ext_81 as ext // 493
+var @prop_58 as prop // 494
+var @prop_59 as prop // 495
+var @ext_82 as ext // 496
+var @p_27 as p // 497
+var @ctxt_30 as ctxt // 498
+var @currentName_14 as currentName // 499
+var @activeView_24 as activeView // 501
+var @this_27 as this // 502
+var @ext_83 as ext // 503
+var @ext_84 as ext // 504
+var @prop_60 as prop // 507
+var @prop_61 as prop // 508
+var @ext_85 as ext // 511
+var @propName_20 as propName // 512
+var @ext_86 as ext // 516
+var @prop_62 as prop // 517
+var @prop_63 as prop // 518
+var @ext_87 as ext // 519
+var @p_28 as p // 520
+var @ctxt_31 as ctxt // 521
+var @currentName_15 as currentName // 522
+var @activeView_25 as activeView // 524
+var @this_28 as this // 525
+var @ext_88 as ext // 526
+var @ext_89 as ext // 527
+var @prop_64 as prop // 530
+var @prop_65 as prop // 531
+var @ext_90 as ext // 535
+var @propName_21 as propName // 536
+var @ext_91 as ext // 540
+var @prop_66 as prop // 541
+var @prop_67 as prop // 542
+var @ext_92 as ext // 543
+var @p_29 as p // 544
+var @ctxt_32 as ctxt // 545
+var @currentName_16 as currentName // 546
+var @activeView_26 as activeView // 548
+var @this_29 as this // 549
+var @ext_93 as ext // 550
+var @ext_94 as ext // 551
+var @prop_68 as prop // 554
+var @prop_69 as prop // 555
+var @ext_95 as ext // 558
+var @propName_22 as propName // 559
+var @ext_96 as ext // 563
+var @prop_70 as prop // 564
+var @prop_71 as prop // 565
+var @ext_97 as ext // 566
+var @p_30 as p // 567
+var @ctxt_33 as ctxt // 568
+var @currentName_17 as currentName // 569
+var @activeView_27 as activeView // 571
+var @this_30 as this // 572
+var @ext_98 as ext // 573
+var @ext_99 as ext // 574
+var @prop_72 as prop // 577
+var @prop_73 as prop // 578
+var @ext_100 as ext // 581
+var @propName_23 as propName // 582
+var @ext_101 as ext // 586
+var @prop_74 as prop // 587
+var @prop_75 as prop // 588
+var @ext_102 as ext // 589
+var @p_31 as p // 590
+var @ctxt_34 as ctxt // 591
+var @currentName_18 as currentName // 592
+var @activeView_28 as activeView // 594
+var @this_31 as this // 595
+var @ext_103 as ext // 596
+var @ext_104 as ext // 597
+var @prop_76 as prop // 600
+var @prop_77 as prop // 601
+var @ext_105 as ext // 604
+var @propName_24 as propName // 605
+var @ext_106 as ext // 609
+var @prop_78 as prop // 610
+var @prop_79 as prop // 611
+var @ext_107 as ext // 612
+var @p_32 as p // 613
+var @ctxt_35 as ctxt // 614
+var @currentName_19 as currentName // 615
+var @activeView_29 as activeView // 617
+var @this_32 as this // 618
+var @ext_108 as ext // 619
+var @ext_109 as ext // 620
+var @prop_80 as prop // 623
+var @prop_81 as prop // 624
+var @ext_110 as ext // 628
+var @propName_25 as propName // 629
+var @ext_111 as ext // 633
+var @ctxt_36 as ctxt // 634
+var @e_4 as e // 636
+var @this_33 as this // 637
+var @prop_82 as prop // 638
+var @prop_83 as prop // 639
+var @ext_112 as ext // 640
+var @p_33 as p // 641
+var @currentName_20 as currentName // 642
+var @activeView_30 as activeView // 644
+var @ext_113 as ext // 645
+var @ext_114 as ext // 646
+var @prop_84 as prop // 649
+var @prop_85 as prop // 650
+var @ext_115 as ext // 653
+var @propName_26 as propName // 654
+var @ext_116 as ext // 658
+var @ctxt_37 as ctxt // 659
+var @e_5 as e // 660
+var @this_34 as this // 662
+var @prop_86 as prop // 663
+var @prop_87 as prop // 664
+var @ext_117 as ext // 665
+var @p_34 as p // 666
+var @currentName_21 as currentName // 667
+var @activeView_31 as activeView // 668
+var @ext_118 as ext // 669
+var @ext_119 as ext // 670
+var @prop_88 as prop // 673
+var @prop_89 as prop // 674
+var @prop_90 as prop // 676
+var @prop_91 as prop // 677
+var @ext_120 as ext // 678
+var @p_35 as p // 679
+var @ctxt_38 as ctxt // 680
+var @currentName_22 as currentName // 681
+var @activeView_32 as activeView // 683
+var @this_35 as this // 684
+var @ext_121 as ext // 689
+var @propName_27 as propName // 690
+var @p_36 as p // 691
+var @ctxt_39 as ctxt // 692
+var @activeView_33 as activeView // 694
+var @this_36 as this // 695
+var @ext_122 as ext // 697
+var @propName_28 as propName // 698
+var @p_37 as p // 699
+var @ctxt_40 as ctxt // 700
+var @activeView_34 as activeView // 702
+var @this_37 as this // 703
+var @propName_29 as propName // 705
+var @p_38 as p // 706
+var @ctxt_41 as ctxt // 707
+var @activeView_35 as activeView // 709
+var @this_38 as this // 710
+var @ext_123 as ext // 711
+var @p_39 as p // 714
+var @ctxt_42 as ctxt // 715
+var @activeView_36 as activeView // 716
+var @this_39 as this // 717
+var @ext_124 as ext // 718
+var @ext_125 as ext // 724
+var @p_40 as p // 725
+var @ctxt_43 as ctxt // 726
+var @activeView_37 as activeView // 728
+var @this_40 as this // 729
+var @prop_92 as prop // 730
+var @ext_126 as ext // 733
+var @p_41 as p // 734
+var @ctxt_44 as ctxt // 735
+var @activeView_38 as activeView // 737
+var @this_41 as this // 738
+var @prop_93 as prop // 739
+var @ext_127 as ext // 741
+var @p_42 as p // 743
+var @ctxt_45 as ctxt // 744
+var @activeView_39 as activeView // 746
+var @this_42 as this // 747
+var @prop_94 as prop // 748
+var @prop_95 as prop // 749
+var @prop_96 as prop // 751
+var @currentName_23 as currentName // 752
+var @ext_128 as ext // 754
+var @p_43 as p // 756
+var @ctxt_46 as ctxt // 757
+var @activeView_40 as activeView // 758
+var @this_43 as this // 759
+var @p_44 as p // 762
+var @ctxt_47 as ctxt // 763
+var @activeView_41 as activeView // 764
+var @this_44 as this // 765
+var @ext_129 as ext // 766
+var @ix_2 as ix // 771
+var @ext_130 as ext // 773
+var @p_45 as p // 775
+var @ctxt_48 as ctxt // 776
+var @activeView_42 as activeView // 777
+var @this_45 as this // 778
+var @ix_3 as ix // 782
+var @prop_97 as prop // 783
+var @p_46 as p // 785
+var @ctxt_49 as ctxt // 786
+var @activeView_43 as activeView // 788
+var @this_46 as this // 789
+var @ext_131 as ext // 790
+var @prop_98 as prop // 791
+var @t_1 as t // 792
+var @ext_132 as ext // 796
+var @ext_133 as ext // 799
+var @p_47 as p // 800
+var @ctxt_50 as ctxt // 801
+var @activeView_44 as activeView // 803
+var @this_47 as this // 804
+var @prop_99 as prop // 805
+var @ext_134 as ext // 807
+var @p_48 as p // 809
+var @ctxt_51 as ctxt // 810
+var @activeView_45 as activeView // 812
+var @this_48 as this // 813
+var @prop_100 as prop // 814
+var @prop_101 as prop // 815
+var @ext_135 as ext // 818
+var @p_49 as p // 819
+var @ctxt_52 as ctxt // 820
+var @activeView_46 as activeView // 822
+var @this_49 as this // 823
+var @prop_102 as prop // 824
+var @prop_103 as prop // 826
+var @currentName_24 as currentName // 827
+var @prop_104 as prop // 828
+var @prop_105 as prop // 830
+var @prop_106 as prop // 831
+var @ext_136 as ext // 832
+var @p_50 as p // 833
+var @ctxt_53 as ctxt // 834
+var @currentName_25 as currentName // 835
+var @activeView_47 as activeView // 837
+var @this_50 as this // 838
+var @p_51 as p // 846
+var @ctxt_54 as ctxt // 847
+var @activeView_48 as activeView // 849
+var @this_51 as this // 850
+var @ext_137 as ext // 851
+var @propName_30 as propName // 853
+var @propName_31 as propName // 857
+var @p_52 as p // 860
+var @ctxt_55 as ctxt // 861
+var @activeView_49 as activeView // 863
+var @this_52 as this // 864
+var @ext_138 as ext // 865
+var @propName_32 as propName // 869
+var @p_53 as p // 870
+var @ctxt_56 as ctxt // 871
+var @activeView_50 as activeView // 873
+var @this_53 as this // 874
+var @ext_139 as ext // 875
+var @ext_140 as ext // 879
+var @propName_33 as propName // 880
+var @p_54 as p // 881
+var @ctxt_57 as ctxt // 882
+var @activeView_51 as activeView // 884
+var @this_54 as this // 885
+var @ext_141 as ext // 887
+var @propName_34 as propName // 888
+var @p_55 as p // 889
+var @ctxt_58 as ctxt // 890
+var @activeView_52 as activeView // 892
+var @this_55 as this // 893
+var @ext_142 as ext // 896
+var @p_56 as p // 898
+var @ctxt_59 as ctxt // 899
+var @activeView_53 as activeView // 900
+var @this_56 as this // 901
+var @p_57 as p // 904
+var @ctxt_60 as ctxt // 905
+var @activeView_54 as activeView // 906
+var @this_57 as this // 907
+var @ext_143 as ext // 908
+var @ix_4 as ix // 913
+var @ext_144 as ext // 915
+var @p_58 as p // 917
+var @ctxt_61 as ctxt // 918
+var @activeView_55 as activeView // 919
+var @this_58 as this // 920
+var @ix_5 as ix // 924
+var @prop_107 as prop // 925
+var @p_59 as p // 927
+var @ctxt_62 as ctxt // 928
+var @activeView_56 as activeView // 930
+var @this_59 as this // 931
+var @ext_145 as ext // 932
+var @prop_108 as prop // 933
+var @t_2 as t // 934
+var @ext_146 as ext // 938
+var @ext_147 as ext // 941
+var @p_60 as p // 942
+var @ctxt_63 as ctxt // 943
+var @activeView_57 as activeView // 945
+var @this_60 as this // 946
+var @prop_109 as prop // 947
+var @ext_148 as ext // 949
+var @p_61 as p // 951
+var @ctxt_64 as ctxt // 952
+var @activeView_58 as activeView // 954
+var @this_61 as this // 955
+var @prop_110 as prop // 956
+var @prop_111 as prop // 957
+var @ext_149 as ext // 960
+var @p_62 as p // 961
+var @ctxt_65 as ctxt // 962
+var @activeView_59 as activeView // 964
+var @this_62 as this // 965
+var @prop_112 as prop // 966
+var @prop_113 as prop // 968
+var @currentName_26 as currentName // 969
+var @prop_114 as prop // 970
+var @prop_115 as prop // 972
+var @prop_116 as prop // 973
+var @ext_150 as ext // 974
+var @p_63 as p // 975
+var @ctxt_66 as ctxt // 976
+var @currentName_27 as currentName // 977
+var @activeView_60 as activeView // 979
+var @this_63 as this // 980
+var @p_64 as p // 988
+var @ctxt_67 as ctxt // 989
+var @activeView_61 as activeView // 991
+var @this_64 as this // 992
+var @ext_151 as ext // 993
+var @propName_35 as propName // 995
+var @propName_36 as propName // 999
+var @p_65 as p // 1002
+var @ctxt_68 as ctxt // 1003
+var @activeView_62 as activeView // 1005
+var @this_65 as this // 1006
+var @ext_152 as ext // 1007
+var @propName_37 as propName // 1011
+var @p_66 as p // 1012
+var @ctxt_69 as ctxt // 1013
+var @activeView_63 as activeView // 1015
+var @this_66 as this // 1016
+var @ext_153 as ext // 1017
+var @ext_154 as ext // 1021
+var @propName_38 as propName // 1022
+var @p_67 as p // 1023
+var @ctxt_70 as ctxt // 1024
+var @activeView_64 as activeView // 1026
+var @this_67 as this // 1027
+var @ext_155 as ext // 1029
+var @propName_39 as propName // 1030
+var @p_68 as p // 1031
+var @ctxt_71 as ctxt // 1032
+var @activeView_65 as activeView // 1034
+var @this_68 as this // 1035
+var @prop_117 as prop // 1038
+var @prop_118 as prop // 1039
+var @ext_156 as ext // 1040
+var @p_69 as p // 1041
+var @ctxt_72 as ctxt // 1042
+var @currentName_28 as currentName // 1043
+var @activeView_66 as activeView // 1045
+var @this_69 as this // 1046
+var @ext_157 as ext // 1051
+var @propName_40 as propName // 1052
+var @p_70 as p // 1053
+var @ctxt_73 as ctxt // 1054
+var @activeView_67 as activeView // 1056
+var @this_70 as this // 1057
+var @ext_158 as ext // 1059
+var @propName_41 as propName // 1060
+var @p_71 as p // 1061
+var @ctxt_74 as ctxt // 1062
+var @activeView_68 as activeView // 1064
+var @this_71 as this // 1065
+var @propName_42 as propName // 1067
+var @p_72 as p // 1068
+var @ctxt_75 as ctxt // 1069
+var @activeView_69 as activeView // 1071
+var @this_72 as this // 1072
+var @ext_159 as ext // 1073
+var @ext_160 as ext // 1076
+var @p_73 as p // 1077
+var @ctxt_76 as ctxt // 1078
+var @activeView_70 as activeView // 1080
+var @this_73 as this // 1081
+var @prop_119 as prop // 1082
+var @ext_161 as ext // 1085
+var @p_74 as p // 1086
+var @ctxt_77 as ctxt // 1087
+var @activeView_71 as activeView // 1089
+var @this_74 as this // 1090
+var @prop_120 as prop // 1091
+var @ext_162 as ext // 1093
+var @p_75 as p // 1095
+var @ctxt_78 as ctxt // 1096
+var @activeView_72 as activeView // 1098
+var @this_75 as this // 1099
+var @prop_121 as prop // 1100
+var @prop_122 as prop // 1101
+var @prop_123 as prop // 1103
+var @currentName_29 as currentName // 1104
+$0
+    @fiber := invokeStatic `org.teavm.runtime.Fiber.current()Lorg/teavm/runtime/Fiber;`
+    @64 := invoke `org.teavm.runtime.Fiber.isResuming()Z` @fiber
+    if @64 != 0 then goto $29 else goto $28
+$1
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 982
+    @5 := null
+  at unknown location
+    goto $3
+$2
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 982
+    @ctxt_1 := nullCheck @ctxt
+    @6 := invoke `tools.jackson.databind.DeserializationContext.getActiveView()Ljava/lang/Class;` @ctxt_1
+    goto $3
+$3
+    @activeView := phi @5 from $1, @6 from $2
+    @ctxt_2 := phi @ctxt from $1, @ctxt_1 from $2
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 983
+    nop
+    @8 := field tools.jackson.databind.deser.bean.BeanDeserializerBase._externalTypeIdHandler @this as `Ltools/jackson/databind/deser/impl/ExternalTypeHandler;`
+    @46 := nullCheck @8
+    @ext := invokeVirtual `tools.jackson.databind.deser.impl.ExternalTypeHandler.start()Ltools/jackson/databind/deser/impl/ExternalTypeHandler;` @46
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 985
+    nop
+    @10 := field tools.jackson.databind.deser.bean.BuilderBasedDeserializer._propertyNameMatcher @this as `Ltools/jackson/core/sym/PropertyNameMatcher;`
+    @p_1 := nullCheck @p
+    @11 := invokeVirtual `tools.jackson.core.JsonParser.currentNameMatch(Ltools/jackson/core/sym/PropertyNameMatcher;)I` @p_1, @10
+  at unknown location
+    goto $12
+$4
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 1005
+    @14 := -1
+    @15 := @ix compareTo @14 as int
+    if @15 != 0 then goto $13 else goto $14
+$5
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 987
+    @29 := field tools.jackson.databind.deser.bean.BuilderBasedDeserializer._propertiesByIndex @this_3 as `[Ltools/jackson/databind/deser/SettableBeanProperty;`
+    @53 := nullCheck @29
+    @30 := data @53 as object
+    @ix_1 = boundCheck @ix upper @30 lower
+    @prop := @30[@ix_1] as object
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 988
+    nop
+    goto $30
+$6
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 990
+    @39 := invoke `tools.jackson.core.JsonToken.isScalarValue()Z` @t
+    if @39 == 0 then goto $137 else goto $7
+$7
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 991
+    @341 := invokeVirtual `tools.jackson.core.JsonParser.currentName()Ljava/lang/String;` @p_20
+    @ext_47 := nullCheck @ext_45
+  at unknown location
+    @343 := @318
+    @349 := @341
+    @ext_49 := @ext_47
+    @p_21 := @p_20
+    @ctxt_24 := @ctxt_23
+    @357 := @332
+    @activeView_18 := @activeView_17
+    @this_21 := @this_20
+    @prop_37 := @prop_33
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 991
+    invokeVirtual `tools.jackson.databind.deser.impl.ExternalTypeHandler.handleTypePropertyValue(Ltools/jackson/core/JsonParser;Ltools/jackson/databind/DeserializationContext;Ljava/lang/String;Ljava/lang/Object;)Z` @ext_49, @p_21, @ctxt_24, @349, @357
+    @69 := invoke `org.teavm.runtime.Fiber.isSuspending()Z` @fiber
+    if @69 != 0 then goto $143 else goto $142
+$8
+    @prop_1 := phi @prop_8 from $34, @prop_4 from $9
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 997
+    @currentName := invokeVirtual `tools.jackson.core.JsonParser.currentName()Ljava/lang/String;` @p_2
+  at unknown location
+    goto $23
+$9
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 993
+    @prop_4 := nullCheck @prop_8
+    @38 := invokeVirtual `tools.jackson.databind.deser.SettableBeanProperty.visibleInView(Ljava/lang/Class;)Z` @prop_4, @activeView_1
+    if @38 != 0 then goto $8 else goto $10
+$10
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 994
+    goto $37
+$11
+    @41 := phi @570 from $68, @593 from $26, @547 from $65, @625 from $24, @380 from $38
+    @ext_6 := phi @ext_95 from $68, @ext_100 from $26, @ext_93 from $65, @ext_107 from $24, @ext_55 from $38
+    @134 := phi @366 from $38, @533 from $65, @556 from $68, @579 from $26, @625 from $24
+    @p_3 := phi @p_22 from $38, @p_29 from $65, @p_30 from $68, @p_31 from $26, @p_32 from $24
+    @ctxt_4 := phi @ctxt_25 from $38, @ctxt_32 from $65, @ctxt_33 from $68, @ctxt_34 from $26, @ctxt_35 from $24
+    @activeView_2 := phi @activeView_19 from $38, @activeView_26 from $65, @activeView_27 from $68, @activeView_28 from $26, @activeView_29 from $24
+    @this_2 := phi @this_22 from $38, @this_29 from $65, @this_30 from $68, @this_31 from $26, @this_32 from $24
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 985
+    @42 := field tools.jackson.databind.deser.bean.BuilderBasedDeserializer._propertyNameMatcher @this_2 as `Ltools/jackson/core/sym/PropertyNameMatcher;`
+    goto $41
+$12
+    @ix := phi @11 from $3, @43 from $42
+    @13 := phi @bean from $3, @409 from $42
+    @ext_1 := phi @ext from $3, @ext_62 from $42
+    @157 := phi @389 from $42
+    @p_4 := phi @p_1 from $3, @p_23 from $42
+    @ctxt_5 := phi @ctxt_2 from $3, @ctxt_26 from $42
+    @activeView_3 := phi @activeView from $3, @activeView_20 from $42
+    @this_3 := phi @this from $3, @this_23 from $42
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 986
+    nop
+    if @ix <= 0 then goto $4 else goto $5
+$13
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 1008
+    @16 := -2
+    @17 := @ix compareTo @16 as int
+    if @17 == 0 then goto $15 else goto $16
+$14
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 1037
+    @ext_3 := nullCheck @ext_1
+    goto $45
+$15
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 1012
+    goto $49
+$16
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 1009
+    goto $57
+$17
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 1020
+    @ext_79 := nullCheck @ext_77
+    goto $61
+$18
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 1020
+    @533 := @462
+    @propName_21 := @propName_18
+    @p_29 := @p_26
+    @ctxt_32 := @ctxt_29
+    @547 := @476
+    @activeView_26 := @activeView_23
+    @this_29 := @this_26
+    @ext_93 := @ext_77
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 1016
+    invokeVirtual `tools.jackson.databind.deser.bean.BuilderBasedDeserializer.handleIgnoredProperty(Ltools/jackson/core/JsonParser;Ltools/jackson/databind/DeserializationContext;Ljava/lang/Object;Ljava/lang/String;)V` @this_29, @p_29, @ctxt_32, @547, @propName_21
+    @93 := invoke `org.teavm.runtime.Fiber.isSuspending()Z` @fiber
+    if @93 != 0 then goto $158 else goto $157
+$19
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 1024
+    @23 := field tools.jackson.databind.deser.bean.BeanDeserializerBase._anySetter @this_28 as `Ltools/jackson/databind/deser/SettableAnyProperty;`
+    if @23 === null then goto $21 else goto $22
+$20
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 1021
+    goto $122
+$21
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 1021
+    @556 := @509
+    @ext_95 := @ext_85
+    @propName_22 := @propName_20
+    @p_30 := @p_28
+    @ctxt_33 := @ctxt_31
+    @570 := @523
+    @activeView_27 := @activeView_25
+    @this_30 := @this_28
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 1033
+    invokeVirtual `tools.jackson.databind.deser.bean.BuilderBasedDeserializer.handleUnknownProperty(Ltools/jackson/core/JsonParser;Ltools/jackson/databind/DeserializationContext;Ljava/lang/Object;Ljava/lang/String;)V` @this_30, @p_30, @ctxt_33, @570, @propName_22
+    @96 := invoke `org.teavm.runtime.Fiber.isSuspending()Z` @fiber
+    if @96 != 0 then goto $88 else goto $87
+$22
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 1026
+    @24 := field tools.jackson.databind.deser.bean.BeanDeserializerBase._anySetter @this_28 as `Ltools/jackson/databind/deser/SettableAnyProperty;`
+    @532 := nullCheck @24
+    goto $89
+    catch java.lang.Exception goto $27
+$23
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 999
+    nop
+    @prop_2 := nullCheck @prop_1
+    goto $75
+    catch java.lang.Exception goto $25
+$24
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 1002
+    goto $11
+$25
+    @e_1 := exception
+    @prop_3 := phi @prop_1 from $23, @prop_2 from $23, @prop_78 from $75, @prop_78 from $76, @prop_1 from $106, @prop_2 from $106, @prop_78 from $123, @prop_78 from $124, @prop_1 from $140, @prop_2 from $140, @prop_78 from $153, @prop_78 from $154
+    @180 := phi @111 from $23, @602 from $75, @625 from $75, @625 from $76, @111 from $106, @602 from $123, @625 from $123, @625 from $124, @111 from $140, @602 from $153, @625 from $153, @625 from $154
+    @ctxt_6 := phi @ctxt_3 from $23, @ctxt_35 from $75, @ctxt_35 from $76, @ctxt_3 from $106, @ctxt_35 from $123, @ctxt_35 from $124, @ctxt_3 from $140, @ctxt_35 from $153, @ctxt_35 from $154
+    @currentName_4 := phi @currentName from $23, @currentName_19 from $75, @currentName_19 from $76, @currentName from $106, @currentName_19 from $123, @currentName_19 from $124, @currentName from $140, @currentName_19 from $153, @currentName_19 from $154
+    @this_4 := phi @this_1 from $23, @this_32 from $75, @this_32 from $76, @this_1 from $106, @this_32 from $123, @this_32 from $124, @this_1 from $140, @this_32 from $153, @this_32 from $154
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 1001
+    nop
+    @36 := invoke `tools.jackson.databind.deser.bean.BeanDeserializerBase._failedPropertyName(Ljava/lang/String;Ltools/jackson/databind/deser/SettableBeanProperty;)Ljava/lang/String;` @this_4, @currentName_4, @prop_3
+    goto $79
+$26
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 1029
+    goto $11
+$27
+    @e := exception
+    @propName_5 := phi @propName_20 from $22, @propName_23 from $71, @propName_23 from $72, @propName_23 from $89, @propName_23 from $90
+    @ctxt_7 := phi @ctxt_31 from $22, @ctxt_34 from $71, @ctxt_34 from $72, @ctxt_34 from $89, @ctxt_34 from $90
+    @217 := phi @523 from $22, @593 from $71, @593 from $72, @593 from $89, @593 from $90
+    @this_5 := phi @this_28 from $22, @this_31 from $71, @this_31 from $72, @this_31 from $89, @this_31 from $90
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 1028
+    nop
+    goto $83
+$28
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 982
+    nop
+    @4 := field tools.jackson.databind.deser.bean.BeanDeserializerBase._needViewProcesing @this as Z
+    if @4 == 0 then goto $1 else goto $2
+$29
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 982
+    @65 := invoke `org.teavm.runtime.Fiber.popInt()I` @fiber
+    switch @65 case 0 goto $32 case 1 goto $35 case 2 goto $39 case 3 goto $43 case 4 goto $47 case 5 goto $51 case 6 goto $55 case 7 goto $59 case 8 goto $63 case 9 goto $66 case 10 goto $69 case 11 goto $73 case 12 goto $77 case 13 goto $81 case 14 goto $85 else goto $28
+$30
+    @318 := phi @157 from $5, @157 from $149, @157 from $166
+    @p_20 := phi @p_4 from $5, @p_7 from $32, @p_4 from $149, @p_4 from $166
+    @ctxt_23 := phi @ctxt_5 from $5, @ctxt_8 from $32, @ctxt_5 from $149, @ctxt_5 from $166
+    @332 := phi @13 from $5, @230 from $32, @13 from $149, @13 from $166
+    @activeView_17 := phi @activeView_3 from $5, @activeView_6 from $32, @activeView_3 from $149, @activeView_3 from $166
+    @this_20 := phi @this_3 from $5, @this_6 from $32, @this_3 from $149, @this_3 from $166
+    @ext_45 := phi @ext_1 from $5, @ext_32 from $32, @ext_1 from $149, @ext_1 from $166
+    @prop_33 := phi @prop from $5, @prop_25 from $32, @prop from $149, @prop from $166
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 988
+    @t := invokeVirtual `tools.jackson.core.JsonParser.nextToken()Ltools/jackson/core/JsonToken;` @p_20
+    @66 := invoke `org.teavm.runtime.Fiber.isSuspending()Z` @fiber
+    if @66 != 0 then goto $33 else goto $31
+$31
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 990
+    nop
+    if @t === null then goto $137 else goto $6
+$32
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 988
+    @ext_32 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @p_7 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @ctxt_8 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @prop_25 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @230 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @activeView_6 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @this_6 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    goto $30
+$33
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 988
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @this_20
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @activeView_17
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @332
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @prop_33
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @ctxt_23
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @p_20
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @ext_45
+    @67 := 0
+    invoke `org.teavm.runtime.Fiber.push(I)V` @fiber, @67
+    @68 := null
+    return @68
+$34
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 988
+    @ext_4 := @ext_49
+    @111 := @343
+    @p_2 := @p_21
+    @ctxt_3 := @ctxt_24
+    @125 := @357
+    @activeView_1 := @activeView_18
+    @this_1 := @this_21
+    @prop_8 := @prop_37
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 993
+    if @activeView_1 === null then goto $8 else goto $9
+$35
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 991
+    @ext_5 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @p_8 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @ctxt_9 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @40 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @prop_26 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @236 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @activeView_7 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @this_7 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+  at unknown location
+    @349 := @40
+    @ext_49 := @ext_5
+    @p_21 := @p_8
+    @ctxt_24 := @ctxt_9
+    @357 := @236
+    @activeView_18 := @activeView_7
+    @this_21 := @this_7
+    @prop_37 := @prop_26
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 991
+    invokeVirtual `tools.jackson.databind.deser.impl.ExternalTypeHandler.handleTypePropertyValue(Ltools/jackson/core/JsonParser;Ltools/jackson/databind/DeserializationContext;Ljava/lang/String;Ljava/lang/Object;)Z` @ext_49, @p_21, @ctxt_24, @349, @357
+    @69 := invoke `org.teavm.runtime.Fiber.isSuspending()Z` @fiber
+    if @69 != 0 then goto $36 else goto $34
+$36
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 991
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @this_21
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @activeView_18
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @357
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @prop_37
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @349
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @ctxt_24
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @p_21
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @ext_49
+    @70 := 1
+    invoke `org.teavm.runtime.Fiber.push(I)V` @fiber, @70
+    @71 := null
+    return @71
+$37
+    @366 := phi @111 from $10
+    @ext_55 := phi @ext_4 from $10, @ext_33 from $39
+    @p_22 := phi @p_2 from $10, @p_9 from $39
+    @ctxt_25 := phi @ctxt_3 from $10, @ctxt_10 from $39
+    @380 := phi @125 from $10, @243 from $39
+    @activeView_19 := phi @activeView_1 from $10, @activeView_8 from $39
+    @this_22 := phi @this_1 from $10, @this_8 from $39
+    @prop_40 := phi @prop_4 from $10, @prop_27 from $39
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 994
+    invokeVirtual `tools.jackson.databind.deser.bean.BuilderBasedDeserializer.handleUnexpectedView(Ltools/jackson/core/JsonParser;Ltools/jackson/databind/DeserializationContext;Ltools/jackson/databind/deser/SettableBeanProperty;Ljava/lang/Class;)V` @this_22, @p_22, @ctxt_25, @prop_40, @activeView_19
+    @72 := invoke `org.teavm.runtime.Fiber.isSuspending()Z` @fiber
+    if @72 != 0 then goto $40 else goto $38
+$38
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 995
+    goto $11
+$39
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 994
+    @prop_27 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @ext_33 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @p_9 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @ctxt_10 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @243 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @activeView_8 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @this_8 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    goto $37
+$40
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 994
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @this_22
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @activeView_19
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @380
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @ctxt_25
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @p_22
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @ext_55
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @prop_40
+    @73 := 2
+    invoke `org.teavm.runtime.Fiber.push(I)V` @fiber, @73
+    @74 := null
+    return @74
+$41
+    @389 := phi @134 from $11
+    @p_23 := phi @p_3 from $11, @p_10 from $43
+    @ctxt_26 := phi @ctxt_4 from $11, @ctxt_11 from $43
+    @activeView_20 := phi @activeView_2 from $11, @activeView_9 from $43
+    @this_23 := phi @this_2 from $11, @this_9 from $43
+    @ext_62 := phi @ext_6 from $11, @ext_34 from $43
+    @408 := phi @42 from $11, @249 from $43
+    @409 := phi @41 from $11, @250 from $43
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 985
+    @43 := invokeVirtual `tools.jackson.core.JsonParser.nextNameMatch(Ltools/jackson/core/sym/PropertyNameMatcher;)I` @p_23, @408
+    @75 := invoke `org.teavm.runtime.Fiber.isSuspending()Z` @fiber
+    if @75 != 0 then goto $44 else goto $42
+$42
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 985
+    goto $12
+$43
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 985
+    @ext_34 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @p_10 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @ctxt_11 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @249 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @250 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @activeView_9 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @this_9 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    goto $41
+$44
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 985
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @this_23
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @activeView_20
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @409
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @408
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @ctxt_26
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @p_23
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @ext_62
+    @76 := 3
+    invoke `org.teavm.runtime.Fiber.push(I)V` @fiber, @76
+    @77 := null
+    return @77
+$45
+    @p_24 := phi @p_4 from $14, @p_11 from $47, @p_4 from $118, @p_4 from $148, @p_4 from $165
+    @ctxt_27 := phi @ctxt_5 from $14, @ctxt_12 from $47, @ctxt_5 from $118, @ctxt_5 from $148, @ctxt_5 from $165
+    @426 := phi @13 from $14, @256 from $47, @13 from $118, @13 from $148, @13 from $165
+    @ext_67 := phi @ext_3 from $14, @ext_35 from $47, @ext_3 from $118, @ext_3 from $148, @ext_3 from $165
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 1037
+    @28 := invokeVirtual `tools.jackson.databind.deser.impl.ExternalTypeHandler.complete(Ltools/jackson/core/JsonParser;Ltools/jackson/databind/DeserializationContext;Ljava/lang/Object;)Ljava/lang/Object;` @ext_67, @p_24, @ctxt_27, @426
+    @78 := invoke `org.teavm.runtime.Fiber.isSuspending()Z` @fiber
+    if @78 != 0 then goto $48 else goto $46
+$46
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 1037
+    return @28
+$47
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 1037
+    @ext_35 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @p_11 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @ctxt_12 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @256 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    goto $45
+$48
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 1037
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @426
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @ctxt_27
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @p_24
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @ext_67
+    @79 := 4
+    invoke `org.teavm.runtime.Fiber.push(I)V` @fiber, @79
+    @80 := null
+    return @80
+$49
+    @436 := phi @157 from $15
+    @p_25 := phi @p_4 from $15, @p_12 from $51
+    @ctxt_28 := phi @ctxt_5 from $15, @ctxt_13 from $51
+    @450 := phi @13 from $15, @260 from $51
+    @activeView_22 := phi @activeView_3 from $15, @activeView_10 from $51
+    @this_25 := phi @this_3 from $15, @this_10 from $51
+    @ext_72 := phi @ext_1 from $15, @ext_36 from $51
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 1012
+    invokeVirtual `tools.jackson.core.JsonParser.nextToken()Ltools/jackson/core/JsonToken;` @p_25
+    @81 := invoke `org.teavm.runtime.Fiber.isSuspending()Z` @fiber
+    if @81 != 0 then goto $52 else goto $50
+$50
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 1014
+    @propName_17 := invokeVirtual `tools.jackson.core.JsonParser.currentName()Ljava/lang/String;` @p_25
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 1015
+    nop
+    @460 := field tools.jackson.databind.deser.bean.BeanDeserializerBase._ignorableProps @this_25 as `Ljava/util/Set;`
+    @461 := field tools.jackson.databind.deser.bean.BeanDeserializerBase._includableProps @this_25 as `Ljava/util/Set;`
+    goto $53
+$51
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 1012
+    @ext_36 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @p_12 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @ctxt_13 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @260 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @activeView_10 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @this_10 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    goto $49
+$52
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 1012
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @this_25
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @activeView_22
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @450
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @ctxt_28
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @p_25
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @ext_72
+    @82 := 5
+    invoke `org.teavm.runtime.Fiber.push(I)V` @fiber, @82
+    @83 := null
+    return @83
+$53
+    @462 := phi @436 from $50, @436 from $159
+    @propName_18 := phi @propName from $55, @propName_17 from $50, @propName_17 from $159
+    @466 := phi @19 from $55, @460 from $50, @460 from $159
+    @467 := phi @20 from $55, @461 from $50, @461 from $159
+    @p_26 := phi @p_13 from $55, @p_25 from $50, @p_25 from $159
+    @ctxt_29 := phi @ctxt_14 from $55, @ctxt_28 from $50, @ctxt_28 from $159
+    @476 := phi @266 from $55, @450 from $50, @450 from $159
+    @activeView_23 := phi @activeView_11 from $55, @activeView_22 from $50, @activeView_22 from $159
+    @this_26 := phi @this_11 from $55, @this_25 from $50, @this_25 from $159
+    @ext_77 := phi @ext_37 from $55, @ext_72 from $50, @ext_72 from $159
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 1015
+    @21 := invokeStatic `tools.jackson.databind.util.IgnorePropertiesUtil.shouldIgnore(Ljava/lang/Object;Ljava/util/Collection;Ljava/util/Collection;)Z` @propName_18, @466, @467
+    @84 := invoke `org.teavm.runtime.Fiber.isSuspending()Z` @fiber
+    if @84 != 0 then goto $56 else goto $54
+$54
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 1015
+    if @21 == 0 then goto $17 else goto $18
+$55
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 1015
+    @ext_37 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @p_13 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @ctxt_14 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @20 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @19 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @propName := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @266 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @activeView_11 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @this_11 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    goto $53
+$56
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 1015
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @this_26
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @activeView_23
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @476
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @propName_18
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @466
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @467
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @ctxt_29
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @p_26
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @ext_77
+    @85 := 6
+    invoke `org.teavm.runtime.Fiber.push(I)V` @fiber, @85
+    @86 := null
+    return @86
+$57
+    @p_27 := phi @p_4 from $16, @p_14 from $59, @p_4 from $117, @p_4 from $147, @p_4 from $164
+    @ctxt_30 := phi @ctxt_5 from $16, @ctxt_15 from $59, @ctxt_5 from $117, @ctxt_5 from $147, @ctxt_5 from $164
+    @500 := phi @13 from $16, @271 from $59, @13 from $117, @13 from $147, @13 from $164
+    @this_27 := phi @this_3 from $16, @this_12 from $59, @this_3 from $117, @this_3 from $147, @this_3 from $164
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 1009
+    @27 := invokeVirtual `tools.jackson.databind.deser.bean.BuilderBasedDeserializer._handleUnexpectedWithin(Ltools/jackson/core/JsonParser;Ltools/jackson/databind/DeserializationContext;Ljava/lang/Object;)Ljava/lang/Object;` @this_27, @p_27, @ctxt_30, @500
+    @87 := invoke `org.teavm.runtime.Fiber.isSuspending()Z` @fiber
+    if @87 != 0 then goto $60 else goto $58
+$58
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 1009
+    return @27
+$59
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 1009
+    @p_14 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @ctxt_15 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @271 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @this_12 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    goto $57
+$60
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 1009
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @this_27
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @500
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @ctxt_30
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @p_27
+    @88 := 7
+    invoke `org.teavm.runtime.Fiber.push(I)V` @fiber, @88
+    @89 := null
+    return @89
+$61
+    @509 := phi @462 from $17, @462 from $96, @462 from $130
+    @ext_85 := phi @ext_2 from $63, @ext_79 from $17, @ext_79 from $96, @ext_79 from $130
+    @propName_20 := phi @propName_6 from $63, @propName_18 from $17, @propName_18 from $96, @propName_18 from $130
+    @p_28 := phi @p_15 from $63, @p_26 from $17, @p_26 from $96, @p_26 from $130
+    @ctxt_31 := phi @ctxt_16 from $63, @ctxt_29 from $17, @ctxt_29 from $96, @ctxt_29 from $130
+    @523 := phi @276 from $63, @476 from $17, @476 from $96, @476 from $130
+    @activeView_25 := phi @activeView_12 from $63, @activeView_23 from $17, @activeView_23 from $96, @activeView_23 from $130
+    @this_28 := phi @this_13 from $63, @this_26 from $17, @this_26 from $96, @this_26 from $130
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 1020
+    @22 := invokeVirtual `tools.jackson.databind.deser.impl.ExternalTypeHandler.handlePropertyValue(Ltools/jackson/core/JsonParser;Ltools/jackson/databind/DeserializationContext;Ljava/lang/String;Ljava/lang/Object;)Z` @ext_85, @p_28, @ctxt_31, @propName_20, @523
+    @90 := invoke `org.teavm.runtime.Fiber.isSuspending()Z` @fiber
+    if @90 != 0 then goto $64 else goto $62
+$62
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 1020
+    if @22 == 0 then goto $19 else goto $20
+$63
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 1020
+    @ext_2 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @p_15 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @ctxt_16 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @propName_6 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @276 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @activeView_12 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @this_13 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    goto $61
+$64
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 1020
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @this_28
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @activeView_25
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @523
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @propName_20
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @ctxt_31
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @p_28
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @ext_85
+    @91 := 8
+    invoke `org.teavm.runtime.Fiber.push(I)V` @fiber, @91
+    @92 := null
+    return @92
+$65
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 1017
+    goto $11
+$66
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 1016
+    @ext_38 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @p_16 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @ctxt_17 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @propName_7 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @283 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @activeView_13 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @this_14 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+  at unknown location
+    @propName_21 := @propName_7
+    @p_29 := @p_16
+    @ctxt_32 := @ctxt_17
+    @547 := @283
+    @activeView_26 := @activeView_13
+    @this_29 := @this_14
+    @ext_93 := @ext_38
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 1016
+    invokeVirtual `tools.jackson.databind.deser.bean.BuilderBasedDeserializer.handleIgnoredProperty(Ltools/jackson/core/JsonParser;Ltools/jackson/databind/DeserializationContext;Ljava/lang/Object;Ljava/lang/String;)V` @this_29, @p_29, @ctxt_32, @547, @propName_21
+    @93 := invoke `org.teavm.runtime.Fiber.isSuspending()Z` @fiber
+    if @93 != 0 then goto $67 else goto $65
+$67
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 1016
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @this_29
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @activeView_26
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @547
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @propName_21
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @ctxt_32
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @p_29
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @ext_93
+    @94 := 9
+    invoke `org.teavm.runtime.Fiber.push(I)V` @fiber, @94
+    @95 := null
+    return @95
+$68
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 1016
+    goto $11
+$69
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 1033
+    @ext_39 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @p_17 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @ctxt_18 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @propName_8 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @290 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @activeView_14 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @this_15 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+  at unknown location
+    @ext_95 := @ext_39
+    @propName_22 := @propName_8
+    @p_30 := @p_17
+    @ctxt_33 := @ctxt_18
+    @570 := @290
+    @activeView_27 := @activeView_14
+    @this_30 := @this_15
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 1033
+    invokeVirtual `tools.jackson.databind.deser.bean.BuilderBasedDeserializer.handleUnknownProperty(Ltools/jackson/core/JsonParser;Ltools/jackson/databind/DeserializationContext;Ljava/lang/Object;Ljava/lang/String;)V` @this_30, @p_30, @ctxt_33, @570, @propName_22
+    @96 := invoke `org.teavm.runtime.Fiber.isSuspending()Z` @fiber
+    if @96 != 0 then goto $70 else goto $68
+$70
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 1033
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @this_30
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @activeView_27
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @570
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @propName_22
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @ctxt_33
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @p_30
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @ext_95
+    @97 := 10
+    invoke `org.teavm.runtime.Fiber.push(I)V` @fiber, @97
+    @98 := null
+    return @98
+$71
+    @579 := phi 
+    @580 := phi @50 from $73
+    @ext_100 := phi @ext_40 from $73
+    @propName_23 := phi @propName_9 from $73
+    @p_31 := phi @p_18 from $73
+    @ctxt_34 := phi @ctxt_19 from $73
+    @593 := phi @297 from $73
+    @activeView_28 := phi @activeView_15 from $73
+    @this_31 := phi @this_16 from $73
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 1026
+    invokeVirtual `tools.jackson.databind.deser.SettableAnyProperty.deserializeAndSet(Ltools/jackson/core/JsonParser;Ltools/jackson/databind/DeserializationContext;Ljava/lang/Object;Ljava/lang/String;)V` @580, @p_31, @ctxt_34, @593, @propName_23
+    @99 := invoke `org.teavm.runtime.Fiber.isSuspending()Z` @fiber
+    if @99 != 0 then goto $74 else goto $72
+    catch java.lang.Exception goto $27
+$72
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 1026
+    goto $26
+    catch java.lang.Exception goto $27
+$73
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 1026
+    @50 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @ext_40 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @p_18 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @ctxt_19 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @propName_9 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @297 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @activeView_15 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @this_16 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    goto $71
+$74
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 1026
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @this_31
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @activeView_28
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @593
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @propName_23
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @ctxt_34
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @p_31
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @ext_100
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @580
+    @100 := 11
+    invoke `org.teavm.runtime.Fiber.push(I)V` @fiber, @100
+    @101 := null
+    return @101
+$75
+    @602 := phi @111 from $23
+    @prop_78 := phi @prop_2 from $23, @prop_28 from $77
+    @prop_79 := phi @prop_1 from $23, @prop_29 from $77
+    @ext_107 := phi @ext_4 from $23, @ext_41 from $77
+    @p_32 := phi @p_2 from $23, @p_19 from $77
+    @ctxt_35 := phi @ctxt_3 from $23, @ctxt_20 from $77
+    @currentName_19 := phi @currentName from $23, @currentName_6 from $77
+    @616 := phi @125 from $23, @306 from $77
+    @activeView_29 := phi @activeView_1 from $23, @activeView_16 from $77
+    @this_32 := phi @this_1 from $23, @this_17 from $77
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 999
+    @625 := invokeVirtual `tools.jackson.databind.deser.SettableBeanProperty.deserializeSetAndReturn(Ltools/jackson/core/JsonParser;Ltools/jackson/databind/DeserializationContext;Ljava/lang/Object;)Ljava/lang/Object;` @prop_78, @p_32, @ctxt_35, @616
+    @102 := invoke `org.teavm.runtime.Fiber.isSuspending()Z` @fiber
+    if @102 != 0 then goto $78 else goto $76
+    catch java.lang.Exception goto $25
+$76
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 999
+    goto $24
+    catch java.lang.Exception goto $25
+$77
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 999
+    @prop_28 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @prop_29 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @ext_41 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @p_19 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @ctxt_20 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @currentName_6 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @306 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @activeView_16 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @this_17 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    goto $75
+$78
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 999
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @this_32
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @activeView_29
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @616
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @currentName_19
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @ctxt_35
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @p_32
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @ext_107
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @prop_79
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @prop_78
+    @103 := 12
+    invoke `org.teavm.runtime.Fiber.push(I)V` @fiber, @103
+    @104 := null
+    return @104
+$79
+    @626 := phi @180 from $25, @34 from $81
+    @ctxt_36 := phi @ctxt_6 from $25, @ctxt_21 from $81
+    @635 := phi @36 from $25, @310 from $81
+    @e_4 := phi @e_1 from $25, @e_2 from $81
+    @this_33 := phi @this_4 from $25, @this_18 from $81
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 1001
+    @37 := invokeVirtual `tools.jackson.databind.deser.bean.BuilderBasedDeserializer.wrapAndThrow(Ljava/lang/Throwable;Ljava/lang/Object;Ljava/lang/String;Ltools/jackson/databind/DeserializationContext;)Ltools/jackson/databind/DatabindException;` @this_33, @e_4, @626, @635, @ctxt_36
+    @105 := invoke `org.teavm.runtime.Fiber.isSuspending()Z` @fiber
+    if @105 != 0 then goto $82 else goto $80
+$80
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 1001
+    @58 := nullCheck @37
+    throw @58
+$81
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 1001
+    @ctxt_21 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @310 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @e_2 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @34 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @this_18 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    goto $79
+$82
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 1001
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @this_33
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @626
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @e_4
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @635
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @ctxt_36
+    @106 := 13
+    invoke `org.teavm.runtime.Fiber.push(I)V` @fiber, @106
+    @107 := null
+    return @107
+$83
+    @propName_26 := phi @propName_5 from $27, @propName_10 from $85
+    @ctxt_37 := phi @ctxt_7 from $27, @ctxt_22 from $85
+    @e_5 := phi @e from $27, @e_3 from $85
+    @661 := phi @217 from $27, @316 from $85
+    @this_34 := phi @this_5 from $27, @this_19 from $85
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 1028
+    @26 := invokeVirtual `tools.jackson.databind.deser.bean.BuilderBasedDeserializer.wrapAndThrow(Ljava/lang/Throwable;Ljava/lang/Object;Ljava/lang/String;Ltools/jackson/databind/DeserializationContext;)Ltools/jackson/databind/DatabindException;` @this_34, @e_5, @661, @propName_26, @ctxt_37
+    @108 := invoke `org.teavm.runtime.Fiber.isSuspending()Z` @fiber
+    if @108 != 0 then goto $86 else goto $84
+$84
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 1028
+    @51 := nullCheck @26
+    throw @51
+$85
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 1028
+    @ctxt_22 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @e_3 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @propName_10 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @316 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    @this_19 := invoke `org.teavm.runtime.Fiber.popObject()Ljava/lang/Object;` @fiber
+    goto $83
+$86
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 1028
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @this_34
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @661
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @propName_26
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @e_5
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @ctxt_37
+    @109 := 14
+    invoke `org.teavm.runtime.Fiber.push(I)V` @fiber, @109
+    @110 := null
+    return @110
+$87
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 1028
+    goto $122
+$88
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 1033
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @this_30
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @activeView_27
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @570
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @propName_22
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @ctxt_33
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @p_30
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @ext_95
+    @97 := 10
+    invoke `org.teavm.runtime.Fiber.push(I)V` @fiber, @97
+    @98 := null
+    return @98
+$89
+    @579 := phi @509 from $22
+    @580 := phi @532 from $22
+    @ext_100 := phi @ext_85 from $22
+    @propName_23 := phi @propName_20 from $22
+    @p_31 := phi @p_28 from $22
+    @ctxt_34 := phi @ctxt_31 from $22
+    @593 := phi @523 from $22
+    @activeView_28 := phi @activeView_25 from $22
+    @this_31 := phi @this_28 from $22
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 1026
+    invokeVirtual `tools.jackson.databind.deser.SettableAnyProperty.deserializeAndSet(Ltools/jackson/core/JsonParser;Ltools/jackson/databind/DeserializationContext;Ljava/lang/Object;Ljava/lang/String;)V` @580, @p_31, @ctxt_34, @593, @propName_23
+    @99 := invoke `org.teavm.runtime.Fiber.isSuspending()Z` @fiber
+    if @99 != 0 then goto $91 else goto $90
+    catch java.lang.Exception goto $27
+$90
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 1026
+    goto $92
+    catch java.lang.Exception goto $27
+$91
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 1026
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @this_31
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @activeView_28
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @593
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @propName_23
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @ctxt_34
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @p_31
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @ext_100
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @580
+    @100 := 11
+    invoke `org.teavm.runtime.Fiber.push(I)V` @fiber, @100
+    @101 := null
+    return @101
+$92
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 1029
+    goto $122
+$93
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 1017
+    goto $122
+$94
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 1016
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @this_29
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @activeView_26
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @547
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @propName_21
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @ctxt_32
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @p_29
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @ext_93
+    @94 := 9
+    invoke `org.teavm.runtime.Fiber.push(I)V` @fiber, @94
+    @95 := null
+    return @95
+$95
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 1015
+    if @21 == 0 then goto $96 else goto $97
+$96
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 1020
+    @ext_79 := nullCheck @ext_77
+    goto $61
+$97
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 1020
+    @533 := @462
+    @propName_21 := @propName_18
+    @p_29 := @p_26
+    @ctxt_32 := @ctxt_29
+    @547 := @476
+    @activeView_26 := @activeView_23
+    @this_29 := @this_26
+    @ext_93 := @ext_77
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 1016
+    invokeVirtual `tools.jackson.databind.deser.bean.BuilderBasedDeserializer.handleIgnoredProperty(Ltools/jackson/core/JsonParser;Ltools/jackson/databind/DeserializationContext;Ljava/lang/Object;Ljava/lang/String;)V` @this_29, @p_29, @ctxt_32, @547, @propName_21
+    @93 := invoke `org.teavm.runtime.Fiber.isSuspending()Z` @fiber
+    if @93 != 0 then goto $94 else goto $93
+$98
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 1015
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @this_26
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @activeView_23
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @476
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @propName_18
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @466
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @467
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @ctxt_29
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @p_26
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @ext_77
+    @85 := 6
+    invoke `org.teavm.runtime.Fiber.push(I)V` @fiber, @85
+    @86 := null
+    return @86
+$99
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 1014
+    @propName_17 := invokeVirtual `tools.jackson.core.JsonParser.currentName()Ljava/lang/String;` @p_25
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 1015
+    nop
+    @460 := field tools.jackson.databind.deser.bean.BeanDeserializerBase._ignorableProps @this_25 as `Ljava/util/Set;`
+    @461 := field tools.jackson.databind.deser.bean.BeanDeserializerBase._includableProps @this_25 as `Ljava/util/Set;`
+  at unknown location
+    @462 := @436
+    @propName_18 := @propName_17
+    @466 := @460
+    @467 := @461
+    @p_26 := @p_25
+    @ctxt_29 := @ctxt_28
+    @476 := @450
+    @activeView_23 := @activeView_22
+    @this_26 := @this_25
+    @ext_77 := @ext_72
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 1015
+    @21 := invokeStatic `tools.jackson.databind.util.IgnorePropertiesUtil.shouldIgnore(Ljava/lang/Object;Ljava/util/Collection;Ljava/util/Collection;)Z` @propName_18, @466, @467
+    @84 := invoke `org.teavm.runtime.Fiber.isSuspending()Z` @fiber
+    if @84 != 0 then goto $98 else goto $95
+$100
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 1012
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @this_25
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @activeView_22
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @450
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @ctxt_28
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @p_25
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @ext_72
+    @82 := 5
+    invoke `org.teavm.runtime.Fiber.push(I)V` @fiber, @82
+    @83 := null
+    return @83
+$101
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 995
+    goto $122
+$102
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 994
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @this_22
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @activeView_19
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @380
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @ctxt_25
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @p_22
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @ext_55
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @prop_40
+    @73 := 2
+    invoke `org.teavm.runtime.Fiber.push(I)V` @fiber, @73
+    @74 := null
+    return @74
+$103
+    @ext_4 := phi @ext_45 from $110, @ext_45 from $112, @ext_49 from $108
+    @111 := phi @318 from $110, @318 from $112, @343 from $108
+    @p_2 := phi @p_20 from $110, @p_20 from $112, @p_21 from $108
+    @ctxt_3 := phi @ctxt_23 from $110, @ctxt_23 from $112, @ctxt_24 from $108
+    @125 := phi @332 from $110, @332 from $112, @357 from $108
+    @activeView_1 := phi @activeView_17 from $110, @activeView_17 from $112, @activeView_18 from $108
+    @this_1 := phi @this_20 from $110, @this_20 from $112, @this_21 from $108
+    @prop_8 := phi @prop_33 from $110, @prop_33 from $112, @prop_37 from $108
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 993
+    if @activeView_1 === null then goto $104 else goto $105
+$104
+    @prop_1 := phi @prop_8 from $103, @prop_4 from $105
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 997
+    @currentName := invokeVirtual `tools.jackson.core.JsonParser.currentName()Ljava/lang/String;` @p_2
+  at unknown location
+    goto $106
+$105
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 993
+    @prop_4 := nullCheck @prop_8
+    @38 := invokeVirtual `tools.jackson.databind.deser.SettableBeanProperty.visibleInView(Ljava/lang/Class;)Z` @prop_4, @activeView_1
+    if @38 != 0 then goto $104 else goto $107
+$106
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 999
+    nop
+    @prop_2 := nullCheck @prop_1
+    goto $123
+    catch java.lang.Exception goto $25
+$107
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 999
+    @366 := @111
+    @ext_55 := @ext_4
+    @p_22 := @p_2
+    @ctxt_25 := @ctxt_3
+    @380 := @125
+    @activeView_19 := @activeView_1
+    @this_22 := @this_1
+    @prop_40 := @prop_4
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 994
+    invokeVirtual `tools.jackson.databind.deser.bean.BuilderBasedDeserializer.handleUnexpectedView(Ltools/jackson/core/JsonParser;Ltools/jackson/databind/DeserializationContext;Ltools/jackson/databind/deser/SettableBeanProperty;Ljava/lang/Class;)V` @this_22, @p_22, @ctxt_25, @prop_40, @activeView_19
+    @72 := invoke `org.teavm.runtime.Fiber.isSuspending()Z` @fiber
+    if @72 != 0 then goto $102 else goto $101
+$108
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 994
+    goto $103
+$109
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 991
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @this_21
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @activeView_18
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @357
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @prop_37
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @349
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @ctxt_24
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @p_21
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @ext_49
+    @70 := 1
+    invoke `org.teavm.runtime.Fiber.push(I)V` @fiber, @70
+    @71 := null
+    return @71
+$110
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 990
+    nop
+    if @t === null then goto $103 else goto $112
+$111
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 988
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @this_20
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @activeView_17
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @332
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @prop_33
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @ctxt_23
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @p_20
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @ext_45
+    @67 := 0
+    invoke `org.teavm.runtime.Fiber.push(I)V` @fiber, @67
+    @68 := null
+    return @68
+$112
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 990
+    @39 := invoke `tools.jackson.core.JsonToken.isScalarValue()Z` @t
+    if @39 == 0 then goto $103 else goto $113
+$113
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 991
+    @341 := invokeVirtual `tools.jackson.core.JsonParser.currentName()Ljava/lang/String;` @p_20
+    @ext_47 := nullCheck @ext_45
+  at unknown location
+    @343 := @318
+    @349 := @341
+    @ext_49 := @ext_47
+    @p_21 := @p_20
+    @ctxt_24 := @ctxt_23
+    @357 := @332
+    @activeView_18 := @activeView_17
+    @this_21 := @this_20
+    @prop_37 := @prop_33
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 991
+    invokeVirtual `tools.jackson.databind.deser.impl.ExternalTypeHandler.handleTypePropertyValue(Ltools/jackson/core/JsonParser;Ltools/jackson/databind/DeserializationContext;Ljava/lang/String;Ljava/lang/Object;)Z` @ext_49, @p_21, @ctxt_24, @349, @357
+    @69 := invoke `org.teavm.runtime.Fiber.isSuspending()Z` @fiber
+    if @69 != 0 then goto $109 else goto $108
+$114
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 1005
+    @14 := -1
+    @15 := @ix compareTo @14 as int
+    if @15 != 0 then goto $115 else goto $118
+$115
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 1008
+    @16 := -2
+    @17 := @ix compareTo @16 as int
+    if @17 == 0 then goto $116 else goto $117
+$116
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 1008
+    @436 := @157
+    @p_25 := @p_4
+    @ctxt_28 := @ctxt_5
+    @450 := @13
+    @activeView_22 := @activeView_3
+    @this_25 := @this_3
+    @ext_72 := @ext_1
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 1012
+    invokeVirtual `tools.jackson.core.JsonParser.nextToken()Ltools/jackson/core/JsonToken;` @p_25
+    @81 := invoke `org.teavm.runtime.Fiber.isSuspending()Z` @fiber
+    if @81 != 0 then goto $100 else goto $99
+$117
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 1009
+    goto $57
+$118
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 1037
+    @ext_3 := nullCheck @ext_1
+    goto $45
+$119
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 987
+    @29 := field tools.jackson.databind.deser.bean.BuilderBasedDeserializer._propertiesByIndex @this_3 as `[Ltools/jackson/databind/deser/SettableBeanProperty;`
+    @53 := nullCheck @29
+    @30 := data @53 as object
+    @ix_1 = boundCheck @ix upper @30 lower
+    @prop := @30[@ix_1] as object
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 988
+    nop
+  at unknown location
+    @318 := @157
+    @p_20 := @p_4
+    @ctxt_23 := @ctxt_5
+    @332 := @13
+    @activeView_17 := @activeView_3
+    @this_20 := @this_3
+    @ext_45 := @ext_1
+    @prop_33 := @prop
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 988
+    @t := invokeVirtual `tools.jackson.core.JsonParser.nextToken()Ltools/jackson/core/JsonToken;` @p_20
+    @66 := invoke `org.teavm.runtime.Fiber.isSuspending()Z` @fiber
+    if @66 != 0 then goto $111 else goto $110
+$120
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 988
+    @ix := @43
+    @13 := @409
+    @ext_1 := @ext_62
+    @157 := @389
+    @p_4 := @p_23
+    @ctxt_5 := @ctxt_26
+    @activeView_3 := @activeView_20
+    @this_3 := @this_23
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 986
+    nop
+    if @ix <= 0 then goto $114 else goto $119
+$121
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 985
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @this_23
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @activeView_20
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @409
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @408
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @ctxt_26
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @p_23
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @ext_62
+    @76 := 3
+    invoke `org.teavm.runtime.Fiber.push(I)V` @fiber, @76
+    @77 := null
+    return @77
+$122
+    @41 := phi @570 from $87, @593 from $92, @523 from $20, @547 from $93, @625 from $126, @380 from $101
+    @ext_6 := phi @ext_95 from $87, @ext_100 from $92, @ext_85 from $20, @ext_93 from $93, @ext_107 from $126, @ext_55 from $101
+    @134 := phi @366 from $101, @509 from $20, @533 from $93, @556 from $87, @579 from $92, @625 from $126
+    @p_3 := phi @p_22 from $101, @p_28 from $20, @p_29 from $93, @p_30 from $87, @p_31 from $92, @p_32 from $126
+    @ctxt_4 := phi @ctxt_25 from $101, @ctxt_31 from $20, @ctxt_32 from $93, @ctxt_33 from $87, @ctxt_34 from $92, @ctxt_35 from $126
+    @activeView_2 := phi @activeView_19 from $101, @activeView_25 from $20, @activeView_26 from $93, @activeView_27 from $87, @activeView_28 from $92, @activeView_29 from $126
+    @this_2 := phi @this_22 from $101, @this_28 from $20, @this_29 from $93, @this_30 from $87, @this_31 from $92, @this_32 from $126
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 985
+    @42 := field tools.jackson.databind.deser.bean.BuilderBasedDeserializer._propertyNameMatcher @this_2 as `Ltools/jackson/core/sym/PropertyNameMatcher;`
+  at unknown location
+    @389 := @134
+    @p_23 := @p_3
+    @ctxt_26 := @ctxt_4
+    @activeView_20 := @activeView_2
+    @this_23 := @this_2
+    @ext_62 := @ext_6
+    @408 := @42
+    @409 := @41
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 985
+    @43 := invokeVirtual `tools.jackson.core.JsonParser.nextNameMatch(Ltools/jackson/core/sym/PropertyNameMatcher;)I` @p_23, @408
+    @75 := invoke `org.teavm.runtime.Fiber.isSuspending()Z` @fiber
+    if @75 != 0 then goto $121 else goto $120
+$123
+    @602 := phi @111 from $106
+    @prop_78 := phi @prop_2 from $106
+    @prop_79 := phi @prop_1 from $106
+    @ext_107 := phi @ext_4 from $106
+    @p_32 := phi @p_2 from $106
+    @ctxt_35 := phi @ctxt_3 from $106
+    @currentName_19 := phi @currentName from $106
+    @616 := phi @125 from $106
+    @activeView_29 := phi @activeView_1 from $106
+    @this_32 := phi @this_1 from $106
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 999
+    @625 := invokeVirtual `tools.jackson.databind.deser.SettableBeanProperty.deserializeSetAndReturn(Ltools/jackson/core/JsonParser;Ltools/jackson/databind/DeserializationContext;Ljava/lang/Object;)Ljava/lang/Object;` @prop_78, @p_32, @ctxt_35, @616
+    @102 := invoke `org.teavm.runtime.Fiber.isSuspending()Z` @fiber
+    if @102 != 0 then goto $125 else goto $124
+    catch java.lang.Exception goto $25
+$124
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 999
+    goto $126
+    catch java.lang.Exception goto $25
+$125
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 999
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @this_32
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @activeView_29
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @616
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @currentName_19
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @ctxt_35
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @p_32
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @ext_107
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @prop_79
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @prop_78
+    @103 := 12
+    invoke `org.teavm.runtime.Fiber.push(I)V` @fiber, @103
+    @104 := null
+    return @104
+$126
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 1002
+    goto $122
+$127
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 1017
+    goto $152
+$128
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 1016
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @this_29
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @activeView_26
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @547
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @propName_21
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @ctxt_32
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @p_29
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @ext_93
+    @94 := 9
+    invoke `org.teavm.runtime.Fiber.push(I)V` @fiber, @94
+    @95 := null
+    return @95
+$129
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 1015
+    if @21 == 0 then goto $130 else goto $131
+$130
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 1020
+    @ext_79 := nullCheck @ext_77
+    goto $61
+$131
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 1020
+    @533 := @462
+    @propName_21 := @propName_18
+    @p_29 := @p_26
+    @ctxt_32 := @ctxt_29
+    @547 := @476
+    @activeView_26 := @activeView_23
+    @this_29 := @this_26
+    @ext_93 := @ext_77
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 1016
+    invokeVirtual `tools.jackson.databind.deser.bean.BuilderBasedDeserializer.handleIgnoredProperty(Ltools/jackson/core/JsonParser;Ltools/jackson/databind/DeserializationContext;Ljava/lang/Object;Ljava/lang/String;)V` @this_29, @p_29, @ctxt_32, @547, @propName_21
+    @93 := invoke `org.teavm.runtime.Fiber.isSuspending()Z` @fiber
+    if @93 != 0 then goto $128 else goto $127
+$132
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 1015
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @this_26
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @activeView_23
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @476
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @propName_18
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @466
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @467
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @ctxt_29
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @p_26
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @ext_77
+    @85 := 6
+    invoke `org.teavm.runtime.Fiber.push(I)V` @fiber, @85
+    @86 := null
+    return @86
+$133
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 1014
+    @propName_17 := invokeVirtual `tools.jackson.core.JsonParser.currentName()Ljava/lang/String;` @p_25
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 1015
+    nop
+    @460 := field tools.jackson.databind.deser.bean.BeanDeserializerBase._ignorableProps @this_25 as `Ljava/util/Set;`
+    @461 := field tools.jackson.databind.deser.bean.BeanDeserializerBase._includableProps @this_25 as `Ljava/util/Set;`
+  at unknown location
+    @462 := @436
+    @propName_18 := @propName_17
+    @466 := @460
+    @467 := @461
+    @p_26 := @p_25
+    @ctxt_29 := @ctxt_28
+    @476 := @450
+    @activeView_23 := @activeView_22
+    @this_26 := @this_25
+    @ext_77 := @ext_72
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 1015
+    @21 := invokeStatic `tools.jackson.databind.util.IgnorePropertiesUtil.shouldIgnore(Ljava/lang/Object;Ljava/util/Collection;Ljava/util/Collection;)Z` @propName_18, @466, @467
+    @84 := invoke `org.teavm.runtime.Fiber.isSuspending()Z` @fiber
+    if @84 != 0 then goto $132 else goto $129
+$134
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 1012
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @this_25
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @activeView_22
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @450
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @ctxt_28
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @p_25
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @ext_72
+    @82 := 5
+    invoke `org.teavm.runtime.Fiber.push(I)V` @fiber, @82
+    @83 := null
+    return @83
+$135
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 995
+    goto $152
+$136
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 994
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @this_22
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @activeView_19
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @380
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @ctxt_25
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @p_22
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @ext_55
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @prop_40
+    @73 := 2
+    invoke `org.teavm.runtime.Fiber.push(I)V` @fiber, @73
+    @74 := null
+    return @74
+$137
+    @ext_4 := phi @ext_45 from $31, @ext_45 from $6, @ext_49 from $142
+    @111 := phi @318 from $31, @318 from $6, @343 from $142
+    @p_2 := phi @p_20 from $31, @p_20 from $6, @p_21 from $142
+    @ctxt_3 := phi @ctxt_23 from $31, @ctxt_23 from $6, @ctxt_24 from $142
+    @125 := phi @332 from $31, @332 from $6, @357 from $142
+    @activeView_1 := phi @activeView_17 from $31, @activeView_17 from $6, @activeView_18 from $142
+    @this_1 := phi @this_20 from $31, @this_20 from $6, @this_21 from $142
+    @prop_8 := phi @prop_33 from $31, @prop_33 from $6, @prop_37 from $142
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 993
+    if @activeView_1 === null then goto $138 else goto $139
+$138
+    @prop_1 := phi @prop_8 from $137, @prop_4 from $139
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 997
+    @currentName := invokeVirtual `tools.jackson.core.JsonParser.currentName()Ljava/lang/String;` @p_2
+  at unknown location
+    goto $140
+$139
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 993
+    @prop_4 := nullCheck @prop_8
+    @38 := invokeVirtual `tools.jackson.databind.deser.SettableBeanProperty.visibleInView(Ljava/lang/Class;)Z` @prop_4, @activeView_1
+    if @38 != 0 then goto $138 else goto $141
+$140
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 999
+    nop
+    @prop_2 := nullCheck @prop_1
+    goto $153
+    catch java.lang.Exception goto $25
+$141
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 999
+    @366 := @111
+    @ext_55 := @ext_4
+    @p_22 := @p_2
+    @ctxt_25 := @ctxt_3
+    @380 := @125
+    @activeView_19 := @activeView_1
+    @this_22 := @this_1
+    @prop_40 := @prop_4
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 994
+    invokeVirtual `tools.jackson.databind.deser.bean.BuilderBasedDeserializer.handleUnexpectedView(Ltools/jackson/core/JsonParser;Ltools/jackson/databind/DeserializationContext;Ltools/jackson/databind/deser/SettableBeanProperty;Ljava/lang/Class;)V` @this_22, @p_22, @ctxt_25, @prop_40, @activeView_19
+    @72 := invoke `org.teavm.runtime.Fiber.isSuspending()Z` @fiber
+    if @72 != 0 then goto $136 else goto $135
+$142
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 994
+    goto $137
+$143
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 991
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @this_21
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @activeView_18
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @357
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @prop_37
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @349
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @ctxt_24
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @p_21
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @ext_49
+    @70 := 1
+    invoke `org.teavm.runtime.Fiber.push(I)V` @fiber, @70
+    @71 := null
+    return @71
+$144
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 1005
+    @14 := -1
+    @15 := @ix compareTo @14 as int
+    if @15 != 0 then goto $145 else goto $148
+$145
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 1008
+    @16 := -2
+    @17 := @ix compareTo @16 as int
+    if @17 == 0 then goto $146 else goto $147
+$146
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 1008
+    @436 := @157
+    @p_25 := @p_4
+    @ctxt_28 := @ctxt_5
+    @450 := @13
+    @activeView_22 := @activeView_3
+    @this_25 := @this_3
+    @ext_72 := @ext_1
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 1012
+    invokeVirtual `tools.jackson.core.JsonParser.nextToken()Ltools/jackson/core/JsonToken;` @p_25
+    @81 := invoke `org.teavm.runtime.Fiber.isSuspending()Z` @fiber
+    if @81 != 0 then goto $134 else goto $133
+$147
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 1009
+    goto $57
+$148
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 1037
+    @ext_3 := nullCheck @ext_1
+    goto $45
+$149
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 987
+    @29 := field tools.jackson.databind.deser.bean.BuilderBasedDeserializer._propertiesByIndex @this_3 as `[Ltools/jackson/databind/deser/SettableBeanProperty;`
+    @53 := nullCheck @29
+    @30 := data @53 as object
+    @ix_1 = boundCheck @ix upper @30 lower
+    @prop := @30[@ix_1] as object
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 988
+    nop
+    goto $30
+$150
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 988
+    @ix := @43
+    @13 := @409
+    @ext_1 := @ext_62
+    @157 := @389
+    @p_4 := @p_23
+    @ctxt_5 := @ctxt_26
+    @activeView_3 := @activeView_20
+    @this_3 := @this_23
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 986
+    nop
+    if @ix <= 0 then goto $144 else goto $149
+$151
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 985
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @this_23
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @activeView_20
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @409
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @408
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @ctxt_26
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @p_23
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @ext_62
+    @76 := 3
+    invoke `org.teavm.runtime.Fiber.push(I)V` @fiber, @76
+    @77 := null
+    return @77
+$152
+    @41 := phi @547 from $127, @625 from $156, @380 from $135
+    @ext_6 := phi @ext_93 from $127, @ext_107 from $156, @ext_55 from $135
+    @134 := phi @366 from $135, @533 from $127, @625 from $156
+    @p_3 := phi @p_22 from $135, @p_29 from $127, @p_32 from $156
+    @ctxt_4 := phi @ctxt_25 from $135, @ctxt_32 from $127, @ctxt_35 from $156
+    @activeView_2 := phi @activeView_19 from $135, @activeView_26 from $127, @activeView_29 from $156
+    @this_2 := phi @this_22 from $135, @this_29 from $127, @this_32 from $156
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 985
+    @42 := field tools.jackson.databind.deser.bean.BuilderBasedDeserializer._propertyNameMatcher @this_2 as `Ltools/jackson/core/sym/PropertyNameMatcher;`
+  at unknown location
+    @389 := @134
+    @p_23 := @p_3
+    @ctxt_26 := @ctxt_4
+    @activeView_20 := @activeView_2
+    @this_23 := @this_2
+    @ext_62 := @ext_6
+    @408 := @42
+    @409 := @41
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 985
+    @43 := invokeVirtual `tools.jackson.core.JsonParser.nextNameMatch(Ltools/jackson/core/sym/PropertyNameMatcher;)I` @p_23, @408
+    @75 := invoke `org.teavm.runtime.Fiber.isSuspending()Z` @fiber
+    if @75 != 0 then goto $151 else goto $150
+$153
+    @602 := phi @111 from $140
+    @prop_78 := phi @prop_2 from $140
+    @prop_79 := phi @prop_1 from $140
+    @ext_107 := phi @ext_4 from $140
+    @p_32 := phi @p_2 from $140
+    @ctxt_35 := phi @ctxt_3 from $140
+    @currentName_19 := phi @currentName from $140
+    @616 := phi @125 from $140
+    @activeView_29 := phi @activeView_1 from $140
+    @this_32 := phi @this_1 from $140
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 999
+    @625 := invokeVirtual `tools.jackson.databind.deser.SettableBeanProperty.deserializeSetAndReturn(Ltools/jackson/core/JsonParser;Ltools/jackson/databind/DeserializationContext;Ljava/lang/Object;)Ljava/lang/Object;` @prop_78, @p_32, @ctxt_35, @616
+    @102 := invoke `org.teavm.runtime.Fiber.isSuspending()Z` @fiber
+    if @102 != 0 then goto $155 else goto $154
+    catch java.lang.Exception goto $25
+$154
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 999
+    goto $156
+    catch java.lang.Exception goto $25
+$155
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 999
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @this_32
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @activeView_29
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @616
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @currentName_19
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @ctxt_35
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @p_32
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @ext_107
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @prop_79
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @prop_78
+    @103 := 12
+    invoke `org.teavm.runtime.Fiber.push(I)V` @fiber, @103
+    @104 := null
+    return @104
+$156
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 1002
+    goto $152
+$157
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 1002
+    @41 := @547
+    @ext_6 := @ext_93
+    @134 := @533
+    @p_3 := @p_29
+    @ctxt_4 := @ctxt_32
+    @activeView_2 := @activeView_26
+    @this_2 := @this_29
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 985
+    @42 := field tools.jackson.databind.deser.bean.BuilderBasedDeserializer._propertyNameMatcher @this_2 as `Ltools/jackson/core/sym/PropertyNameMatcher;`
+  at unknown location
+    @389 := @134
+    @p_23 := @p_3
+    @ctxt_26 := @ctxt_4
+    @activeView_20 := @activeView_2
+    @this_23 := @this_2
+    @ext_62 := @ext_6
+    @408 := @42
+    @409 := @41
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 985
+    @43 := invokeVirtual `tools.jackson.core.JsonParser.nextNameMatch(Ltools/jackson/core/sym/PropertyNameMatcher;)I` @p_23, @408
+    @75 := invoke `org.teavm.runtime.Fiber.isSuspending()Z` @fiber
+    if @75 != 0 then goto $168 else goto $167
+$158
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 1016
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @this_29
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @activeView_26
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @547
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @propName_21
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @ctxt_32
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @p_29
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @ext_93
+    @94 := 9
+    invoke `org.teavm.runtime.Fiber.push(I)V` @fiber, @94
+    @95 := null
+    return @95
+$159
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 1014
+    @propName_17 := invokeVirtual `tools.jackson.core.JsonParser.currentName()Ljava/lang/String;` @p_25
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 1015
+    nop
+    @460 := field tools.jackson.databind.deser.bean.BeanDeserializerBase._ignorableProps @this_25 as `Ljava/util/Set;`
+    @461 := field tools.jackson.databind.deser.bean.BeanDeserializerBase._includableProps @this_25 as `Ljava/util/Set;`
+    goto $53
+$160
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 1012
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @this_25
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @activeView_22
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @450
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @ctxt_28
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @p_25
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @ext_72
+    @82 := 5
+    invoke `org.teavm.runtime.Fiber.push(I)V` @fiber, @82
+    @83 := null
+    return @83
+$161
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 1005
+    @14 := -1
+    @15 := @ix compareTo @14 as int
+    if @15 != 0 then goto $162 else goto $165
+$162
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 1008
+    @16 := -2
+    @17 := @ix compareTo @16 as int
+    if @17 == 0 then goto $163 else goto $164
+$163
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 1008
+    @436 := @157
+    @p_25 := @p_4
+    @ctxt_28 := @ctxt_5
+    @450 := @13
+    @activeView_22 := @activeView_3
+    @this_25 := @this_3
+    @ext_72 := @ext_1
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 1012
+    invokeVirtual `tools.jackson.core.JsonParser.nextToken()Ltools/jackson/core/JsonToken;` @p_25
+    @81 := invoke `org.teavm.runtime.Fiber.isSuspending()Z` @fiber
+    if @81 != 0 then goto $160 else goto $159
+$164
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 1009
+    goto $57
+$165
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 1037
+    @ext_3 := nullCheck @ext_1
+    goto $45
+$166
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 987
+    @29 := field tools.jackson.databind.deser.bean.BuilderBasedDeserializer._propertiesByIndex @this_3 as `[Ltools/jackson/databind/deser/SettableBeanProperty;`
+    @53 := nullCheck @29
+    @30 := data @53 as object
+    @ix_1 = boundCheck @ix upper @30 lower
+    @prop := @30[@ix_1] as object
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 988
+    nop
+    goto $30
+$167
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 988
+    @ix := @43
+    @13 := @409
+    @ext_1 := @ext_62
+    @157 := @389
+    @p_4 := @p_23
+    @ctxt_5 := @ctxt_26
+    @activeView_3 := @activeView_20
+    @this_3 := @this_23
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 986
+    nop
+    if @ix <= 0 then goto $161 else goto $166
+$168
+  at 'tools/jackson/databind/deser/bean/BuilderBasedDeserializer.java' 985
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @this_23
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @activeView_20
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @409
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @408
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @ctxt_26
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @p_23
+    invoke `org.teavm.runtime.Fiber.push(Ljava/lang/Object;)V` @fiber, @ext_62
+    @76 := 3
+    invoke `org.teavm.runtime.Fiber.push(I)V` @fiber, @76
+    @77 := null
+    return @77
+
+[INFO] ------------------------------------------------------------------------
+[ERROR] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  29.105 s
+[INFO] Finished at: 2026-11-16T16:15:04+02:00
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.teavm:teavm-maven-plugin:0.16.0:compile (wasi-compile) on project wasi-experiment: Unexpected error occurred: java.lang.AssertionError: Variable used before definition: @343 at $34 -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the '-e' switch
+[ERROR] Re-run Maven using the '-X' switch to enable verbose output
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoExecutionException

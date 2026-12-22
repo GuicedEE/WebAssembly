@@ -1,0 +1,10 @@
+EXCLUDED_ANGULAR_GENERATION_HOOK com.jwebmp.core.base.angular.implementations.configurations.ConfigureImportReferences
+EXCLUDED_ANGULAR_GENERATION_HOOK com.jwebmp.plugins.bootstrap.implementations.OnBootstrapComponentAdded
+NPM_DEPENDENCY @ng-bootstrap/ng-bootstrap ^21.0.0
+NPM_DEPENDENCY @popperjs/core *
+NPM_DEPENDENCY bootstrap ^5.3.8
+NPM_DEPENDENCY @angular/localize ^22.0.0
+STYLESHEET node_modules/bootstrap/scss/bootstrap.scss
+SCRIPT @popperjs/core/dist/umd/popper.js
+SCRIPT bootstrap/dist/js/bootstrap.js
+BOOTSTRAP_CATALOG_OK

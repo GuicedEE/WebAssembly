@@ -1,12 +1,59 @@
-# GuicedEE WASI experiment
+# GuicedEE WebAssembly
 
-Private, isolated feasibility tests for **Java 25 and actual Guice on standalone WASI**.
-This is not a production runtime or a claim that GuicedEE services already run on WebAssembly.
+WebAssembly is a core GuicedEE capability. See the [WebAssembly repository](https://github.com/GuicedEE/WebAssembly) for the current browser and WASI builds and the [step-by-step examples](https://github.com/GuicedEE/Examples/tree/master/WebAssembly) for deployment.
 
-**Current result:** the TeaVM 0.16 C → wasi-sdk route runs Java, selected reflection operations, heap/GC,
-array cloning, timers, and a tested subset of queue/atomic/lock operations in standalone Wasmtime.
-Actual Guice remains blocked: the new class-library profile reduces its missing-API diagnostics from 28 to 17.
-See [the class-library continuation](docs/classlib-compatibility.md), [the C/WASI experiment](docs/c-wasi-compatibility.md)
+The following notes document standalone WASI checks from this development checkout.
+
+**Current result: a real JWebMP Angular component generates TypeScript, HTML and SCSS in WASI, byte-identical to the JVM.**
+The `c-angular-render` gate uses the injected Jackson 3 HTTP client and the actual
+Angular configuration hook/component generator. All twelve generated files match,
+including changed/empty DTOs and malformed-JSON recovery. The separate host gate
+checks TypeScript, builds Angular production AOT and exercises the browser app.
+See [the Angular generation report and qualification boundaries](docs/angular-generation-compatibility.md).
+This first probe uses an explicit component registry and a host-supplied project
+shell; full `TypeScriptCompiler.compileApp()` orchestration remains unqualified.
+
+**A real plain JWebMP component also renders HTML/CSS in WASI, byte-identical to the JVM.**
+The `c-jwebmp-render` gate fetches DTO lists through the injected Jackson 3 client, builds actual
+JWebMP components with typed CSS, and compares eight outputs across changed/empty data and
+malformed-JSON recovery. Both runtimes make five verified HTTP requests. See the
+[rendering results, compiler repairs and exact scope](docs/jwebmp-render-compatibility.md),
+or open the [saved WASI output preview](docs/jwebmp-render-evidence/inventory-preview.html).
+This uses locked local JWebMP builds and an experimental component-only platform profile.
+Full framework bootstrap and deployment remain separate qualifications.
+
+The [Bootstrap component experiment](docs/bootstrap-render-compatibility.md) adds the
+real Bootstrap plugin, a responsive DTO-backed card grid, and a separate Chromium
+check using pinned browser assets. That browser check exposes existing Bootstrap 4
+badge/collapse markup in the plugin's Bootstrap 5 profile; rendering parity alone
+does not qualify these widgets.
+
+**Real Guice-injected clients and selected Jackson 3 DTOs also run together in WASI.**
+The `c-typed-http` component passes 150 real GET/POST requests, generic-list responses,
+preparation/serialization failures, HTTP and JSON errors, deadlines, bounded bodies and recovery.
+All five checkpoints pass under host resource limits of 64; both deliberate-leak controls fail
+for resource exhaustion. See [the typed-client results and compatibility profile](docs/typed-http-compatibility.md).
+This requires isolated Jackson and TeaVM adaptations. It qualifies an experimental synchronous
+adapter, not the production Vert.x/Mutiny REST-client artifact, arbitrary DTOs or full GuicedEE.
+
+**The separate raw transport gate continues to pass.**
+The separate `c-http` component verifies GET, UTF-8 POST, status/body/header handling, connection refusal,
+header/body deadlines, truncated and oversized bodies, and recovery/cleanup across 129 calls.
+See [the outbound HTTP evidence and runtime limitation](docs/http-compatibility.md).
+The existing GuicedEE REST-client API and its reactive contract remain separate gates.
+
+**The previous milestone proves real Guice providers, singletons and custom request scopes in standalone Wasmtime.**
+That probe verifies lazy providers, `@Provides`, scoped identity, resource cleanup, provisioning/cleanup
+failures, interruption recovery and overlapping cooperative requests. All five checkpoints pass and it emits
+`WASI_GUICE_SCOPES_OK providers singleton scope cleanup failures isolation`.
+The TeaVM 0.16 C → wasi-sdk route uses the published GuicedEE Guice dependency, the isolated coroutine repair,
+bounded reflection metadata and platform adapters. Two new compatibility repairs isolate monitor queues from
+async collection methods and clear consumed fiber exceptions. This is a Windows-tested WASI command
+module, with `-O0` C compilation and a 4 MiB C stack. It does not establish full GuicedEE, interception or WASI HTTP support.
+See [the providers, scopes and failure-handling evidence](docs/scopes-compatibility.md),
+[the coroutine repair and injection evidence](docs/coroutine-compatibility.md),
+[the metadata continuation](docs/metadata-compatibility.md), [the futures continuation](docs/future-compatibility.md),
+[the class-library continuation](docs/classlib-compatibility.md), [the C/WASI experiment](docs/c-wasi-compatibility.md)
 and [the original baseline](docs/results-2026-11-15.md). The [Native Image assessment](docs/native-image-route.md)
 also covers the existing executable, Web Image and LLVM-intermediate alternatives.
 
@@ -14,17 +61,48 @@ also covers the existing executable, Web Image and LLVM-intermediate alternative
 
 | Probe | What it verifies | What it does not establish |
 | --- | --- | --- |
-| `jvm` | All six tests work on the JVM, including injection, scopes, interception, reflection, runtime and concurrency checks | WASI compatibility |
+| `c-angular-render` + host gate | PASS: real Angular component/configuration hook, injected DTO client, 12 exact JVM/WASI TS/HTML/SCSS matches, host TypeScript/production AOT, four browser cases and compiler failure controls | Full `compileApp()` project generation, arbitrary services/routes/plugins, or Angular compilation inside WASI; no deployment |
+| `c-reflective-annotation` / `-legacy` | Reflection-only annotation getters compile and run with revision 5; revision 4 fails native compilation as expected | Complete annotation/compiler conformance |
+| `c-monitor-gc` / `-legacy` | Monitors on objects and arrays survive nine forced collections; unrepaired comparison fails | Full shared-memory concurrency or GC conformance |
+| `c-array-gc` / `-legacy` | Long/double arrays and decimal formatting survive twelve forced collections with consistent eight-byte allocation; unrepaired comparison fails | Exhaustive numeric or GC conformance |
+| `c-jwebmp-render` | PASS: actual injected DTO client, real JWebMP component HTML/typed CSS, five HTTP requests per runtime, eight exact JVM/WASI output matches, escaping, repeat rendering, cleanup and decode recovery | Arbitrary plugins/CSS annotations, Angular generation, non-empty lifecycle hooks, full bootstrap or deployment |
+| `c-bootstrap-render` | PASS: real Bootstrap grid/cards/buttons/badges/collapse markup, injected DTO client, five HTTP requests per runtime and eight exact JVM/WASI HTML/CSS matches | Browser gate is FAIL for legacy badge/collapse markup with Bootstrap 5; Angular generation/hooks excluded; no deployment |
+| `c-deep-reflection` | PASS: stable annotations and generic parameters on deep class hierarchies with compiler revision 4 | General compiler/reflection conformance |
+| `c-deep-reflection-legacy` | Same deep hierarchy on revision 3; retained as a runtime failure comparison | Valid lifetime of deep-vtable reflection data |
+| `c-typed-http` | PASS: real Guice named/provider/singleton injection, selected Jackson 3 DTOs and generic lists, 150 actual HTTP requests, failure recovery and independent leak controls | Production REST-client/Vert.x/Mutiny API compatibility, arbitrary DTOs, TLS or full framework support |
+| `c-http` | Real outbound WASI HTTP component: 129 Java-driven calls, server-observed requests, deadlines, bounded bodies and cleanup under resource limits; two expected-failure leak comparisons | HTTPS, streaming uploads, reactive APIs, JSON, Guice integration or full REST-client compatibility |
+| `jvm` | All 24 tests work on the JVM, including DTO mapping, injected generic clients, scope lifecycle and failure recovery | WASI compatibility |
+| `c-jackson` | Selected Jackson 3 DTOs, nested beans, annotated names, generic lists, numeric boundaries and mapping-error recovery in WASI, with the isolated Jackson profile | Stock-jar compatibility, records/builders, arbitrary DTO discovery or all Jackson modules |
+| `c-numeric` | Binary64 subnormal, signed-zero and finite-extrema round trips with the optional decimal-synthesis repair | Exhaustive numeric conformance |
+| `c-numeric-stock` | Same numeric workload without the repair; retained as a failure comparison | Correct subnormal round trips |
+| `c-jackson-stock` | Same DTO workload with upstream Jackson jars; retained as a compiler failure comparison | Stock Jackson WASI compatibility |
+| `c-typed-compiler` | Annotated generic parameters and primitive arrays across suspension with compiler revision 3 | General compiler correctness |
+| `c-typed-compiler-legacy` | Same regression on compiler revision 2; retained as a failure comparison | Correct C generation for this workload |
 | `baseline` | Java 25 bytecode compiles to WASI and runs in Wasmtime: allocation, collections, exceptions and stdout | HTTP/component interfaces or Guice |
 | `guice-minimal` | Constructor injection with no application interceptor or custom scope registration | Full Guice functionality |
 | `guice` | The same Guice probe compiles and runs under WASI | Full GuicedEE bootstrap, Vert.x CallScoper or integrations |
 | `c-baseline` | Original Java probe through TeaVM 0.16 C + wasi-sdk | Guice or HTTP |
 | `c-runtime` | Heap growth/GC, independent array clones and a cooperative timer | OS threads or general scheduler compatibility |
-| `c-reflection` | Reflective constructor/method invocation, constructor annotations and generic field metadata | Complete JDK reflection or Guice |
+| `c-reflection` | Reflective constructor/method invocation, annotations, generics, boxed primitive parsers and target-exception wrapping | Complete JDK reflection or Guice |
 | `c-guice-minimal` | Unmodified Guice constructor probe through the new C route | Full framework compatibility |
 | `c-guice-compat` | Real Guice with explicit reflection-only compiler substitutions | Interception, which this separate profile rejects |
 | `c-concurrency` | FIFO queue/iterator behavior, identity CAS/retry, owner-aware reentrant locking across cooperative threads, and explicit unsupported-operation checks | Shared-memory threads, blocking contention or conditions |
-| `c-guice-classlib` | Reflection-only Guice with the optional queue/atomic/lock library extension | Full Guice, HTTP or complete JDK concurrency |
+| `c-guice-classlib` | Reflection-only Guice with the optional class-library extension | Full Guice, HTTP or complete JDK concurrency |
+| `c-parking` | Permits, blocker tracking, timed parking, unpark and interruption | Shared-memory threading or production scheduling |
+| `c-future` | Real Guava future probe with the released TeaVM compiler | Compiler success; retained as a failure comparison |
+| `c-future-patched` | The same future probe with isolated coroutine fixes | Full Guice or complete JDK concurrency |
+| `c-metadata` | Generic inheritance, type equality, Guice `TypeLiteral` capture, class names and member modifiers; explicit rejection of unavailable metadata | Injector creation or arbitrary dynamic reflection |
+| `c-annotations` | Type-use and repeatable annotations, parameter metadata, annotated bounds and annotation defaults | Complete JDK reflection |
+| `c-keyset` | Backed `ConcurrentHashMap.newKeySet`, insertion, iteration and null/capacity behavior | Shared-memory concurrency or the full map API |
+| `c-guice-metadata` | PASS: real Guice injector creation, service construction and dependency injection with the optional metadata extension and compiler repair | Interception, HTTP or full GuicedEE |
+| `c-guice-scopes` | PASS: providers, singleton/custom scopes, cleanup, failure recovery, interruption and overlapping cooperative requests | Vert.x CallScoper, cross-thread context transfer, contended singleton construction or HTTP |
+| `c-monitor` | Monitor wait/notify-all/join with twelve waiters and an unrelated suspendable collection | General shared-memory synchronization |
+| `c-monitor-legacy` | Same monitor regression without the compatibility extension; retained as a runtime failure comparison | Correct monitor setup in that program |
+| `c-fiber-failure` | Repeated caught interruptions followed by successful sleeps and join | Host-trap recovery |
+| `c-fiber-failure-legacy` | Same interruption regression without the compatibility extension; retained as a runtime failure comparison | Correct exception consumption |
+| `c-coroutine` | Reduced resumed-loop/exception-handler regression on the earlier compiler backport; retained as a runtime failure comparison | Correct coroutine state preservation |
+| `c-coroutine-patched` | The same resumed loop preserves parameters and ordering with the new SSA repair | General compiler correctness |
+| `c-properties` | Java property initialization, override/clear behavior and configured WASI guest paths | Filesystem access |
 
 Each gate returns nonzero on compilation failure, runtime failure, timeout, or missing success output.
 The workflow keeps failed gates red and uploads their logs. A working baseline must not mask a failed Guice probe.
@@ -35,8 +113,26 @@ Requires JDK 25 and Python 3.12+ on x86-64 Windows or Linux. The Maven wrapper d
 The script downloads Wasmtime 50.0.1 into `.tools` and checks the official release archive SHA-256.
 Set `WASMTIME` to use another local executable; its actual version is captured in the evidence.
 
+The render gate also needs the checksum-locked local JWebMP/GuicedEE artifacts described in
+[its reproduction instructions](docs/jwebmp-render-compatibility.md#reproduce).
+
 ```text
 python scripts/run_probe.py jvm
+python scripts/run_probe.py c-angular-render
+python scripts/check_angular_host.py
+python scripts/run_probe.py c-jwebmp-render
+python scripts/run_probe.py c-bootstrap-render
+# Separate browser behavior gate; currently fails for legacy badge/collapse markup:
+python scripts/check_bootstrap_browser.py
+python scripts/run_probe.py c-deep-reflection
+python scripts/run_probe.py c-numeric
+python scripts/run_probe.py c-numeric-stock
+python scripts/run_probe.py c-typed-compiler
+python scripts/run_probe.py c-typed-compiler-legacy
+python scripts/run_probe.py c-jackson
+python scripts/run_probe.py c-jackson-stock
+python scripts/run_probe.py c-typed-http
+python scripts/run_probe.py c-http
 python scripts/run_probe.py baseline
 python scripts/run_probe.py guice-minimal
 python scripts/run_probe.py guice
@@ -47,6 +143,21 @@ python scripts/run_probe.py c-guice-minimal
 python scripts/run_probe.py c-guice-compat
 python scripts/run_probe.py c-concurrency
 python scripts/run_probe.py c-guice-classlib
+python scripts/run_probe.py c-parking
+python scripts/run_probe.py c-future
+python scripts/run_probe.py c-future-patched
+python scripts/run_probe.py c-metadata
+python scripts/run_probe.py c-annotations
+python scripts/run_probe.py c-keyset
+python scripts/run_probe.py c-guice-metadata
+python scripts/run_probe.py c-guice-scopes
+python scripts/run_probe.py c-monitor
+python scripts/run_probe.py c-monitor-legacy
+python scripts/run_probe.py c-fiber-failure
+python scripts/run_probe.py c-fiber-failure-legacy
+python scripts/run_probe.py c-coroutine
+python scripts/run_probe.py c-coroutine-patched
+python scripts/run_probe.py c-properties
 ```
 
 Logs and machine-readable results are under `target/evidence/<probe>`; Wasm output is under `target/wasi/<probe>`.
@@ -67,17 +178,19 @@ Use `mvnw.cmd` on Windows. For Guice, use `-Dprobe=guice` and `-Dprobe.mainClass
 
 - Published GuicedEE **2.5.1** is pinned. The current DevSuite checkout uses 2.6.0, which was not available from Maven Central when this experiment was created. This does not test its unpublished native-image additions.
 - Original probes pin TeaVM **0.13.0** because it supports Java 25 and exposes `WEBASSEMBLY_WASI`. The separate `c-*` probes use TeaVM **0.16.0** C output, our bounded platform adapters, and wasi-sdk **34**. Neither route uses a JavaScript host.
-- The Guice dependency is `com.guicedee.modules.services:guice`, not a hand-written container. All probes use the same source on JVM and WASI.
+- The Guice dependency is `com.guicedee.modules.services:guice`, not a hand-written container. Guice probes use the same source on JVM and WASI. The HTTP probe uses a native guest bridge and runs its assertions inside Wasmtime.
 - The small explicit request scope tests Guice's `Scope` API. It is not a substitute for GuicedEE's Vert.x-backed `CallScoper`.
-- This initial compiler/runtime gate emits a WASI command module, **not a WASI HTTP component**. No HTTP service, browser, or JavaScript host is involved.
+- Initial compiler/Guice gates emit core WASI command modules. The separate `c-http` gate emits a component with standard outbound HTTP imports and a CLI entry point; it uses no browser or JavaScript host.
 - Maven 4, Java 25, GuicedEE BOM, separate JPMS main/test modules, and test package conventions follow the GuicedEE Creator skill. Its full-framework bootstrap check is deliberately inapplicable here: these substrate probes must not start Vert.x through `GuiceApplication` before the compiler/Guice gates have been assessed.
 - No existing framework source, repository, submodule registration, release workflow or default Maven plugin version is changed.
 
-## Next gate
+## Remaining application-generation work
 
-Only after the Java and Guice gates pass should this grow a pinned WASI HTTP/component adapter and a GuicedEE request lifecycle.
-That requires request-context isolation/cleanup, async completion, host capabilities, and a separate decision on Vert.x/Netty.
-An HTTP process wrapper around the command module would not prove WASI HTTP compatibility.
+The current Angular gate qualifies component generation with host compilation.
+Full project scaffolding, explicit multi-component dependency/route discovery and
+asset/dependency manifests remain separate work. The full Bootstrap run is deferred.
+The experimental synchronous HTTP adapter does not qualify the production
+Vert.x/Mutiny REST-client API or full framework bootstrap.
 
 ## Upstream references
 

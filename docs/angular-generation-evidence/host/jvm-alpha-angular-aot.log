@@ -1,0 +1,11 @@
+❯ Building...
+✔ Building...
+Initial chunk files | Names         | Raw size | Estimated transfer size
+main-Z5KUL4BK.js    | main          | 98.40 kB |                29.75 kB
+
+                    | Initial total | 98.40 kB |                29.75 kB
+
+Application bundle generation complete. [2.667 seconds] - 2026-11-16T18:42:07.937Z
+
+Output location: C:\Java\guicedee-wasi-experiment\target\angular-host\dist\jvm-alpha
+

@@ -1,0 +1,200 @@
+{
+  "probe": "c-http",
+  "timestamp_utc": "2026-11-16T14:06:10.084167+00:00",
+  "status": "PASS",
+  "http_component_tested": true,
+  "steps": [
+    {
+      "name": "java-version",
+      "exit_code": 0,
+      "seconds": 0.092
+    },
+    {
+      "name": "wasmtime-version",
+      "exit_code": 0,
+      "seconds": 0.018
+    },
+    {
+      "name": "clang-version",
+      "exit_code": 0,
+      "seconds": 0.017
+    },
+    {
+      "name": "wit-bindgen-version",
+      "exit_code": 0,
+      "seconds": 0.567
+    },
+    {
+      "name": "wasm-tools-version",
+      "exit_code": 0,
+      "seconds": 0.721
+    },
+    {
+      "name": "generate-bindings",
+      "exit_code": 0,
+      "seconds": 0.302
+    },
+    {
+      "name": "compile-c",
+      "exit_code": 0,
+      "seconds": 6.4
+    },
+    {
+      "name": "compile-guest-object",
+      "exit_code": 0,
+      "seconds": 3.737
+    },
+    {
+      "name": "compile-bindings-object",
+      "exit_code": 0,
+      "seconds": 0.181
+    },
+    {
+      "name": "compile-http",
+      "exit_code": 0,
+      "seconds": 0.149
+    },
+    {
+      "name": "componentize-http",
+      "exit_code": 0,
+      "seconds": 0.021
+    },
+    {
+      "name": "validate-http",
+      "exit_code": 0,
+      "seconds": 0.011
+    },
+    {
+      "name": "compile-http-leak",
+      "exit_code": 0,
+      "seconds": 0.157
+    },
+    {
+      "name": "componentize-http-leak",
+      "exit_code": 0,
+      "seconds": 0.016
+    },
+    {
+      "name": "validate-http-leak",
+      "exit_code": 0,
+      "seconds": 0.014
+    },
+    {
+      "name": "compile-http-owned-options",
+      "exit_code": 0,
+      "seconds": 0.157
+    },
+    {
+      "name": "componentize-http-owned-options",
+      "exit_code": 0,
+      "seconds": 0.019
+    },
+    {
+      "name": "validate-http-owned-options",
+      "exit_code": 0,
+      "seconds": 0.011
+    },
+    {
+      "name": "component-wit",
+      "exit_code": 0,
+      "seconds": 0.014
+    },
+    {
+      "name": "execute-http",
+      "exit_code": 0,
+      "seconds": 22.461
+    },
+    {
+      "name": "execute-http-leak",
+      "exit_code": 1,
+      "seconds": 9.524
+    },
+    {
+      "name": "execute-http-owned-options",
+      "exit_code": 1,
+      "seconds": 9.838
+    }
+  ],
+  "deployment": false,
+  "component_inputs": {
+    "tools": {
+      "wit-bindgen": [
+        "0.63.0",
+        {
+          "Windows": "213393e4a8b4875a3f19856e943e43067d0315141fca5743e4cfb7795bc9af14",
+          "Linux": "bf4efe883ab70d34a4740253911dda20caf895d58a003af58369506b04684cbe"
+        }
+      ],
+      "wasm-tools": [
+        "1.263.0",
+        {
+          "Windows": "0803df158b4dbea6b029d11f4206c414f432f0447af91542817061e4f0bd912e",
+          "Linux": "21c036c1740a0552124c79c6e2170cb61c5b016005671a6d5bc06cf642165431"
+        }
+      ]
+    },
+    "adapter_version": "50.0.1",
+    "adapter_sha256": "0b4fe490390ecc9c2222f969f65b179e658a3327e005efd4ddc959766132a3c4",
+    "wasi_http_wit_version": "0.2.0",
+    "wit_archive_sha256": "1296925df956a326b1a23dccb7bbcf7cd24b8e4618dd8e6bd8e7ed6e31e98acc"
+  },
+  "c_optimization": "-O1",
+  "expected_failure_controls": {
+    "http-leak": {
+      "resource_exhaustion_detected": true,
+      "exit_code": 1
+    },
+    "http-owned-options": {
+      "resource_exhaustion_detected": true,
+      "exit_code": 1
+    }
+  },
+  "http": {
+    "bytes": 666895,
+    "sha256": "7b540277b26f9fd6d0cb8736b86473e2e508b981b7686e5ac3504f59d4bf9a06",
+    "exit_code": 0
+  },
+  "markers": {
+    "WASI_HTTP_GET_POST_OK": true,
+    "WASI_HTTP_FAILURE_RECOVERY_OK": true,
+    "WASI_HTTP_CLEANUP_OK calls=129": true,
+    "WASI_HTTP_OK get post status transport timeout bounded-body cleanup": true
+  },
+  "server_request_counts": {
+    "/get?name=a%20b&n=42": 64,
+    "/post": 1,
+    "/empty": 1,
+    "/status/404": 9,
+    "/status/500": 9,
+    "/slow-headers": 9,
+    "/slow-body": 9,
+    "/large": 9,
+    "/truncated": 9
+  },
+  "http-leak": {
+    "bytes": 666574,
+    "sha256": "b9d133606c0b439f907df8d26a230f4f724d4f02d6d34c9bece948e2830adf5a",
+    "exit_code": 1
+  },
+  "http-owned-options": {
+    "bytes": 667273,
+    "sha256": "966a9bfbffca7f442dcf316905fc2afd68c23ce3859b58e754aa500aeeeafb9b",
+    "exit_code": 1
+  },
+  "fixture_cleanup": "server threads joined and sockets closed",
+  "source_sha256": {
+    "pom.xml": "6597eaeb9aaaccf1e2e317493559fc9ecdc347c1fbfe4ed187c2f70bc7725934",
+    "src/main/java/module-info.java": "9a5dab8a7ebb9fe97a438206103d749d822bbe729a5350af899445f6a7fd47a2",
+    "http/probe.wit": "8ca0fdd95b659f50d224d0bd8f195ff0310f9be86274b102e0d6f4ff439416b5",
+    "src/main/java/com/guicedee/wasi/experiment/HttpProbe.java": "46cde52a75015ca737a72c9828a508f2438a50dc6be9b53b9735a9cb9aa27603",
+    "runtime/wasi_http_probe.c": "47236feb16274c45a5db461a8961001ead5efd9c4d9831e1fe0ec323554cd399",
+    "runtime/wasi_http_probe.h": "129bffec04af89f72e4226fed0f1cdc3a6a111464e6d7c079660e10d5f47ba08",
+    "runtime/wasi_fiber.c": "5a499172decb3570f0048bf36c1b96a4da4e95b2dcee9eaae313408e420bf5dc",
+    "runtime/wasi_properties.c": "bc99237b7da902e40d2a22d3abf0dbfb862d975d4ebaedd6d1b5a04c266398ef",
+    "runtime/wasi_memory.h": "496373f15d2d6b0c61faf51fc20192db983ada3a55e37f0467c37f6e2ff2d44f",
+    "scripts/run_http_probe.py": "cb39d940a30dafc53d91dc3b01fd6e723c0cd89ba0d0027a70c5c31154791ee6",
+    "scripts/http_tools.py": "fb49746faac63c9a302b0112077ec4461bf18f7fcd59eeee871751d5e09200b3",
+    "scripts/prepare_c.py": "f6300e3cb333390bba8aa6f1b8df44e842ec744c36259e7ae6aa072dc3d4bda7",
+    "scripts/run_probe.py": "fbd2ef03107bbb30ced79c6ef9ccb2cf95074411e350be437f4f60718be75d20"
+  }
+}

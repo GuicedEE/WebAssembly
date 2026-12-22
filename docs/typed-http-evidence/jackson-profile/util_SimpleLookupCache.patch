@@ -1,0 +1,32 @@
+--- upstream/tools/jackson/databind/util/SimpleLookupCache.java
++++ wasi/tools/jackson/databind/util/SimpleLookupCache.java
+@@ -30,7 +30,7 @@
+ 
+     protected final int _initialEntries;
+     protected final int _maxEntries;
+-    protected final transient PrivateMaxEntriesMap<K,V> _map;
++    protected final transient java.util.Map<K,V> _map;
+ 
+     /*
+     /**********************************************************************
+@@ -40,14 +40,12 @@
+ 
+     public SimpleLookupCache(int initialEntries, int maxEntries)
+     {
+-        _initialEntries = initialEntries;
+-        _maxEntries = maxEntries;
+-        _map = new PrivateMaxEntriesMap.Builder<K, V>()
+-                .initialCapacity(initialEntries)
+-                .maximumCapacity(maxEntries)
+-                // We'll use concurrency level of 4, seems reasonable
+-                .concurrencyLevel(4)
+-                .build();
++        if (maxEntries < 0) throw new IllegalArgumentException("Negative cache bound");
++        _initialEntries = initialEntries; _maxEntries = maxEntries;
++        // Cooperative guest only: these bounded map operations never suspend.
++        _map = new java.util.LinkedHashMap<K,V>(initialEntries, 0.75f, true) {
++            @Override protected boolean removeEldestEntry(Map.Entry<K,V> eldest) { return size() > _maxEntries; }
++        };
+     }
+ 
+     @Override

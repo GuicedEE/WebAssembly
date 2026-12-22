@@ -1,0 +1,23 @@
+--- upstream/tools/jackson/databind/ext/beans/JavaBeansAnnotations.java
++++ wasi/tools/jackson/databind/ext/beans/JavaBeansAnnotations.java
+@@ -14,19 +14,7 @@
+     private final static JavaBeansAnnotations IMPL;
+ 
+     static {
+-        JavaBeansAnnotations impl = null;
+-        try {
+-            impl = JavaBeansAnnotationsImpl.instance;
+-        } catch (IllegalAccessError e) {
+-            // [databind#4078]: make some jdk modules (such as java.desktop) optional, again.
+-            // no-op
+-        } catch (Throwable t) {
+-            // 09-Sep-2019, tatu: Used to log earlier, but with 2.10 let's not log
+-//            java.util.logging.Logger.getLogger(JavaBeansAnnotations.class.getName())
+-//                .warning("Unable to load JDK7 annotations (@ConstructorProperties, @Transient): no Java7 annotation support added");
+-//            ExceptionUtil.rethrowIfFatal(t);
+-        }
+-        IMPL = impl;
++        IMPL = null;
+     }
+ 
+     public static JavaBeansAnnotations instance() {

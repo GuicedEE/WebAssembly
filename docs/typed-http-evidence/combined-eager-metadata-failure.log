@@ -1,0 +1,69 @@
+WASI_JACKSON_OK dto annotation generic-list unicode null malformed recovery
+[FINE] Module execution: 0ms
+[FINE] Interceptors creation: 0ms
+[FINE] TypeListeners & ProvisionListener creation: 0ms
+[FINE] Scopes creation: 0ms
+[FINE] Converters creation: 0ms
+java.lang.IllegalStateException: Missing method variable at(java.lang.String;java.lang.String;com.google.inject.TypeLiteral;int;int;)com.guicedee.wasi.experiment.WasiRestClient:R
+	at java.lang.Throwable.fillInStackTrace(TThrowable.java:125)
+	at java.lang.Throwable.<init>(TThrowable.java:86)
+	at java.lang.Exception.<init>(TException.java:30)
+	at java.lang.RuntimeException.<init>(TRuntimeException.java:33)
+	at java.lang.IllegalStateException.<init>(TIllegalStateException.java:30)
+	at com.guicedee.wasi.metadata.RuntimeTypes.methodVariable(RuntimeTypes.java:99)
+	at com.guicedee.wasi.metadata.WasiMetadata$PROXY$19_200.parameters(WasiMetadata.java:381)
+	at com.guicedee.wasi.metadata.WasiMetadata.parameters(Unknown Source)
+	at com.guicedee.wasi.metadata.MetadataValues.parameterTypes(MetadataValues.java:44)
+	at java.lang.reflect.Executable.getAnnotatedParameterTypes(Unknown Source)
+	at com.google.inject.gee.InjectionPoint.<init>(InjectionPoint.java:95)
+	at com.google.inject.gee.InjectionPoint.forConstructorOf(InjectionPoint.java:317)
+	at com.google.inject.internal.ConstructorBindingImpl.create(ConstructorBindingImpl.java:121)
+	at com.google.inject.internal.InjectorImpl.createUninitializedBinding(InjectorImpl.java:739)
+	at com.google.inject.internal.UntargettedBindingProcessor$1.visit(UntargettedBindingProcessor.java:54)
+	at com.google.inject.internal.UntargettedBindingProcessor$1.visit(UntargettedBindingProcessor.java:36)
+	at com.google.inject.internal.UntargettedBindingImpl.acceptTargetVisitor(UntargettedBindingImpl.java:52)
+	at com.google.inject.internal.UntargettedBindingProcessor.visit(UntargettedBindingProcessor.java:35)
+	at com.google.inject.internal.UntargettedBindingProcessor.visit(UntargettedBindingProcessor.java:27)
+	at com.google.inject.internal.BindingImpl.acceptVisitor(BindingImpl.java:104)
+	at com.google.inject.internal.AbstractProcessor.lambda$process$0(AbstractProcessor.java:53)
+	at com.google.inject.internal.AbstractProcessor$process$lambda$_2_0.test(AbstractProcessor.java:50)
+	at com.google.inject.internal.AbstractProcessor$process$lambda$_2_0.test(AbstractProcessor.java:50)
+	at java.util.Collection.removeIf(TCollection.java:70)
+	at com.google.inject.internal.AbstractProcessor.process(AbstractProcessor.java:50)
+	at com.google.inject.internal.InjectorShell$Builder.build(InjectorShell.java:213)
+	at com.google.inject.internal.InternalInjectorCreator.build(InternalInjectorCreator.java:108)
+	at com.google.inject.Guice.createInjector(Guice.java:87)
+	at com.google.inject.Guice.createInjector(Guice.java:69)
+	at com.google.inject.Guice.createInjector(Guice.java:59)
+	at com.guicedee.wasi.experiment.TypedHttpProbe.main(TypedHttpProbe.java:116)
+	at org.teavm.runtime.Fiber.lambda$startMain$0(Fiber.java:332)
+	at org.teavm.runtime.Fiber$startMain$lambda$_38_0.run(Fiber.java:332)
+	at org.teavm.runtime.Fiber.start(Fiber.java:341)
+	at org.teavm.runtime.Fiber.start(Fiber.java:328)
+	at org.teavm.runtime.Fiber.startMain(Fiber.java:332)
+	at com.guicedee.wasi.experiment.TypedHttpProbe.main(TypedHttpProbe.java:120)
+	at org.teavm.runtime.Fiber.lambda$startMain$0(Fiber.java:332)
+	at org.teavm.runtime.Fiber$startMain$lambda$_38_0.run(Fiber.java:332)
+	at org.teavm.runtime.Fiber.start(Fiber.java:341)
+	at org.teavm.runtime.Fiber.start(Fiber.java:328)
+	at org.teavm.runtime.Fiber.startMain(Fiber.java:332)
+Error: failed to run main module `C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\http.wasm`
+
+Caused by:
+    0: failed to invoke `run` function
+    1: error while executing at wasm backtrace:
+    0: 0x1fa8142 - http-core.wasm!abort
+    1:  0x2f6c6 - http-core.wasm!meth_otr_ExceptionHandling_throwException
+    2: 0x4c9b7e - http-core.wasm!meth_cgwe_TypedHttpProbe_main
+    3: 0x13d725c - http-core.wasm!meth_otr_Fiber_lambda_startMain_0
+    4: 0x13d7be2 - http-core.wasm!meth_otr_Fiber_startMain_lambda__38_0_run
+    5: 0x13d6f38 - http-core.wasm!meth_otr_Fiber_start_0
+    6: 0x13d6e45 - http-core.wasm!meth_otr_Fiber_start
+    7: 0x13d70c5 - http-core.wasm!meth_otr_Fiber_startMain
+    8: 0x1fa1030 - http-core.wasm!main
+    9: 0x1fa7fe9 - http-core.wasm!__main_void
+   10:  0x268ad - http-core.wasm!_start
+   11: 0x3160b0b - wit-component:adapter:wasi_snapshot_preview1!wasi:cli/run@0.2.12#run
+note: using the `WASMTIME_BACKTRACE_DETAILS=1` environment variable may show more debugging information
+    2: wasm trap: wasm `unreachable` instruction executed
+

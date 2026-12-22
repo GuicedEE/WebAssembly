@@ -1,0 +1,11 @@
+--- upstream/tools/jackson/databind/cfg/MapperBuilder.java
++++ wasi/tools/jackson/databind/cfg/MapperBuilder.java
+@@ -421,7 +421,7 @@
+         if (_savedState == null) {
+             _savedState = _saveState();
+             ModuleContextBase ctxt = _constructModuleContext();
+-            JavaTimeInitializer.getInstance().setupModule(ctxt);
++            /* WASI DTO profile excludes automatic java.time handlers. */
+             if (_modules != null) {
+                 _modules.values().forEach(m -> m.setupModule(ctxt));
+                 // and since context may buffer some changes, ensure those are flushed:

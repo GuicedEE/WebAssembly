@@ -1,0 +1,11 @@
+--- upstream/tools/jackson/databind/ser/jdk/JDKMiscSerializers.java
++++ wasi/tools/jackson/databind/ser/jdk/JDKMiscSerializers.java
+@@ -28,7 +28,7 @@
+     public static final ValueSerializer<?> find(Class<?> raw)
+     {
+         if (raw == UUID.class) {
+-            return new UUIDSerializer();
++            throw new UnsupportedOperationException("UUID outside WASI DTO profile");
+         }
+         if (raw == AtomicBoolean.class) {
+             return new AtomicBooleanSerializer();

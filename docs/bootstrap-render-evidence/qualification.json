@@ -1,0 +1,27 @@
+{
+  "overall": "PARTIAL",
+  "render_parity": "PASS",
+  "browser_gate": "FAIL",
+  "per_runtime_browser_checks": {
+    "pass": 10,
+    "fail": 4
+  },
+  "known_failures": [
+    "badge_color",
+    "badge_pill",
+    "collapse_closes",
+    "collapse_opens"
+  ],
+  "same_browser_findings_in_both_runtimes": true,
+  "root_jvm_tests": 24,
+  "original_core_jvm_renderer": "PASS",
+  "original_core_wasi_rebuilt_this_turn": false,
+  "source_hashes_unchanged_after_run": true,
+  "artifact_hash_verified": true,
+  "angular_generation_hooks": "excluded on both runtimes",
+  "bootstrap_plugin_source_modified": false,
+  "deployment": false,
+  "publication": false,
+  "render_result_sha256": "db422f8e67369da02a48857621dfa422419c0af68690b761997dcc0583c1282c",
+  "browser_result_sha256": "ca5cc12e02e81d70d1d8a205c970b8a33eb6bde6b0b6d87727c6cd6876bbe089"
+}

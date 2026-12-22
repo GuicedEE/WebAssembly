@@ -1,0 +1,242 @@
+[
+  {
+    "coordinate": "com.jwebmp:jwebmp-core:2.0.3-SNAPSHOT",
+    "repository_path": "com/jwebmp/jwebmp-core/2.0.3-SNAPSHOT/jwebmp-core-2.0.3-SNAPSHOT.pom",
+    "sha256": "437b2977b2d172a1b26a92bff4232485a8e33d4361afb25340253e8956a34108"
+  },
+  {
+    "coordinate": "com.jwebmp:jwebmp-core:2.0.3-SNAPSHOT",
+    "repository_path": "com/jwebmp/jwebmp-core/2.0.3-SNAPSHOT/jwebmp-core-2.0.3-SNAPSHOT.jar",
+    "sha256": "03dfdcaa17a664f9425dea4e27ff6fb7eb95aa3212eb6b5c5b0fa4b70f20e7da"
+  },
+  {
+    "coordinate": "com.jwebmp:jwebmp-core:2.0.3-SNAPSHOT",
+    "repository_path": "com/jwebmp/jwebmp-core/2.0.3-SNAPSHOT/jwebmp-core-2.0.3-SNAPSHOT-sources.jar",
+    "sha256": "33ef0ff019026ef18d5acffdc5d3fc2dadd61c5ab9efb40aa13ec3384b38b4ea"
+  },
+  {
+    "coordinate": "com.jwebmp:jwebmp-client:2.0.3-SNAPSHOT",
+    "repository_path": "com/jwebmp/jwebmp-client/2.0.3-SNAPSHOT/jwebmp-client-2.0.3-SNAPSHOT.pom",
+    "sha256": "5b740eba16eb2f134da37c2a3aef8941772a5ea30bb1e094bdde6d2957a551dd"
+  },
+  {
+    "coordinate": "com.jwebmp:jwebmp-client:2.0.3-SNAPSHOT",
+    "repository_path": "com/jwebmp/jwebmp-client/2.0.3-SNAPSHOT/jwebmp-client-2.0.3-SNAPSHOT.jar",
+    "sha256": "9d1927959bc130fd6cb1ec133315cba4f9f9639590c983fb145600fae2c81512"
+  },
+  {
+    "coordinate": "com.jwebmp:jwebmp-client:2.0.3-SNAPSHOT",
+    "repository_path": "com/jwebmp/jwebmp-client/2.0.3-SNAPSHOT/jwebmp-client-2.0.3-SNAPSHOT-sources.jar",
+    "sha256": "6fe8ad9dfd615ed3ff0f6707a6320971d8818952e1a718ff86eaaab166e08ae6"
+  },
+  {
+    "coordinate": "com.guicedee:client:2.6.0",
+    "repository_path": "com/guicedee/client/2.6.0/client-2.6.0.pom",
+    "sha256": "092783123c13c9d9459724f9e59fc78b83a57dbdd7dccd49b409a7ff30454cab"
+  },
+  {
+    "coordinate": "com.guicedee:client:2.6.0",
+    "repository_path": "com/guicedee/client/2.6.0/client-2.6.0.jar",
+    "sha256": "481f551ac99836005fd54570fa9fdb80b8a42cd43b561e028af162ebe3016dd6"
+  },
+  {
+    "coordinate": "com.guicedee:client:2.6.0",
+    "repository_path": "com/guicedee/client/2.6.0/client-2.6.0-sources.jar",
+    "sha256": "3b07e8dd4188312153f789c223c60569c2ce54baef95a66b16d952d800c04653"
+  },
+  {
+    "coordinate": "com.guicedee.modules.services:guice:2.6.0",
+    "repository_path": "com/guicedee/modules/services/guice/2.6.0/guice-2.6.0.pom",
+    "sha256": "8a7ae3c361f9283e550719dead7cd181631e28816c29321adbb72a557961041a"
+  },
+  {
+    "coordinate": "com.guicedee.modules.services:guice:2.6.0",
+    "repository_path": "com/guicedee/modules/services/guice/2.6.0/guice-2.6.0.jar",
+    "sha256": "3fc29b15fe07be5c988cff4717da3148210610fae1d78ce14568ccd8039da29b"
+  },
+  {
+    "coordinate": "com.guicedee.modules.services:guice:2.6.0",
+    "repository_path": "com/guicedee/modules/services/guice/2.6.0/guice-2.6.0-sources.jar",
+    "sha256": "8208bd7138141c21bc00c36cf4bf33d9f7c74966e40a0cc7611245d7d8af4413"
+  },
+  {
+    "coordinate": "com.guicedee.modules.services:aopalliance-core:2.6.0",
+    "repository_path": "com/guicedee/modules/services/aopalliance-core/2.6.0/aopalliance-core-2.6.0.pom",
+    "sha256": "703bc707a0a7a68fc75e4a19875d325e04f1d18eeb29b36e5f5ac7db311c35eb"
+  },
+  {
+    "coordinate": "com.guicedee.modules.services:aopalliance-core:2.6.0",
+    "repository_path": "com/guicedee/modules/services/aopalliance-core/2.6.0/aopalliance-core-2.6.0.jar",
+    "sha256": "defb055158e14b86e9729492d50e6fcbae38bd98e48ea704ec294c2f63547faa"
+  },
+  {
+    "coordinate": "com.guicedee.modules.services:aopalliance-core:2.6.0",
+    "repository_path": "com/guicedee/modules/services/aopalliance-core/2.6.0/aopalliance-core-2.6.0-sources.jar",
+    "sha256": "a738ea69498be7f3428a937db72cf83d09748688e4e3804d81d4461ee5c04a94"
+  },
+  {
+    "coordinate": "com.guicedee.modules.representations:json-representation:2.6.0",
+    "repository_path": "com/guicedee/modules/representations/json-representation/2.6.0/json-representation-2.6.0.pom",
+    "sha256": "1ca713a4a23f59a83a8d2af5d3a3d9f2446f0e8f937a40e26ebd9d3c1599809a"
+  },
+  {
+    "coordinate": "com.guicedee.modules.representations:json-representation:2.6.0",
+    "repository_path": "com/guicedee/modules/representations/json-representation/2.6.0/json-representation-2.6.0.jar",
+    "sha256": "f79a363352f7b7bf7b20fd42922cfe37c8b983d0c1e94459fe546c98395a45dc"
+  },
+  {
+    "coordinate": "com.guicedee.modules.representations:json-representation:2.6.0",
+    "repository_path": "com/guicedee/modules/representations/json-representation/2.6.0/json-representation-2.6.0-sources.jar",
+    "sha256": "b3b104849f716d7b24a8cd5ebe6711009def25896430afaa36b4dff31461a1ad"
+  },
+  {
+    "coordinate": "com.guicedee.modules.services:uadetector-core:2.6.0",
+    "repository_path": "com/guicedee/modules/services/uadetector-core/2.6.0/uadetector-core-2.6.0.pom",
+    "sha256": "e0d514e9bb9722750f0ad953a5b6c5406545528a93ecdcf139181d6e3972bf3d"
+  },
+  {
+    "coordinate": "com.guicedee.modules.services:uadetector-core:2.6.0",
+    "repository_path": "com/guicedee/modules/services/uadetector-core/2.6.0/uadetector-core-2.6.0.jar",
+    "sha256": "95c68260b45d315b5bd0e2a892513b3011b437ec6a4ec5a0bd4ad51579f57346"
+  },
+  {
+    "coordinate": "com.guicedee.modules.services:uadetector-core:2.6.0",
+    "repository_path": "com/guicedee/modules/services/uadetector-core/2.6.0/uadetector-core-2.6.0-sources.jar",
+    "sha256": "4fe921af9f6073c4451a2a8a8f8f6d383c90151801ca3c8ed137a889a8cb581f"
+  },
+  {
+    "coordinate": "com.guicedee.modules.services:uadetector-resources:2.6.0",
+    "repository_path": "com/guicedee/modules/services/uadetector-resources/2.6.0/uadetector-resources-2.6.0.pom",
+    "sha256": "32cf9fe7650b1c9be86324b1c92c4d09b18d978165048889e3431a10155d283d"
+  },
+  {
+    "coordinate": "com.guicedee.modules.services:uadetector-resources:2.6.0",
+    "repository_path": "com/guicedee/modules/services/uadetector-resources/2.6.0/uadetector-resources-2.6.0.jar",
+    "sha256": "4acdde2d15e2fb12da2689f4a5b7722b581c4cabd936d155649abbee69ca618a"
+  },
+  {
+    "coordinate": "com.guicedee.modules.services:uadetector-resources:2.6.0",
+    "repository_path": "com/guicedee/modules/services/uadetector-resources/2.6.0/uadetector-resources-2.6.0-sources.jar",
+    "sha256": "1d8eda3742f723b199e10f3de6971b64a4579238735cefaad76eeb0db55fc723"
+  },
+  {
+    "coordinate": "com.guicedee:inject:2.6.0",
+    "repository_path": "com/guicedee/inject/2.6.0/inject-2.6.0.pom",
+    "sha256": "d789dc29665714f0ca19e0ac0984de0af87a54c4a1c191b47358f7b65832ef96"
+  },
+  {
+    "coordinate": "com.guicedee:inject:2.6.0",
+    "repository_path": "com/guicedee/inject/2.6.0/inject-2.6.0.jar",
+    "sha256": "fa69f391ef8c733e95b0eea312003e78e18b7d383d226834f30e0c2833022c90"
+  },
+  {
+    "coordinate": "com.guicedee:inject:2.6.0",
+    "repository_path": "com/guicedee/inject/2.6.0/inject-2.6.0-sources.jar",
+    "sha256": "bf00a707c3e474a75d29fc9d90f5b4c062ef2671a429d6f356715514ada7a30a"
+  },
+  {
+    "coordinate": "com.guicedee:vertx:2.6.0",
+    "repository_path": "com/guicedee/vertx/2.6.0/vertx-2.6.0.pom",
+    "sha256": "3b8348d061c6bb9a7c12ca14484ff31a29c659ec04377002f0dcf33e9be78824"
+  },
+  {
+    "coordinate": "com.guicedee:vertx:2.6.0",
+    "repository_path": "com/guicedee/vertx/2.6.0/vertx-2.6.0.jar",
+    "sha256": "d1dd819761410c88afbff8b8360d9fc690edf66d78b703629621fc2b30950952"
+  },
+  {
+    "coordinate": "com.guicedee:vertx:2.6.0",
+    "repository_path": "com/guicedee/vertx/2.6.0/vertx-2.6.0-sources.jar",
+    "sha256": "9b2c5fa1d75eb33fa454147a70e894559733da62c7f4344df17071c4a0a3e0cf"
+  },
+  {
+    "coordinate": "com.jwebmp.plugins:bootstrap:2.0.3-SNAPSHOT",
+    "repository_path": "com/jwebmp/plugins/bootstrap/2.0.3-SNAPSHOT/bootstrap-2.0.3-SNAPSHOT.pom",
+    "sha256": "211ece4c8feb9c8561143b1529d3d359c2c11a7fde936254a1da47c2f6ccc47f"
+  },
+  {
+    "coordinate": "com.jwebmp.plugins:bootstrap:2.0.3-SNAPSHOT",
+    "repository_path": "com/jwebmp/plugins/bootstrap/2.0.3-SNAPSHOT/bootstrap-2.0.3-SNAPSHOT.jar",
+    "sha256": "274510c0df4eca486e0eb379a6c195f0c37d1f75ca8ee09d1bf9436d268f1725"
+  },
+  {
+    "coordinate": "com.jwebmp.plugins:bootstrap:2.0.3-SNAPSHOT",
+    "repository_path": "com/jwebmp/plugins/bootstrap/2.0.3-SNAPSHOT/bootstrap-2.0.3-SNAPSHOT-sources.jar",
+    "sha256": "7f917b23f92d3b7ef535090f190d6f282a3467a5409592c105d7f3594846d236"
+  },
+  {
+    "coordinate": "com.jwebmp.plugins:angular:2.0.3-SNAPSHOT",
+    "repository_path": "com/jwebmp/plugins/angular/2.0.3-SNAPSHOT/angular-2.0.3-SNAPSHOT.pom",
+    "sha256": "c95264c6049ec8ceec192692edfd3d3762f3c125dc46aa55113c2fcfee81041a"
+  },
+  {
+    "coordinate": "com.jwebmp.plugins:angular:2.0.3-SNAPSHOT",
+    "repository_path": "com/jwebmp/plugins/angular/2.0.3-SNAPSHOT/angular-2.0.3-SNAPSHOT.jar",
+    "sha256": "fc51d4dd4b5a0cfd42f1efc0ed260bd93f8151cb143c9befa4d314e88c9feaa1"
+  },
+  {
+    "coordinate": "com.jwebmp.plugins:angular:2.0.3-SNAPSHOT",
+    "repository_path": "com/jwebmp/plugins/angular/2.0.3-SNAPSHOT/angular-2.0.3-SNAPSHOT-sources.jar",
+    "sha256": "fc7201fac43faa680ac93c950f6828a25e628ab8947ae00f08a790cca18d4e62"
+  },
+  {
+    "coordinate": "com.jwebmp.plugins:typescript-client:2.0.3-SNAPSHOT",
+    "repository_path": "com/jwebmp/plugins/typescript-client/2.0.3-SNAPSHOT/typescript-client-2.0.3-SNAPSHOT.pom",
+    "sha256": "9cadf1332159097abbdb412c5cdea7fac90bbda35a9d264d3d928083fbf04e3d"
+  },
+  {
+    "coordinate": "com.jwebmp.plugins:typescript-client:2.0.3-SNAPSHOT",
+    "repository_path": "com/jwebmp/plugins/typescript-client/2.0.3-SNAPSHOT/typescript-client-2.0.3-SNAPSHOT.jar",
+    "sha256": "87414048b52ff1db983e4a23d43b692bc8485c28b9c602cc8b3dc9bba01602d0"
+  },
+  {
+    "coordinate": "com.jwebmp.plugins:typescript-client:2.0.3-SNAPSHOT",
+    "repository_path": "com/jwebmp/plugins/typescript-client/2.0.3-SNAPSHOT/typescript-client-2.0.3-SNAPSHOT-sources.jar",
+    "sha256": "644c07126173be30b28decf0c57729328998c104b0f21e12ad798d17d9caf1fe"
+  },
+  {
+    "coordinate": "com.jwebmp:jwebmp-vertx:2.0.3-SNAPSHOT",
+    "repository_path": "com/jwebmp/jwebmp-vertx/2.0.3-SNAPSHOT/jwebmp-vertx-2.0.3-SNAPSHOT.pom",
+    "sha256": "4ee8935eabb08e0d29b5ac0a1ec68a23af683e90a970b7f59f5e3a9a578732ea"
+  },
+  {
+    "coordinate": "com.jwebmp:jwebmp-vertx:2.0.3-SNAPSHOT",
+    "repository_path": "com/jwebmp/jwebmp-vertx/2.0.3-SNAPSHOT/jwebmp-vertx-2.0.3-SNAPSHOT.jar",
+    "sha256": "7479e8badeb0ee503f013325c243789ba5c0549b32585b5b716bd2c5570afba1"
+  },
+  {
+    "coordinate": "com.jwebmp:jwebmp-vertx:2.0.3-SNAPSHOT",
+    "repository_path": "com/jwebmp/jwebmp-vertx/2.0.3-SNAPSHOT/jwebmp-vertx-2.0.3-SNAPSHOT-sources.jar",
+    "sha256": "eed080f2a735a0cf23513a6d4e813d29c6cf7577a71b06094c413b0d8fc09b97"
+  },
+  {
+    "coordinate": "com.guicedee:web:2.6.0",
+    "repository_path": "com/guicedee/web/2.6.0/web-2.6.0.pom",
+    "sha256": "8798e62e8f7f3db2ccda062eb29fdff690c68b676ac808bf2bc09fda182437b9"
+  },
+  {
+    "coordinate": "com.guicedee:web:2.6.0",
+    "repository_path": "com/guicedee/web/2.6.0/web-2.6.0.jar",
+    "sha256": "68e60ae3eb6c7f05105ffa54e2d10b8a3601eeff653d4397db8f8028e391e547"
+  },
+  {
+    "coordinate": "com.guicedee:web:2.6.0",
+    "repository_path": "com/guicedee/web/2.6.0/web-2.6.0-sources.jar",
+    "sha256": "2bcbc0f78dcbaf1e4a345432ecb0e1a5bba443138e20ea82c256bc39b23819b6"
+  },
+  {
+    "coordinate": "com.jwebmp.plugins:angular-forms:2.0.3-SNAPSHOT",
+    "repository_path": "com/jwebmp/plugins/angular-forms/2.0.3-SNAPSHOT/angular-forms-2.0.3-SNAPSHOT.pom",
+    "sha256": "e34ce398e9b4f14b6c3ee268abb18a09bd615f129962cfcd8ebe0143b8fb9d19"
+  },
+  {
+    "coordinate": "com.jwebmp.plugins:angular-forms:2.0.3-SNAPSHOT",
+    "repository_path": "com/jwebmp/plugins/angular-forms/2.0.3-SNAPSHOT/angular-forms-2.0.3-SNAPSHOT.jar",
+    "sha256": "67f8924c8349c02e356ccfce34494e3bdcb2b057696f7b4e6eebeb3f647ecb7d"
+  },
+  {
+    "coordinate": "com.jwebmp.plugins:angular-forms:2.0.3-SNAPSHOT",
+    "repository_path": "com/jwebmp/plugins/angular-forms/2.0.3-SNAPSHOT/angular-forms-2.0.3-SNAPSHOT-sources.jar",
+    "sha256": "3b97e15cd8b39a75101dfa48beac52f453a809a49502c9f2f7dac74d78d004f2"
+  }
+]

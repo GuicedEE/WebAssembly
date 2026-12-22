@@ -1,0 +1,31 @@
+{
+  "version": "0.16.0-guicedee-wasi-3",
+  "original_jar_sha256": "c94539912c1b951fa741aecfcb6b4acad75c2e2360dc8859b1edd0c44175608a",
+  "original_sources_sha256": "687cabf23e0d17a15be30fbc070809c2931714340aca224120fe31579f95519b",
+  "upstream_reference": "5e8f489fa49676ca166bd98625ac8a65dc44c883",
+  "fixes": [
+    "upstream: entry-block coroutine liveness",
+    "local: restore SSA before irreducible-graph cloning",
+    "local: separate annotated generic parameter C initializers",
+    "local: infer primitive array loads from their opcode after coroutine restoration"
+  ],
+  "patched_source_sha256": "ec17382b91d91860a78cc1684c0f5b48fe9a67bf2f7413a70a08773cdcd008fd",
+  "patched_sources_sha256": {
+    "org\\teavm\\backend\\lowlevel\\transform\\CoroutineTransformation.java": "ec17382b91d91860a78cc1684c0f5b48fe9a67bf2f7413a70a08773cdcd008fd",
+    "org\\teavm\\backend\\c\\generate\\ClassReflectionGenerator.java": "b981e39eff835e168acf91a7190119600a26458430520180cd4bf0291250511b",
+    "org\\teavm\\model\\util\\TypeInferer.java": "1ec6b57a65b74f97d35af041f1938bd26b234ba1ade8eba6c2948ce4a1e4ac5e"
+  },
+  "patched_jar_sha256": "dd6656ef7521ed61de0b66875ac3bfa1c5b63b54dfed61ebd0e6afc1391d458e",
+  "replacement_classes": [
+    "org/teavm/backend/c/generate/ClassReflectionGenerator$1.class",
+    "org/teavm/backend/c/generate/ClassReflectionGenerator.class",
+    "org/teavm/backend/lowlevel/transform/CoroutineTransformation$1.class",
+    "org/teavm/backend/lowlevel/transform/CoroutineTransformation$SplittingBackend.class",
+    "org/teavm/backend/lowlevel/transform/CoroutineTransformation.class",
+    "org/teavm/model/util/TypeInferer$1.class",
+    "org/teavm/model/util/TypeInferer$2.class",
+    "org/teavm/model/util/TypeInferer$InferenceKind.class",
+    "org/teavm/model/util/TypeInferer$InferenceType.class",
+    "org/teavm/model/util/TypeInferer.class"
+  ]
+}

@@ -1,0 +1,668 @@
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-http\wasi_all.c:20:
+org/teavm/classlib/java/io/TPrintStream.java:138:71: warning: equality comparison with extraneous parentheses [-Wparentheses-equality]
+  138 |     if ((TEAVM_FIELD(teavm_this_, cls_ji_FilterOutputStream, fld_out) == NULL)) {
+      |          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~
+org/teavm/classlib/java/io/TPrintStream.java:138:71: note: remove extraneous parentheses around the comparison to silence this warning
+  138 |     if ((TEAVM_FIELD(teavm_this_, cls_ji_FilterOutputStream, fld_out) == NULL)) {
+      |         ~                                                             ^      ~
+org/teavm/classlib/java/io/TPrintStream.java:138:71: note: use '=' to turn this equality comparison into an assignment
+  138 |     if ((TEAVM_FIELD(teavm_this_, cls_ji_FilterOutputStream, fld_out) == NULL)) {
+      |                                                                       ^~
+      |                                                                       =
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-http\wasi_all.c:22:
+org/teavm/classlib/java/lang/TAbstractStringBuilder.java:67:28: warning: equality comparison with extraneous parentheses [-Wparentheses-equality]
+   67 |         if ((teavm_local_2 == NULL)) {
+      |              ~~~~~~~~~~~~~~^~~~~~~
+org/teavm/classlib/java/lang/TAbstractStringBuilder.java:67:28: note: remove extraneous parentheses around the comparison to silence this warning
+   67 |         if ((teavm_local_2 == NULL)) {
+      |             ~              ^      ~
+org/teavm/classlib/java/lang/TAbstractStringBuilder.java:67:28: note: use '=' to turn this equality comparison into an assignment
+   67 |         if ((teavm_local_2 == NULL)) {
+      |                            ^~
+      |                            =
+org/teavm/classlib/java/lang/TAbstractStringBuilder.java:177:33: warning: equality comparison with extraneous parentheses [-Wparentheses-equality]
+  177 |             if ((teavm_local_11 == INT64_C(0))) {
+      |                  ~~~~~~~~~~~~~~~^~~~~~~~~~~~~
+org/teavm/classlib/java/lang/TAbstractStringBuilder.java:177:33: note: remove extraneous parentheses around the comparison to silence this warning
+  177 |             if ((teavm_local_11 == INT64_C(0))) {
+      |                 ~               ^            ~
+org/teavm/classlib/java/lang/TAbstractStringBuilder.java:177:33: note: use '=' to turn this equality comparison into an assignment
+  177 |             if ((teavm_local_11 == INT64_C(0))) {
+      |                                 ^~
+      |                                 =
+org/teavm/classlib/java/lang/TAbstractStringBuilder.java:535:24: warning: equality comparison with extraneous parentheses [-Wparentheses-equality]
+  535 |     if ((teavm_local_2 == NULL)) {
+      |          ~~~~~~~~~~~~~~^~~~~~~
+org/teavm/classlib/java/lang/TAbstractStringBuilder.java:535:24: note: remove extraneous parentheses around the comparison to silence this warning
+  535 |     if ((teavm_local_2 == NULL)) {
+      |         ~              ^      ~
+org/teavm/classlib/java/lang/TAbstractStringBuilder.java:535:24: note: use '=' to turn this equality comparison into an assignment
+  535 |     if ((teavm_local_2 == NULL)) {
+      |                        ^~
+      |                        =
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-http\wasi_all.c:31:
+org/teavm/classlib/java/lang/TClass.java:102:28: warning: equality comparison with extraneous parentheses [-Wparentheses-equality]
+  102 |         if ((teavm_local_2 == NULL)) {
+      |              ~~~~~~~~~~~~~~^~~~~~~
+org/teavm/classlib/java/lang/TClass.java:102:28: note: remove extraneous parentheses around the comparison to silence this warning
+  102 |         if ((teavm_local_2 == NULL)) {
+      |             ~              ^      ~
+org/teavm/classlib/java/lang/TClass.java:102:28: note: use '=' to turn this equality comparison into an assignment
+  102 |         if ((teavm_local_2 == NULL)) {
+      |                            ^~
+      |                            =
+org/teavm/classlib/java/lang/TClass.java:204:24: warning: equality comparison with extraneous parentheses [-Wparentheses-equality]
+  204 |     if ((teavm_local_1 == NULL)) {
+      |          ~~~~~~~~~~~~~~^~~~~~~
+org/teavm/classlib/java/lang/TClass.java:204:24: note: remove extraneous parentheses around the comparison to silence this warning
+  204 |     if ((teavm_local_1 == NULL)) {
+      |         ~              ^      ~
+org/teavm/classlib/java/lang/TClass.java:204:24: note: use '=' to turn this equality comparison into an assignment
+  204 |     if ((teavm_local_1 == NULL)) {
+      |                        ^~
+      |                        =
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-http\wasi_all.c:48:
+org/teavm/classlib/java/lang/TObject.java:382:60: warning: equality comparison with extraneous parentheses [-Wparentheses-equality]
+  382 |     if ((TEAVM_FIELD(teavm_local_2, TeaVM_Class, itemType) == NULL)) {
+      |          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~
+org/teavm/classlib/java/lang/TObject.java:382:60: note: remove extraneous parentheses around the comparison to silence this warning
+  382 |     if ((TEAVM_FIELD(teavm_local_2, TeaVM_Class, itemType) == NULL)) {
+      |         ~                                                  ^      ~
+org/teavm/classlib/java/lang/TObject.java:382:60: note: use '=' to turn this equality comparison into an assignment
+  382 |     if ((TEAVM_FIELD(teavm_local_2, TeaVM_Class, itemType) == NULL)) {
+      |                                                            ^~
+      |                                                            =
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-http\wasi_all.c:54:
+org/teavm/classlib/java/lang/TString.java:675:22: warning: equality comparison with extraneous parentheses [-Wparentheses-equality]
+  675 |     if ((teavm_this_ == teavm_local_1)) {
+      |          ~~~~~~~~~~~~^~~~~~~~~~~~~~~~
+org/teavm/classlib/java/lang/TString.java:675:22: note: remove extraneous parentheses around the comparison to silence this warning
+  675 |     if ((teavm_this_ == teavm_local_1)) {
+      |         ~            ^               ~
+org/teavm/classlib/java/lang/TString.java:675:22: note: use '=' to turn this equality comparison into an assignment
+  675 |     if ((teavm_this_ == teavm_local_1)) {
+      |                      ^~
+      |                      =
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-http\wasi_all.c:58:
+org/teavm/classlib/java/lang/TSystem.java:58:34: warning: equality comparison with extraneous parentheses [-Wparentheses-equality]
+   58 |     if ((sfld_jl_System_outCache == NULL)) {
+      |          ~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~
+org/teavm/classlib/java/lang/TSystem.java:58:34: note: remove extraneous parentheses around the comparison to silence this warning
+   58 |     if ((sfld_jl_System_outCache == NULL)) {
+      |         ~                        ^      ~
+org/teavm/classlib/java/lang/TSystem.java:58:34: note: use '=' to turn this equality comparison into an assignment
+   58 |     if ((sfld_jl_System_outCache == NULL)) {
+      |                                  ^~
+      |                                  =
+org/teavm/classlib/java/lang/TSystem.java:69:34: warning: equality comparison with extraneous parentheses [-Wparentheses-equality]
+   69 |     if ((sfld_jl_System_errCache == NULL)) {
+      |          ~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~
+org/teavm/classlib/java/lang/TSystem.java:69:34: note: remove extraneous parentheses around the comparison to silence this warning
+   69 |     if ((sfld_jl_System_errCache == NULL)) {
+      |         ~                        ^      ~
+org/teavm/classlib/java/lang/TSystem.java:69:34: note: use '=' to turn this equality comparison into an assignment
+   69 |     if ((sfld_jl_System_errCache == NULL)) {
+      |                                  ^~
+      |                                  =
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-http\wasi_all.c:61:
+org/teavm/classlib/java/lang/TThrowable.java:192:24: warning: equality comparison with extraneous parentheses [-Wparentheses-equality]
+  192 |     if ((teavm_local_1 == NULL)) {
+      |          ~~~~~~~~~~~~~~^~~~~~~
+org/teavm/classlib/java/lang/TThrowable.java:192:24: note: remove extraneous parentheses around the comparison to silence this warning
+  192 |     if ((teavm_local_1 == NULL)) {
+      |         ~              ^      ~
+org/teavm/classlib/java/lang/TThrowable.java:192:24: note: use '=' to turn this equality comparison into an assignment
+  192 |     if ((teavm_local_1 == NULL)) {
+      |                        ^~
+      |                        =
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-http\wasi_all.c:64:
+org/teavm/classlib/java/lang/reflect/TArray.java:34:55: warning: equality comparison with extraneous parentheses [-Wparentheses-equality]
+   34 |     if (((((TeaVM_Class*) (teavm_local_3))->itemType) == NULL)) {
+      |          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~
+org/teavm/classlib/java/lang/reflect/TArray.java:34:55: note: remove extraneous parentheses around the comparison to silence this warning
+   34 |     if (((((TeaVM_Class*) (teavm_local_3))->itemType) == NULL)) {
+      |         ~                                             ^      ~
+org/teavm/classlib/java/lang/reflect/TArray.java:34:55: note: use '=' to turn this equality comparison into an assignment
+   34 |     if (((((TeaVM_Class*) (teavm_local_3))->itemType) == NULL)) {
+      |                                                       ^~
+      |                                                       =
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-http\wasi_all.c:72:
+org/teavm/classlib/java/nio/TByteBufferNative.java:39:24: warning: equality comparison with extraneous parentheses [-Wparentheses-equality]
+   39 |     if ((teavm_local_1 == NULL)) {
+      |          ~~~~~~~~~~~~~~^~~~~~~
+org/teavm/classlib/java/nio/TByteBufferNative.java:39:24: note: remove extraneous parentheses around the comparison to silence this warning
+   39 |     if ((teavm_local_1 == NULL)) {
+      |         ~              ^      ~
+org/teavm/classlib/java/nio/TByteBufferNative.java:39:24: note: use '=' to turn this equality comparison into an assignment
+   39 |     if ((teavm_local_1 == NULL)) {
+      |                        ^~
+      |                        =
+org/teavm/classlib/java/nio/TByteBufferNative.java:77:71: warning: equality comparison with extraneous parentheses [-Wparentheses-equality]
+   77 |     if ((TEAVM_FIELD(teavm_this_, cls_jn_ByteBufferNative, fld_array) == NULL)) {
+      |          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~
+org/teavm/classlib/java/nio/TByteBufferNative.java:77:71: note: remove extraneous parentheses around the comparison to silence this warning
+   77 |     if ((TEAVM_FIELD(teavm_this_, cls_jn_ByteBufferNative, fld_array) == NULL)) {
+      |         ~                                                             ^      ~
+org/teavm/classlib/java/nio/TByteBufferNative.java:77:71: note: use '=' to turn this equality comparison into an assignment
+   77 |     if ((TEAVM_FIELD(teavm_this_, cls_jn_ByteBufferNative, fld_array) == NULL)) {
+      |                                                                       ^~
+      |                                                                       =
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-http\wasi_all.c:73:
+org/teavm/classlib/java/nio/TByteOrder.java:35:40: warning: equality comparison with extraneous parentheses [-Wparentheses-equality]
+   35 |     if ((sfld_jn_ByteOrder_nativeOrder == NULL)) {
+      |          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~
+org/teavm/classlib/java/nio/TByteOrder.java:35:40: note: remove extraneous parentheses around the comparison to silence this warning
+   35 |     if ((sfld_jn_ByteOrder_nativeOrder == NULL)) {
+      |         ~                              ^      ~
+org/teavm/classlib/java/nio/TByteOrder.java:35:40: note: use '=' to turn this equality comparison into an assignment
+   35 |     if ((sfld_jn_ByteOrder_nativeOrder == NULL)) {
+      |                                        ^~
+      |                                        =
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-http\wasi_all.c:76:
+org/teavm/classlib/java/nio/TCharBufferNative.java:62:71: warning: equality comparison with extraneous parentheses [-Wparentheses-equality]
+   62 |     if ((TEAVM_FIELD(teavm_this_, cls_jn_CharBufferNative, fld_array) == NULL)) {
+      |          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~
+org/teavm/classlib/java/nio/TCharBufferNative.java:62:71: note: remove extraneous parentheses around the comparison to silence this warning
+   62 |     if ((TEAVM_FIELD(teavm_this_, cls_jn_CharBufferNative, fld_array) == NULL)) {
+      |         ~                                                             ^      ~
+org/teavm/classlib/java/nio/TCharBufferNative.java:62:71: note: use '=' to turn this equality comparison into an assignment
+   62 |     if ((TEAVM_FIELD(teavm_this_, cls_jn_CharBufferNative, fld_array) == NULL)) {
+      |                                                                       ^~
+      |                                                                       =
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-http\wasi_all.c:83:
+org/teavm/classlib/java/nio/charset/TCharsetDecoder.java:74:24: warning: equality comparison with extraneous parentheses [-Wparentheses-equality]
+   74 |     if ((teavm_local_1 == NULL)) {
+      |          ~~~~~~~~~~~~~~^~~~~~~
+org/teavm/classlib/java/nio/charset/TCharsetDecoder.java:74:24: note: remove extraneous parentheses around the comparison to silence this warning
+   74 |     if ((teavm_local_1 == NULL)) {
+      |         ~              ^      ~
+org/teavm/classlib/java/nio/charset/TCharsetDecoder.java:74:24: note: use '=' to turn this equality comparison into an assignment
+   74 |     if ((teavm_local_1 == NULL)) {
+      |                        ^~
+      |                        =
+org/teavm/classlib/java/nio/charset/TCharsetDecoder.java:90:24: warning: equality comparison with extraneous parentheses [-Wparentheses-equality]
+   90 |     if ((teavm_local_1 == NULL)) {
+      |          ~~~~~~~~~~~~~~^~~~~~~
+org/teavm/classlib/java/nio/charset/TCharsetDecoder.java:90:24: note: remove extraneous parentheses around the comparison to silence this warning
+   90 |     if ((teavm_local_1 == NULL)) {
+      |         ~              ^      ~
+org/teavm/classlib/java/nio/charset/TCharsetDecoder.java:90:24: note: use '=' to turn this equality comparison into an assignment
+   90 |     if ((teavm_local_1 == NULL)) {
+      |                        ^~
+      |                        =
+org/teavm/classlib/java/nio/charset/TCharsetDecoder.java:125:44: warning: equality comparison with extraneous parentheses [-Wparentheses-equality]
+  125 |                         if ((teavm_local_6 == sfld_jnc_CodingErrorAction_REPORT)) {
+      |                              ~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+org/teavm/classlib/java/nio/charset/TCharsetDecoder.java:125:44: note: remove extraneous parentheses around the comparison to silence this warning
+  125 |                         if ((teavm_local_6 == sfld_jnc_CodingErrorAction_REPORT)) {
+      |                             ~              ^                                   ~
+org/teavm/classlib/java/nio/charset/TCharsetDecoder.java:125:44: note: use '=' to turn this equality comparison into an assignment
+  125 |                         if ((teavm_local_6 == sfld_jnc_CodingErrorAction_REPORT)) {
+      |                                            ^~
+      |                                            =
+org/teavm/classlib/java/nio/charset/TCharsetDecoder.java:130:100: warning: equality comparison with extraneous parentheses [-Wparentheses-equality]
+  130 |                         if ((TEAVM_FIELD(teavm_this_, cls_jnc_CharsetDecoder, fld_malformedAction) == sfld_jnc_CodingErrorAction_REPLACE)) {
+      |                              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+org/teavm/classlib/java/nio/charset/TCharsetDecoder.java:130:100: note: remove extraneous parentheses around the comparison to silence this warning
+  130 |                         if ((TEAVM_FIELD(teavm_this_, cls_jnc_CharsetDecoder, fld_malformedAction) == sfld_jnc_CodingErrorAction_REPLACE)) {
+      |                             ~                                                                      ^                                    ~
+org/teavm/classlib/java/nio/charset/TCharsetDecoder.java:130:100: note: use '=' to turn this equality comparison into an assignment
+  130 |                         if ((TEAVM_FIELD(teavm_this_, cls_jnc_CharsetDecoder, fld_malformedAction) == sfld_jnc_CodingErrorAction_REPLACE)) {
+      |                                                                                                    ^~
+      |                                                                                                    =
+org/teavm/classlib/java/nio/charset/TCharsetDecoder.java:140:36: warning: equality comparison with extraneous parentheses [-Wparentheses-equality]
+  140 |                 if ((teavm_local_6 == sfld_jnc_CodingErrorAction_REPORT)) {
+      |                      ~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+org/teavm/classlib/java/nio/charset/TCharsetDecoder.java:140:36: note: remove extraneous parentheses around the comparison to silence this warning
+  140 |                 if ((teavm_local_6 == sfld_jnc_CodingErrorAction_REPORT)) {
+      |                     ~              ^                                   ~
+org/teavm/classlib/java/nio/charset/TCharsetDecoder.java:140:36: note: use '=' to turn this equality comparison into an assignment
+  140 |                 if ((teavm_local_6 == sfld_jnc_CodingErrorAction_REPORT)) {
+      |                                    ^~
+      |                                    =
+org/teavm/classlib/java/nio/charset/TCharsetDecoder.java:143:92: warning: equality comparison with extraneous parentheses [-Wparentheses-equality]
+  143 |                 if ((TEAVM_FIELD(teavm_this_, cls_jnc_CharsetDecoder, fld_malformedAction) == sfld_jnc_CodingErrorAction_REPLACE)) {
+      |                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+org/teavm/classlib/java/nio/charset/TCharsetDecoder.java:143:92: note: remove extraneous parentheses around the comparison to silence this warning
+  143 |                 if ((TEAVM_FIELD(teavm_this_, cls_jnc_CharsetDecoder, fld_malformedAction) == sfld_jnc_CodingErrorAction_REPLACE)) {
+      |                     ~                                                                      ^                                    ~
+org/teavm/classlib/java/nio/charset/TCharsetDecoder.java:143:92: note: use '=' to turn this equality comparison into an assignment
+  143 |                 if ((TEAVM_FIELD(teavm_this_, cls_jnc_CharsetDecoder, fld_malformedAction) == sfld_jnc_CodingErrorAction_REPLACE)) {
+      |                                                                                            ^~
+      |                                                                                            =
+org/teavm/classlib/java/nio/charset/TCharsetDecoder.java:151:36: warning: equality comparison with extraneous parentheses [-Wparentheses-equality]
+  151 |                 if ((teavm_local_6 == sfld_jnc_CodingErrorAction_REPORT)) {
+      |                      ~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+org/teavm/classlib/java/nio/charset/TCharsetDecoder.java:151:36: note: remove extraneous parentheses around the comparison to silence this warning
+  151 |                 if ((teavm_local_6 == sfld_jnc_CodingErrorAction_REPORT)) {
+      |                     ~              ^                                   ~
+org/teavm/classlib/java/nio/charset/TCharsetDecoder.java:151:36: note: use '=' to turn this equality comparison into an assignment
+  151 |                 if ((teavm_local_6 == sfld_jnc_CodingErrorAction_REPORT)) {
+      |                                    ^~
+      |                                    =
+org/teavm/classlib/java/nio/charset/TCharsetDecoder.java:154:93: warning: equality comparison with extraneous parentheses [-Wparentheses-equality]
+  154 |                 if ((TEAVM_FIELD(teavm_this_, cls_jnc_CharsetDecoder, fld_unmappableAction) == sfld_jnc_CodingErrorAction_REPLACE)) {
+      |                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+org/teavm/classlib/java/nio/charset/TCharsetDecoder.java:154:93: note: remove extraneous parentheses around the comparison to silence this warning
+  154 |                 if ((TEAVM_FIELD(teavm_this_, cls_jnc_CharsetDecoder, fld_unmappableAction) == sfld_jnc_CodingErrorAction_REPLACE)) {
+      |                     ~                                                                       ^                                    ~
+org/teavm/classlib/java/nio/charset/TCharsetDecoder.java:154:93: note: use '=' to turn this equality comparison into an assignment
+  154 |                 if ((TEAVM_FIELD(teavm_this_, cls_jnc_CharsetDecoder, fld_unmappableAction) == sfld_jnc_CodingErrorAction_REPLACE)) {
+      |                                                                                             ^~
+      |                                                                                             =
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-http\wasi_all.c:84:
+org/teavm/classlib/java/nio/charset/TCharsetEncoder.java:77:24: warning: equality comparison with extraneous parentheses [-Wparentheses-equality]
+   77 |     if ((teavm_local_1 == NULL)) {
+      |          ~~~~~~~~~~~~~~^~~~~~~
+org/teavm/classlib/java/nio/charset/TCharsetEncoder.java:77:24: note: remove extraneous parentheses around the comparison to silence this warning
+   77 |     if ((teavm_local_1 == NULL)) {
+      |         ~              ^      ~
+org/teavm/classlib/java/nio/charset/TCharsetEncoder.java:77:24: note: use '=' to turn this equality comparison into an assignment
+   77 |     if ((teavm_local_1 == NULL)) {
+      |                        ^~
+      |                        =
+org/teavm/classlib/java/nio/charset/TCharsetEncoder.java:93:24: warning: equality comparison with extraneous parentheses [-Wparentheses-equality]
+   93 |     if ((teavm_local_1 == NULL)) {
+      |          ~~~~~~~~~~~~~~^~~~~~~
+org/teavm/classlib/java/nio/charset/TCharsetEncoder.java:93:24: note: remove extraneous parentheses around the comparison to silence this warning
+   93 |     if ((teavm_local_1 == NULL)) {
+      |         ~              ^      ~
+org/teavm/classlib/java/nio/charset/TCharsetEncoder.java:93:24: note: use '=' to turn this equality comparison into an assignment
+   93 |     if ((teavm_local_1 == NULL)) {
+      |                        ^~
+      |                        =
+org/teavm/classlib/java/nio/charset/TCharsetEncoder.java:140:28: warning: equality comparison with extraneous parentheses [-Wparentheses-equality]
+  140 |         if ((teavm_local_8 == sfld_jnc_CodingErrorAction_REPLACE)) {
+      |              ~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+org/teavm/classlib/java/nio/charset/TCharsetEncoder.java:140:28: note: remove extraneous parentheses around the comparison to silence this warning
+  140 |         if ((teavm_local_8 == sfld_jnc_CodingErrorAction_REPLACE)) {
+      |             ~              ^                                    ~
+org/teavm/classlib/java/nio/charset/TCharsetEncoder.java:140:28: note: use '=' to turn this equality comparison into an assignment
+  140 |         if ((teavm_local_8 == sfld_jnc_CodingErrorAction_REPLACE)) {
+      |                            ^~
+      |                            =
+org/teavm/classlib/java/nio/charset/TCharsetEncoder.java:164:32: warning: equality comparison with extraneous parentheses [-Wparentheses-equality]
+  164 |             if ((teavm_local_4 == sfld_jnc_CoderResult_UNDERFLOW)) {
+      |                  ~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+org/teavm/classlib/java/nio/charset/TCharsetEncoder.java:164:32: note: remove extraneous parentheses around the comparison to silence this warning
+  164 |             if ((teavm_local_4 == sfld_jnc_CoderResult_UNDERFLOW)) {
+      |                 ~              ^                                ~
+org/teavm/classlib/java/nio/charset/TCharsetEncoder.java:164:32: note: use '=' to turn this equality comparison into an assignment
+  164 |             if ((teavm_local_4 == sfld_jnc_CoderResult_UNDERFLOW)) {
+      |                                ^~
+      |                                =
+org/teavm/classlib/java/nio/charset/TCharsetEncoder.java:166:32: warning: equality comparison with extraneous parentheses [-Wparentheses-equality]
+  166 |             if ((teavm_local_4 == sfld_jnc_CoderResult_OVERFLOW)) {
+      |                  ~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+org/teavm/classlib/java/nio/charset/TCharsetEncoder.java:166:32: note: remove extraneous parentheses around the comparison to silence this warning
+  166 |             if ((teavm_local_4 == sfld_jnc_CoderResult_OVERFLOW)) {
+      |                 ~              ^                               ~
+org/teavm/classlib/java/nio/charset/TCharsetEncoder.java:166:32: note: use '=' to turn this equality comparison into an assignment
+  166 |             if ((teavm_local_4 == sfld_jnc_CoderResult_OVERFLOW)) {
+      |                                ^~
+      |                                =
+org/teavm/classlib/java/nio/charset/TCharsetEncoder.java:244:24: warning: equality comparison with extraneous parentheses [-Wparentheses-equality]
+  244 |     if ((teavm_local_3 == sfld_jnc_CoderResult_UNDERFLOW)) {
+      |          ~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+org/teavm/classlib/java/nio/charset/TCharsetEncoder.java:244:24: note: remove extraneous parentheses around the comparison to silence this warning
+  244 |     if ((teavm_local_3 == sfld_jnc_CoderResult_UNDERFLOW)) {
+      |         ~              ^                                ~
+org/teavm/classlib/java/nio/charset/TCharsetEncoder.java:244:24: note: use '=' to turn this equality comparison into an assignment
+  244 |     if ((teavm_local_3 == sfld_jnc_CoderResult_UNDERFLOW)) {
+      |                        ^~
+      |                        =
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-http\wasi_all.c:95:
+org/teavm/classlib/java/nio/charset/impl/TBufferedEncoder.java:70:29: warning: equality comparison with extraneous parentheses [-Wparentheses-equality]
+   70 |         if ((teavm_local_14 == NULL)) {
+      |              ~~~~~~~~~~~~~~~^~~~~~~
+org/teavm/classlib/java/nio/charset/impl/TBufferedEncoder.java:70:29: note: remove extraneous parentheses around the comparison to silence this warning
+   70 |         if ((teavm_local_14 == NULL)) {
+      |             ~               ^      ~
+org/teavm/classlib/java/nio/charset/impl/TBufferedEncoder.java:70:29: note: use '=' to turn this equality comparison into an assignment
+   70 |         if ((teavm_local_14 == NULL)) {
+      |                             ^~
+      |                             =
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-http\wasi_all.c:104:
+org/teavm/classlib/java/util/TArrays.java:1056:32: warning: equality comparison with extraneous parentheses [-Wparentheses-equality]
+ 1056 |             if ((teavm_local_8 == teavm_local_4)) {
+      |                  ~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~
+org/teavm/classlib/java/util/TArrays.java:1056:32: note: remove extraneous parentheses around the comparison to silence this warning
+ 1056 |             if ((teavm_local_8 == teavm_local_4)) {
+      |                 ~              ^               ~
+org/teavm/classlib/java/util/TArrays.java:1056:32: note: use '=' to turn this equality comparison into an assignment
+ 1056 |             if ((teavm_local_8 == teavm_local_4)) {
+      |                                ^~
+      |                                =
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-http\wasi_all.c:106:
+org/teavm/classlib/java/util/THashMap.java:388:84: warning: equality comparison with extraneous parentheses [-Wparentheses-equality]
+  388 |         if ((TEAVM_FIELD(teavm_local_5, cls_ju_HashMap_HashEntry, fld_origKeyHash) == teavm_local_3)) {
+      |              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~
+org/teavm/classlib/java/util/THashMap.java:388:84: note: remove extraneous parentheses around the comparison to silence this warning
+  388 |         if ((TEAVM_FIELD(teavm_local_5, cls_ju_HashMap_HashEntry, fld_origKeyHash) == teavm_local_3)) {
+      |             ~                                                                      ^               ~
+org/teavm/classlib/java/util/THashMap.java:388:84: note: use '=' to turn this equality comparison into an assignment
+  388 |         if ((TEAVM_FIELD(teavm_local_5, cls_ju_HashMap_HashEntry, fld_origKeyHash) == teavm_local_3)) {
+      |                                                                                    ^~
+      |                                                                                    =
+org/teavm/classlib/java/util/THashMap.java:454:24: warning: equality comparison with extraneous parentheses [-Wparentheses-equality]
+  454 |     if ((teavm_local_1 == NULL)) {
+      |          ~~~~~~~~~~~~~~^~~~~~~
+org/teavm/classlib/java/util/THashMap.java:454:24: note: remove extraneous parentheses around the comparison to silence this warning
+  454 |     if ((teavm_local_1 == NULL)) {
+      |         ~              ^      ~
+org/teavm/classlib/java/util/THashMap.java:454:24: note: use '=' to turn this equality comparison into an assignment
+  454 |     if ((teavm_local_1 == NULL)) {
+      |                        ^~
+      |                        =
+org/teavm/classlib/java/util/THashMap.java:456:28: warning: equality comparison with extraneous parentheses [-Wparentheses-equality]
+  456 |         if ((teavm_local_3 == NULL)) {
+      |              ~~~~~~~~~~~~~~^~~~~~~
+org/teavm/classlib/java/util/THashMap.java:456:28: note: remove extraneous parentheses around the comparison to silence this warning
+  456 |         if ((teavm_local_3 == NULL)) {
+      |             ~              ^      ~
+org/teavm/classlib/java/util/THashMap.java:456:28: note: use '=' to turn this equality comparison into an assignment
+  456 |         if ((teavm_local_3 == NULL)) {
+      |                            ^~
+      |                            =
+org/teavm/classlib/java/util/THashMap.java:467:28: warning: equality comparison with extraneous parentheses [-Wparentheses-equality]
+  467 |         if ((teavm_local_3 == NULL)) {
+      |              ~~~~~~~~~~~~~~^~~~~~~
+org/teavm/classlib/java/util/THashMap.java:467:28: note: remove extraneous parentheses around the comparison to silence this warning
+  467 |         if ((teavm_local_3 == NULL)) {
+      |             ~              ^      ~
+org/teavm/classlib/java/util/THashMap.java:467:28: note: use '=' to turn this equality comparison into an assignment
+  467 |         if ((teavm_local_3 == NULL)) {
+      |                            ^~
+      |                            =
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-http\wasi_all.c:131:
+org/teavm/runtime/ExceptionHandling.java:55:36: warning: equality comparison with extraneous parentheses [-Wparentheses-equality]
+   55 |                 if ((teavm_local_4 == NULL)) {
+      |                      ~~~~~~~~~~~~~~^~~~~~~
+org/teavm/runtime/ExceptionHandling.java:55:36: note: remove extraneous parentheses around the comparison to silence this warning
+   55 |                 if ((teavm_local_4 == NULL)) {
+      |                     ~              ^      ~
+org/teavm/runtime/ExceptionHandling.java:55:36: note: use '=' to turn this equality comparison into an assignment
+   55 |                 if ((teavm_local_4 == NULL)) {
+      |                                    ^~
+      |                                    =
+org/teavm/runtime/ExceptionHandling.java:114:89: warning: equality comparison with extraneous parentheses [-Wparentheses-equality]
+  114 |                 if ((TEAVM_FIELD(teavm_local_8, TeaVM_ExceptionHandler, exceptionClass) == NULL)) {
+      |                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~
+org/teavm/runtime/ExceptionHandling.java:114:89: note: remove extraneous parentheses around the comparison to silence this warning
+  114 |                 if ((TEAVM_FIELD(teavm_local_8, TeaVM_ExceptionHandler, exceptionClass) == NULL)) {
+      |                     ~                                                                   ^      ~
+org/teavm/runtime/ExceptionHandling.java:114:89: note: use '=' to turn this equality comparison into an assignment
+  114 |                 if ((TEAVM_FIELD(teavm_local_8, TeaVM_ExceptionHandler, exceptionClass) == NULL)) {
+      |                                                                                         ^~
+      |                                                                                         =
+org/teavm/runtime/ExceptionHandling.java:135:36: warning: equality comparison with extraneous parentheses [-Wparentheses-equality]
+  135 |                 if ((teavm_local_9 == NULL)) {
+      |                      ~~~~~~~~~~~~~~^~~~~~~
+org/teavm/runtime/ExceptionHandling.java:135:36: note: remove extraneous parentheses around the comparison to silence this warning
+  135 |                 if ((teavm_local_9 == NULL)) {
+      |                     ~              ^      ~
+org/teavm/runtime/ExceptionHandling.java:135:36: note: use '=' to turn this equality comparison into an assignment
+  135 |                 if ((teavm_local_9 == NULL)) {
+      |                                    ^~
+      |                                    =
+org/teavm/runtime/ExceptionHandling.java:209:32: warning: equality comparison with extraneous parentheses [-Wparentheses-equality]
+  209 |             if ((teavm_local_7 == NULL)) {
+      |                  ~~~~~~~~~~~~~~^~~~~~~
+org/teavm/runtime/ExceptionHandling.java:209:32: note: remove extraneous parentheses around the comparison to silence this warning
+  209 |             if ((teavm_local_7 == NULL)) {
+      |                 ~              ^      ~
+org/teavm/runtime/ExceptionHandling.java:209:32: note: use '=' to turn this equality comparison into an assignment
+  209 |             if ((teavm_local_7 == NULL)) {
+      |                                ^~
+      |                                =
+org/teavm/runtime/ExceptionHandling.java:215:41: warning: equality comparison with extraneous parentheses [-Wparentheses-equality]
+  215 |                     if ((teavm_local_13 == NULL)) {
+      |                          ~~~~~~~~~~~~~~~^~~~~~~
+org/teavm/runtime/ExceptionHandling.java:215:41: note: remove extraneous parentheses around the comparison to silence this warning
+  215 |                     if ((teavm_local_13 == NULL)) {
+      |                         ~               ^      ~
+org/teavm/runtime/ExceptionHandling.java:215:41: note: use '=' to turn this equality comparison into an assignment
+  215 |                     if ((teavm_local_13 == NULL)) {
+      |                                         ^~
+      |                                         =
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-http\wasi_all.c:132:
+org/teavm/runtime/Fiber.java:56:65: warning: equality comparison with extraneous parentheses [-Wparentheses-equality]
+   56 |     if ((TEAVM_FIELD(teavm_this_, cls_otr_Fiber, fld_intValues) == NULL)) {
+      |          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~
+org/teavm/runtime/Fiber.java:56:65: note: remove extraneous parentheses around the comparison to silence this warning
+   56 |     if ((TEAVM_FIELD(teavm_this_, cls_otr_Fiber, fld_intValues) == NULL)) {
+      |         ~                                                       ^      ~
+org/teavm/runtime/Fiber.java:56:65: note: use '=' to turn this equality comparison into an assignment
+   56 |     if ((TEAVM_FIELD(teavm_this_, cls_otr_Fiber, fld_intValues) == NULL)) {
+      |                                                                 ^~
+      |                                                                 =
+org/teavm/runtime/Fiber.java:58:28: warning: equality comparison with extraneous parentheses [-Wparentheses-equality]
+   58 |         if ((teavm_local_3 == TEAVM_ARRAY_LENGTH(TEAVM_WITH_CALL_SITE_ID(1536, teavm_nullCheck(teavm_local_2))))) {
+      |              ~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+org/teavm/runtime/Fiber.java:58:28: note: remove extraneous parentheses around the comparison to silence this warning
+   58 |         if ((teavm_local_3 == TEAVM_ARRAY_LENGTH(TEAVM_WITH_CALL_SITE_ID(1536, teavm_nullCheck(teavm_local_2))))) {
+      |             ~              ^                                                                                   ~
+org/teavm/runtime/Fiber.java:58:28: note: use '=' to turn this equality comparison into an assignment
+   58 |         if ((teavm_local_3 == TEAVM_ARRAY_LENGTH(TEAVM_WITH_CALL_SITE_ID(1536, teavm_nullCheck(teavm_local_2))))) {
+      |                            ^~
+      |                            =
+org/teavm/runtime/Fiber.java:65:66: warning: equality comparison with extraneous parentheses [-Wparentheses-equality]
+   65 |     if ((TEAVM_FIELD(teavm_this_, cls_otr_Fiber, fld_longValues) == NULL)) {
+      |          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~
+org/teavm/runtime/Fiber.java:65:66: note: remove extraneous parentheses around the comparison to silence this warning
+   65 |     if ((TEAVM_FIELD(teavm_this_, cls_otr_Fiber, fld_longValues) == NULL)) {
+      |         ~                                                        ^      ~
+org/teavm/runtime/Fiber.java:65:66: note: use '=' to turn this equality comparison into an assignment
+   65 |     if ((TEAVM_FIELD(teavm_this_, cls_otr_Fiber, fld_longValues) == NULL)) {
+      |                                                                  ^~
+      |                                                                  =
+org/teavm/runtime/Fiber.java:67:28: warning: equality comparison with extraneous parentheses [-Wparentheses-equality]
+   67 |         if ((teavm_local_3 == TEAVM_ARRAY_LENGTH(TEAVM_WITH_CALL_SITE_ID(1542, teavm_nullCheck(teavm_local_2))))) {
+      |              ~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+org/teavm/runtime/Fiber.java:67:28: note: remove extraneous parentheses around the comparison to silence this warning
+   67 |         if ((teavm_local_3 == TEAVM_ARRAY_LENGTH(TEAVM_WITH_CALL_SITE_ID(1542, teavm_nullCheck(teavm_local_2))))) {
+      |             ~              ^                                                                                   ~
+org/teavm/runtime/Fiber.java:67:28: note: use '=' to turn this equality comparison into an assignment
+   67 |         if ((teavm_local_3 == TEAVM_ARRAY_LENGTH(TEAVM_WITH_CALL_SITE_ID(1542, teavm_nullCheck(teavm_local_2))))) {
+      |                            ^~
+      |                            =
+org/teavm/runtime/Fiber.java:74:67: warning: equality comparison with extraneous parentheses [-Wparentheses-equality]
+   74 |     if ((TEAVM_FIELD(teavm_this_, cls_otr_Fiber, fld_floatValues) == NULL)) {
+      |          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~
+org/teavm/runtime/Fiber.java:74:67: note: remove extraneous parentheses around the comparison to silence this warning
+   74 |     if ((TEAVM_FIELD(teavm_this_, cls_otr_Fiber, fld_floatValues) == NULL)) {
+      |         ~                                                         ^      ~
+org/teavm/runtime/Fiber.java:74:67: note: use '=' to turn this equality comparison into an assignment
+   74 |     if ((TEAVM_FIELD(teavm_this_, cls_otr_Fiber, fld_floatValues) == NULL)) {
+      |                                                                   ^~
+      |                                                                   =
+org/teavm/runtime/Fiber.java:76:28: warning: equality comparison with extraneous parentheses [-Wparentheses-equality]
+   76 |         if ((teavm_local_3 == TEAVM_ARRAY_LENGTH(TEAVM_WITH_CALL_SITE_ID(1548, teavm_nullCheck(teavm_local_2))))) {
+      |              ~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+org/teavm/runtime/Fiber.java:76:28: note: remove extraneous parentheses around the comparison to silence this warning
+   76 |         if ((teavm_local_3 == TEAVM_ARRAY_LENGTH(TEAVM_WITH_CALL_SITE_ID(1548, teavm_nullCheck(teavm_local_2))))) {
+      |             ~              ^                                                                                   ~
+org/teavm/runtime/Fiber.java:76:28: note: use '=' to turn this equality comparison into an assignment
+   76 |         if ((teavm_local_3 == TEAVM_ARRAY_LENGTH(TEAVM_WITH_CALL_SITE_ID(1548, teavm_nullCheck(teavm_local_2))))) {
+      |                            ^~
+      |                            =
+org/teavm/runtime/Fiber.java:83:68: warning: equality comparison with extraneous parentheses [-Wparentheses-equality]
+   83 |     if ((TEAVM_FIELD(teavm_this_, cls_otr_Fiber, fld_doubleValues) == NULL)) {
+      |          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~
+org/teavm/runtime/Fiber.java:83:68: note: remove extraneous parentheses around the comparison to silence this warning
+   83 |     if ((TEAVM_FIELD(teavm_this_, cls_otr_Fiber, fld_doubleValues) == NULL)) {
+      |         ~                                                          ^      ~
+org/teavm/runtime/Fiber.java:83:68: note: use '=' to turn this equality comparison into an assignment
+   83 |     if ((TEAVM_FIELD(teavm_this_, cls_otr_Fiber, fld_doubleValues) == NULL)) {
+      |                                                                    ^~
+      |                                                                    =
+org/teavm/runtime/Fiber.java:85:28: warning: equality comparison with extraneous parentheses [-Wparentheses-equality]
+   85 |         if ((teavm_local_3 == TEAVM_ARRAY_LENGTH(TEAVM_WITH_CALL_SITE_ID(1554, teavm_nullCheck(teavm_local_2))))) {
+      |              ~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+org/teavm/runtime/Fiber.java:85:28: note: remove extraneous parentheses around the comparison to silence this warning
+   85 |         if ((teavm_local_3 == TEAVM_ARRAY_LENGTH(TEAVM_WITH_CALL_SITE_ID(1554, teavm_nullCheck(teavm_local_2))))) {
+      |             ~              ^                                                                                   ~
+org/teavm/runtime/Fiber.java:85:28: note: use '=' to turn this equality comparison into an assignment
+   85 |         if ((teavm_local_3 == TEAVM_ARRAY_LENGTH(TEAVM_WITH_CALL_SITE_ID(1554, teavm_nullCheck(teavm_local_2))))) {
+      |                            ^~
+      |                            =
+org/teavm/runtime/Fiber.java:92:68: warning: equality comparison with extraneous parentheses [-Wparentheses-equality]
+   92 |     if ((TEAVM_FIELD(teavm_this_, cls_otr_Fiber, fld_objectValues) == NULL)) {
+      |          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~
+org/teavm/runtime/Fiber.java:92:68: note: remove extraneous parentheses around the comparison to silence this warning
+   92 |     if ((TEAVM_FIELD(teavm_this_, cls_otr_Fiber, fld_objectValues) == NULL)) {
+      |         ~                                                          ^      ~
+org/teavm/runtime/Fiber.java:92:68: note: use '=' to turn this equality comparison into an assignment
+   92 |     if ((TEAVM_FIELD(teavm_this_, cls_otr_Fiber, fld_objectValues) == NULL)) {
+      |                                                                    ^~
+      |                                                                    =
+org/teavm/runtime/Fiber.java:94:28: warning: equality comparison with extraneous parentheses [-Wparentheses-equality]
+   94 |         if ((teavm_local_3 == TEAVM_ARRAY_LENGTH(TEAVM_WITH_CALL_SITE_ID(1560, teavm_nullCheck(teavm_local_2))))) {
+      |              ~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+org/teavm/runtime/Fiber.java:94:28: note: remove extraneous parentheses around the comparison to silence this warning
+   94 |         if ((teavm_local_3 == TEAVM_ARRAY_LENGTH(TEAVM_WITH_CALL_SITE_ID(1560, teavm_nullCheck(teavm_local_2))))) {
+      |             ~              ^                                                                                   ~
+org/teavm/runtime/Fiber.java:94:28: note: use '=' to turn this equality comparison into an assignment
+   94 |         if ((teavm_local_3 == TEAVM_ARRAY_LENGTH(TEAVM_WITH_CALL_SITE_ID(1560, teavm_nullCheck(teavm_local_2))))) {
+      |                            ^~
+      |                            =
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-http\wasi_all.c:140:
+org/teavm/runtime/GC.java:156:81: warning: equality comparison with extraneous parentheses [-Wparentheses-equality]
+  156 |         if ((TEAVM_FIELD(sfld_otr_GC_currentChunk, cls_otr_FreeChunk, fld_size) == teavm_local_1)) {
+      |              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~
+org/teavm/runtime/GC.java:156:81: note: remove extraneous parentheses around the comparison to silence this warning
+  156 |         if ((TEAVM_FIELD(sfld_otr_GC_currentChunk, cls_otr_FreeChunk, fld_size) == teavm_local_1)) {
+      |             ~                                                                   ^               ~
+org/teavm/runtime/GC.java:156:81: note: use '=' to turn this equality comparison into an assignment
+  156 |         if ((TEAVM_FIELD(sfld_otr_GC_currentChunk, cls_otr_FreeChunk, fld_size) == teavm_local_1)) {
+      |                                                                                 ^~
+      |                                                                                 =
+org/teavm/runtime/GC.java:238:32: warning: equality comparison with extraneous parentheses [-Wparentheses-equality]
+  238 |             if ((teavm_local_1 == TEAVM_FIELD(TEAVM_FIELD(teavm_local_2, cls_otr_FreeChunkHolder, fld_value), cls_otr_FreeChunk, fld_size))) {
+      |                  ~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+org/teavm/runtime/GC.java:238:32: note: remove extraneous parentheses around the comparison to silence this warning
+  238 |             if ((teavm_local_1 == TEAVM_FIELD(TEAVM_FIELD(teavm_local_2, cls_otr_FreeChunkHolder, fld_value), cls_otr_FreeChunk, fld_size))) {
+      |                 ~              ^                                                                                                          ~
+org/teavm/runtime/GC.java:238:32: note: use '=' to turn this equality comparison into an assignment
+  238 |             if ((teavm_local_1 == TEAVM_FIELD(TEAVM_FIELD(teavm_local_2, cls_otr_FreeChunkHolder, fld_value), cls_otr_FreeChunk, fld_size))) {
+      |                                ^~
+      |                                =
+org/teavm/runtime/GC.java:541:78: warning: equality comparison with extraneous parentheses [-Wparentheses-equality]
+  541 |                 if ((TEAVM_FIELD(teavm_local_3, TeaVM_ReferenceQueue, first) == NULL)) {
+      |                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~
+org/teavm/runtime/GC.java:541:78: note: remove extraneous parentheses around the comparison to silence this warning
+  541 |                 if ((TEAVM_FIELD(teavm_local_3, TeaVM_ReferenceQueue, first) == NULL)) {
+      |                     ~                                                        ^      ~
+org/teavm/runtime/GC.java:541:78: note: use '=' to turn this equality comparison into an assignment
+  541 |                 if ((TEAVM_FIELD(teavm_local_3, TeaVM_ReferenceQueue, first) == NULL)) {
+      |                                                                              ^~
+      |                                                                              =
+org/teavm/runtime/GC.java:593:32: warning: equality comparison with extraneous parentheses [-Wparentheses-equality]
+  593 |             if ((teavm_local_5 == NULL)) {
+      |                  ~~~~~~~~~~~~~~^~~~~~~
+org/teavm/runtime/GC.java:593:32: note: remove extraneous parentheses around the comparison to silence this warning
+  593 |             if ((teavm_local_5 == NULL)) {
+      |                 ~              ^      ~
+org/teavm/runtime/GC.java:593:32: note: use '=' to turn this equality comparison into an assignment
+  593 |             if ((teavm_local_5 == NULL)) {
+      |                                ^~
+      |                                =
+org/teavm/runtime/GC.java:606:28: warning: equality comparison with extraneous parentheses [-Wparentheses-equality]
+  606 |         if ((teavm_local_1 == NULL)) {
+      |              ~~~~~~~~~~~~~~^~~~~~~
+org/teavm/runtime/GC.java:606:28: note: remove extraneous parentheses around the comparison to silence this warning
+  606 |         if ((teavm_local_1 == NULL)) {
+      |             ~              ^      ~
+org/teavm/runtime/GC.java:606:28: note: use '=' to turn this equality comparison into an assignment
+  606 |         if ((teavm_local_1 == NULL)) {
+      |                            ^~
+      |                            =
+org/teavm/runtime/GC.java:648:32: warning: equality comparison with extraneous parentheses [-Wparentheses-equality]
+  648 |             if ((teavm_local_2 == NULL)) {
+      |                  ~~~~~~~~~~~~~~^~~~~~~
+org/teavm/runtime/GC.java:648:32: note: remove extraneous parentheses around the comparison to silence this warning
+  648 |             if ((teavm_local_2 == NULL)) {
+      |                 ~              ^      ~
+org/teavm/runtime/GC.java:648:32: note: use '=' to turn this equality comparison into an assignment
+  648 |             if ((teavm_local_2 == NULL)) {
+      |                                ^~
+      |                                =
+org/teavm/runtime/GC.java:659:37: warning: equality comparison with extraneous parentheses [-Wparentheses-equality]
+  659 |                 if ((teavm_local_10 == teavm_local_4)) {
+      |                      ~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~
+org/teavm/runtime/GC.java:659:37: note: remove extraneous parentheses around the comparison to silence this warning
+  659 |                 if ((teavm_local_10 == teavm_local_4)) {
+      |                     ~               ^               ~
+org/teavm/runtime/GC.java:659:37: note: use '=' to turn this equality comparison into an assignment
+  659 |                 if ((teavm_local_10 == teavm_local_4)) {
+      |                                     ^~
+      |                                     =
+org/teavm/runtime/GC.java:691:41: warning: equality comparison with extraneous parentheses [-Wparentheses-equality]
+  691 |                     if ((teavm_local_10 == teavm_local_4)) {
+      |                          ~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~
+org/teavm/runtime/GC.java:691:41: note: remove extraneous parentheses around the comparison to silence this warning
+  691 |                     if ((teavm_local_10 == teavm_local_4)) {
+      |                         ~               ^               ~
+org/teavm/runtime/GC.java:691:41: note: use '=' to turn this equality comparison into an assignment
+  691 |                     if ((teavm_local_10 == teavm_local_4)) {
+      |                                         ^~
+      |                                         =
+org/teavm/runtime/GC.java:868:41: warning: equality comparison with extraneous parentheses [-Wparentheses-equality]
+  868 |                     if ((teavm_local_18 == TEAVM_FIELD(teavm_local_16, cls_otr_RelocationBlock, fld_end))) {
+      |                          ~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+org/teavm/runtime/GC.java:868:41: note: remove extraneous parentheses around the comparison to silence this warning
+  868 |                     if ((teavm_local_18 == TEAVM_FIELD(teavm_local_16, cls_otr_RelocationBlock, fld_end))) {
+      |                         ~               ^                                                               ~
+org/teavm/runtime/GC.java:868:41: note: use '=' to turn this equality comparison into an assignment
+  868 |                     if ((teavm_local_18 == TEAVM_FIELD(teavm_local_16, cls_otr_RelocationBlock, fld_end))) {
+      |                                         ^~
+      |                                         =
+org/teavm/runtime/GC.java:874:90: warning: equality comparison with extraneous parentheses [-Wparentheses-equality]
+  874 |                     if ((TEAVM_FIELD(teavm_local_20, cls_otr_RelocationBlock, fld_start) == teavm_local_7)) {
+      |                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~
+org/teavm/runtime/GC.java:874:90: note: remove extraneous parentheses around the comparison to silence this warning
+  874 |                     if ((TEAVM_FIELD(teavm_local_20, cls_otr_RelocationBlock, fld_start) == teavm_local_7)) {
+      |                         ~                                                                ^               ~
+org/teavm/runtime/GC.java:874:90: note: use '=' to turn this equality comparison into an assignment
+  874 |                     if ((TEAVM_FIELD(teavm_local_20, cls_otr_RelocationBlock, fld_start) == teavm_local_7)) {
+      |                                                                                          ^~
+      |                                                                                          =
+org/teavm/runtime/GC.java:1112:60: warning: equality comparison with extraneous parentheses [-Wparentheses-equality]
+ 1112 |     if ((TEAVM_FIELD(teavm_local_1, TeaVM_Class, itemType) == NULL)) {
+      |          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~
+org/teavm/runtime/GC.java:1112:60: note: remove extraneous parentheses around the comparison to silence this warning
+ 1112 |     if ((TEAVM_FIELD(teavm_local_1, TeaVM_Class, itemType) == NULL)) {
+      |         ~                                                  ^      ~
+org/teavm/runtime/GC.java:1112:60: note: use '=' to turn this equality comparison into an assignment
+ 1112 |     if ((TEAVM_FIELD(teavm_local_1, TeaVM_Class, itemType) == NULL)) {
+      |                                                            ^~
+      |                                                            =
+org/teavm/runtime/GC.java:1312:33: warning: equality comparison with extraneous parentheses [-Wparentheses-equality]
+ 1312 |             if ((teavm_local_12 == NULL)) {
+      |                  ~~~~~~~~~~~~~~~^~~~~~~
+org/teavm/runtime/GC.java:1312:33: note: remove extraneous parentheses around the comparison to silence this warning
+ 1312 |             if ((teavm_local_12 == NULL)) {
+      |                 ~               ^      ~
+org/teavm/runtime/GC.java:1312:33: note: use '=' to turn this equality comparison into an assignment
+ 1312 |             if ((teavm_local_12 == NULL)) {
+      |                                 ^~
+      |                                 =
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-http\wasi_all.c:142:
+org/teavm/runtime/MarkQueue.java:43:34: warning: equality comparison with extraneous parentheses [-Wparentheses-equality]
+   43 |     if ((sfld_otr_MarkQueue_tail == sfld_otr_MarkQueue_head)) {
+      |          ~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~
+org/teavm/runtime/MarkQueue.java:43:34: note: remove extraneous parentheses around the comparison to silence this warning
+   43 |     if ((sfld_otr_MarkQueue_tail == sfld_otr_MarkQueue_head)) {
+      |         ~                        ^                         ~
+org/teavm/runtime/MarkQueue.java:43:34: note: use '=' to turn this equality comparison into an assignment
+   43 |     if ((sfld_otr_MarkQueue_tail == sfld_otr_MarkQueue_head)) {
+      |                                  ^~
+      |                                  =
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-http\wasi_all.c:164:
+C:\Java\guicedee-wasi-experiment\target\c\c-http\log.c:38:47: warning: passing 'wchar_t *' (aka 'int *') to parameter of type 'char32_t *' (aka 'unsigned int *') converts between pointers to integer types with different sign [-Wpointer-sign]
+   38 |                     s = teavm_utf16ToUtf32(s, out++);
+      |                                               ^~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-http\log.c:13:69: note: passing argument to parameter 'target' here
+   13 |     static char16_t* teavm_utf16ToUtf32(char16_t* source, char32_t* target) {
+      |                                                                     ^
+65 warnings generated.

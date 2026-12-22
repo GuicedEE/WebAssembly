@@ -1,0 +1,20 @@
+[
+  {
+    "artifact": "angular",
+    "head": "b6a918d0176cacfda62a98f38aaea3459e757640",
+    "git_status": "",
+    "java_sources_equal": 73,
+    "jar_equals_target": true,
+    "jar_sha256": "fc51d4dd4b5a0cfd42f1efc0ed260bd93f8151cb143c9befa4d314e88c9feaa1",
+    "sources_sha256": "fc7201fac43faa680ac93c950f6828a25e628ab8947ae00f08a790cca18d4e62"
+  },
+  {
+    "artifact": "typescript-client",
+    "head": "cf2a022178103d344bd6e30ea7b715df7701a138",
+    "git_status": "",
+    "java_sources_equal": 172,
+    "jar_equals_target": true,
+    "jar_sha256": "87414048b52ff1db983e4a23d43b692bc8485c28b9c602cc8b3dc9bba01602d0",
+    "sources_sha256": "644c07126173be30b28decf0c57729328998c104b0f21e12ad798d17d9caf1fe"
+  }
+]

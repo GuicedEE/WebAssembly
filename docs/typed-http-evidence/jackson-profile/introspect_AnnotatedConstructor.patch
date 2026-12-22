@@ -1,0 +1,49 @@
+--- upstream/tools/jackson/databind/introspect/AnnotatedConstructor.java
++++ wasi/tools/jackson/databind/introspect/AnnotatedConstructor.java
+@@ -18,8 +18,8 @@
+     extends AnnotatedWithParams
+ {
+     // Invocation types for the arity-specific handles; constant so no per-use lookup
+-    private static final MethodType INVOKER_NULLARY_TYPE = methodType(Object.class);
+-    private static final MethodType INVOKER_UNARY_TYPE = methodType(Object.class, Object.class);
++    private static final MethodType INVOKER_NULLARY_TYPE = null;
++    private static final MethodType INVOKER_UNARY_TYPE = null;
+ 
+     protected final Constructor<?> _constructor;
+ 
+@@ -121,29 +121,20 @@
+ 
+     @Override
+     public final Object call() throws Exception {
+-        try {
+-            return _invokerNullaryHandle().invokeExact();
+-        } catch (Throwable e) {
+-            throw ClassUtil.sneakyThrow(e);
+-        }
++        try { return _constructor.newInstance(new Object[0]); }
++        catch (java.lang.reflect.InvocationTargetException e) { throw ClassUtil.sneakyThrow(e.getCause()); }
+     }
+ 
+     @Override
+     public final Object call(Object[] args) throws Exception {
+-        try {
+-            return _invokerFixedArityHandle().invokeWithArguments(args);
+-        } catch (Throwable e) {
+-            throw ClassUtil.sneakyThrow(e);
+-        }
++        try { return _constructor.newInstance(args); }
++        catch (java.lang.reflect.InvocationTargetException e) { throw ClassUtil.sneakyThrow(e.getCause()); }
+     }
+ 
+     @Override
+     public final Object call1(Object arg) throws Exception {
+-        try {
+-            return _invokerUnaryHandle().invokeExact(arg);
+-        } catch (Throwable e) {
+-            throw ClassUtil.sneakyThrow(e);
+-        }
++        try { return _constructor.newInstance(new Object[]{arg}); }
++        catch (java.lang.reflect.InvocationTargetException e) { throw ClassUtil.sneakyThrow(e.getCause()); }
+     }
+ 
+     private MethodHandle _invokerNullaryHandle() throws IllegalAccessException {

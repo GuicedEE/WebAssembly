@@ -1,0 +1,72 @@
+[
+  {
+    "method": "GET",
+    "path": "/render/alpha",
+    "headers": {
+      "Connection": "Upgrade, HTTP2-Settings",
+      "Host": "127.0.0.1:59064",
+      "HTTP2-Settings": "AAEAAEAAAAIAAAAAAAMAAAAAAAQBAAAAAAUAAEAAAAYABgAA",
+      "Upgrade": "h2c",
+      "User-Agent": "Java-http-client/25",
+      "Accept": "application/json",
+      "x-probe-token": "a5d26060b7625a9dfbbd7ebc56ff5170"
+    },
+    "body_base64": ""
+  },
+  {
+    "method": "GET",
+    "path": "/render/beta",
+    "headers": {
+      "Connection": "Upgrade, HTTP2-Settings",
+      "Host": "127.0.0.1:59064",
+      "HTTP2-Settings": "AAEAAEAAAAIAAAAAAAMAAAAAAAQBAAAAAAUAAEAAAAYABgAA",
+      "Upgrade": "h2c",
+      "User-Agent": "Java-http-client/25",
+      "Accept": "application/json",
+      "x-probe-token": "a5d26060b7625a9dfbbd7ebc56ff5170"
+    },
+    "body_base64": ""
+  },
+  {
+    "method": "GET",
+    "path": "/render/empty",
+    "headers": {
+      "Connection": "Upgrade, HTTP2-Settings",
+      "Host": "127.0.0.1:59064",
+      "HTTP2-Settings": "AAEAAEAAAAIAAAAAAAMAAAAAAAQBAAAAAAUAAEAAAAYABgAA",
+      "Upgrade": "h2c",
+      "User-Agent": "Java-http-client/25",
+      "Accept": "application/json",
+      "x-probe-token": "a5d26060b7625a9dfbbd7ebc56ff5170"
+    },
+    "body_base64": ""
+  },
+  {
+    "method": "GET",
+    "path": "/render/malformed",
+    "headers": {
+      "Connection": "Upgrade, HTTP2-Settings",
+      "Host": "127.0.0.1:59064",
+      "HTTP2-Settings": "AAEAAEAAAAIAAAAAAAMAAAAAAAQBAAAAAAUAAEAAAAYABgAA",
+      "Upgrade": "h2c",
+      "User-Agent": "Java-http-client/25",
+      "Accept": "application/json",
+      "x-probe-token": "a5d26060b7625a9dfbbd7ebc56ff5170"
+    },
+    "body_base64": ""
+  },
+  {
+    "method": "GET",
+    "path": "/render/alpha",
+    "headers": {
+      "Connection": "Upgrade, HTTP2-Settings",
+      "Host": "127.0.0.1:59064",
+      "HTTP2-Settings": "AAEAAEAAAAIAAAAAAAMAAAAAAAQBAAAAAAUAAEAAAAYABgAA",
+      "Upgrade": "h2c",
+      "User-Agent": "Java-http-client/25",
+      "Accept": "application/json",
+      "x-probe-token": "a5d26060b7625a9dfbbd7ebc56ff5170"
+    },
+    "body_base64": ""
+  }
+]

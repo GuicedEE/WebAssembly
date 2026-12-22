@@ -1,5 +1,10 @@
 # Cooperative class-library continuation
 
+Historical queue/atomic/lock milestone. The later [futures continuation](future-compatibility.md) adds parking,
+real Guava future tests and a separate compiler backport. The [metadata continuation](metadata-compatibility.md)
+records the then-current Guice compiler blocker; the [coroutine repair](coroutine-compatibility.md) subsequently
+passes constructor injection in Wasmtime. The Windows/Linux results below remain evidence for the earlier source revision.
+
 The optional `wasi-classlib` artifact supplies three small Java-library implementations needed by Guava:
 `ConcurrentLinkedQueue`, `AtomicReferenceArray`, and a restricted `ReentrantLock` with the `Lock` interface.
 They execute in the existing TeaVM 0.16 C → wasi-sdk 34 → Wasmtime route. No existing framework source was changed.
@@ -57,7 +62,7 @@ in this separate profile. The original full Guice/interception probe is retained
 
 ## Remaining work
 
-The current graph still reports:
+At this milestone, the graph still reported (see the futures continuation for the current list):
 
 - Generic superclass/interface metadata, annotated types/parameters, reflection parameter objects and annotation defaults.
 - `Future`/`ListenableFuture` support, `LockSupport` parking, and Guava's reachable `Unsafe` implementation.

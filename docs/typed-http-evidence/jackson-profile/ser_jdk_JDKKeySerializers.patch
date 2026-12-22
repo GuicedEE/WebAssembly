@@ -1,0 +1,17 @@
+--- upstream/tools/jackson/databind/ser/jdk/JDKKeySerializers.java
++++ wasi/tools/jackson/databind/ser/jdk/JDKKeySerializers.java
+@@ -203,12 +203,8 @@
+         // Locales may give same tag. So only use tag if it maps back to the same Locale;
+         // otherwise fall back to `toString()` ("en_USA"), which key deserializer also accepts.
+         private static String _localeToKey(Locale loc) {
+-            String tag = JDKStringLikeSerializer.localeToString(loc);
+-            if (tag.isEmpty() || Locale.forLanguageTag(tag).equals(loc)) {
+-                return tag;
+-            }
+-            return loc.toString();
+-        }
++        throw new UnsupportedOperationException("Locale map keys outside WASI DTO profile");
++    }
+     }
+ 
+     /**

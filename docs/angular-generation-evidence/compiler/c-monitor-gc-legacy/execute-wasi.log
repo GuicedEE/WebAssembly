@@ -1,0 +1,28 @@
+WASI_CLASS_ROOTS before=132 after=132 expected=132
+WASI_GC_COLLECTION
+	at java.lang.Object.monitorExitSync(TObject.java:85)
+	at com.guicedee.wasi.experiment.MonitorGcProbe.main(MonitorGcProbe.java:20)
+	at org.teavm.runtime.Fiber.lambda$startMain$0(Fiber.java:332)
+	at org.teavm.runtime.Fiber$startMain$lambda$_38_0.run(Fiber.java:332)
+	at org.teavm.runtime.Fiber.start(Fiber.java:341)
+	at org.teavm.runtime.Fiber.start(Fiber.java:328)
+	at org.teavm.runtime.Fiber.startMain(Fiber.java:332)
+Error: failed to run main module `C:\Java\guicedee-wasi-experiment\target\c\c-monitor-gc-legacy\c-monitor-gc-legacy.wasm`
+
+Caused by:
+    0: failed to invoke command default
+    1: error while executing at wasm backtrace:
+    0:  0x1e802 - c-monitor-gc-legacy.wasm!abort
+    1:   0x1b41 - c-monitor-gc-legacy.wasm!meth_otr_ExceptionHandling_throwException
+    2:   0x6125 - c-monitor-gc-legacy.wasm!meth_jl_Object_monitorExitSync
+    3:   0x55da - c-monitor-gc-legacy.wasm!meth_cgwe_MonitorGcProbe_main
+    4:  0x182e0 - c-monitor-gc-legacy.wasm!meth_otr_Fiber_startMain_lambda__38_0_run
+    5:  0x17c98 - c-monitor-gc-legacy.wasm!meth_otr_Fiber_start_0
+    6:  0x17be4 - c-monitor-gc-legacy.wasm!meth_otr_Fiber_start
+    7:  0x17eb9 - c-monitor-gc-legacy.wasm!meth_otr_Fiber_startMain
+    8:  0x1dd76 - c-monitor-gc-legacy.wasm!main
+    9:  0x1e6a9 - c-monitor-gc-legacy.wasm!__main_void
+   10:    0x666 - c-monitor-gc-legacy.wasm!_start
+note: using the `WASMTIME_BACKTRACE_DETAILS=1` environment variable may show more debugging information
+    2: wasm trap: wasm `unreachable` instruction executed
+

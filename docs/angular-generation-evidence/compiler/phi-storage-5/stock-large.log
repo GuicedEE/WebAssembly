@@ -1,0 +1,4 @@
+Exception in thread "main" java.lang.OutOfMemoryError: Java heap space
+	at org.teavm.model.util.PhiUpdater.updatePhis(PhiUpdater.java:163)
+	at org.teavm.model.util.PhiUpdater.updatePhis(PhiUpdater.java:122)
+	at PhiStorageProbe.main(PhiStorageProbe.java:81)

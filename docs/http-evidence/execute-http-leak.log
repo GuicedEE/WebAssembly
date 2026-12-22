@@ -1,0 +1,79 @@
+HTTP_RESULT path=/get?name=a%20b&n=42 outcome=0 status=200 error=-1 bytes=38 live=0 peak=6 ms=2
+HTTP_RESULT path=/post outcome=0 status=201 error=-1 bytes=71 live=0 peak=6 ms=0
+HTTP_RESULT path=/empty outcome=0 status=204 error=-1 bytes=0 live=0 peak=6 ms=0
+WASI_HTTP_GET_POST_OK
+HTTP_RESULT path=/status/404 outcome=0 status=404 error=-1 bytes=9 live=0 peak=6 ms=0
+HTTP_RESULT path=/get?name=a%20b&n=42 outcome=0 status=200 error=-1 bytes=38 live=0 peak=6 ms=0
+HTTP_RESULT path=/status/500 outcome=0 status=500 error=-1 bytes=9 live=0 peak=6 ms=0
+HTTP_RESULT path=/get?name=a%20b&n=42 outcome=0 status=200 error=-1 bytes=38 live=0 peak=6 ms=0
+HTTP_RESULT path=/refused outcome=1 status=0 error=6 bytes=0 live=0 peak=3 ms=2028
+HTTP_RESULT path=/get?name=a%20b&n=42 outcome=0 status=200 error=-1 bytes=38 live=0 peak=6 ms=0
+HTTP_RESULT path=/slow-headers outcome=4 status=0 error=-1 bytes=0 live=0 peak=3 ms=214
+HTTP_RESULT path=/get?name=a%20b&n=42 outcome=0 status=200 error=-1 bytes=38 live=0 peak=6 ms=1
+HTTP_RESULT path=/slow-body outcome=4 status=200 error=-1 bytes=2 live=0 peak=6 ms=215
+HTTP_RESULT path=/get?name=a%20b&n=42 outcome=0 status=200 error=-1 bytes=38 live=0 peak=6 ms=0
+HTTP_RESULT path=/large outcome=3 status=200 error=-1 bytes=0 live=0 peak=6 ms=0
+HTTP_RESULT path=/get?name=a%20b&n=42 outcome=0 status=200 error=-1 bytes=38 live=0 peak=6 ms=0
+HTTP_STREAM_ERROR hyper error: error reading a body from connection
+HTTP_RESULT path=/truncated outcome=1 status=200 error=-1 bytes=2 live=0 peak=6 ms=0
+HTTP_RESULT path=/get?name=a%20b&n=42 outcome=0 status=200 error=-1 bytes=38 live=0 peak=6 ms=0
+WASI_HTTP_FAILURE_RECOVERY_OK
+HTTP_RESULT path=/status/404 outcome=0 status=404 error=-1 bytes=9 live=0 peak=6 ms=0
+HTTP_RESULT path=/get?name=a%20b&n=42 outcome=0 status=200 error=-1 bytes=38 live=0 peak=6 ms=0
+HTTP_RESULT path=/status/500 outcome=0 status=500 error=-1 bytes=9 live=0 peak=6 ms=0
+HTTP_RESULT path=/get?name=a%20b&n=42 outcome=0 status=200 error=-1 bytes=38 live=0 peak=6 ms=0
+HTTP_RESULT path=/refused outcome=1 status=0 error=6 bytes=0 live=0 peak=3 ms=2045
+HTTP_RESULT path=/get?name=a%20b&n=42 outcome=0 status=200 error=-1 bytes=38 live=0 peak=6 ms=0
+HTTP_RESULT path=/slow-headers outcome=4 status=0 error=-1 bytes=0 live=0 peak=3 ms=201
+HTTP_RESULT path=/get?name=a%20b&n=42 outcome=0 status=200 error=-1 bytes=38 live=0 peak=6 ms=0
+HTTP_RESULT path=/slow-body outcome=4 status=200 error=-1 bytes=2 live=0 peak=6 ms=201
+HTTP_RESULT path=/get?name=a%20b&n=42 outcome=0 status=200 error=-1 bytes=38 live=0 peak=6 ms=0
+HTTP_RESULT path=/large outcome=3 status=200 error=-1 bytes=0 live=0 peak=6 ms=0
+HTTP_RESULT path=/get?name=a%20b&n=42 outcome=0 status=200 error=-1 bytes=38 live=0 peak=6 ms=0
+HTTP_STREAM_ERROR hyper error: error reading a body from connection
+HTTP_RESULT path=/truncated outcome=1 status=200 error=-1 bytes=2 live=0 peak=6 ms=13
+HTTP_RESULT path=/get?name=a%20b&n=42 outcome=0 status=200 error=-1 bytes=38 live=0 peak=6 ms=0
+HTTP_RESULT path=/status/404 outcome=0 status=404 error=-1 bytes=9 live=0 peak=6 ms=0
+HTTP_RESULT path=/get?name=a%20b&n=42 outcome=0 status=200 error=-1 bytes=38 live=0 peak=6 ms=0
+HTTP_RESULT path=/status/500 outcome=0 status=500 error=-1 bytes=9 live=0 peak=6 ms=0
+HTTP_RESULT path=/get?name=a%20b&n=42 outcome=0 status=200 error=-1 bytes=38 live=0 peak=6 ms=0
+HTTP_RESULT path=/refused outcome=1 status=0 error=6 bytes=0 live=0 peak=3 ms=2020
+HTTP_RESULT path=/get?name=a%20b&n=42 outcome=0 status=200 error=-1 bytes=38 live=0 peak=6 ms=0
+HTTP_RESULT path=/slow-headers outcome=4 status=0 error=-1 bytes=0 live=0 peak=3 ms=203
+HTTP_RESULT path=/get?name=a%20b&n=42 outcome=0 status=200 error=-1 bytes=38 live=0 peak=6 ms=0
+HTTP_RESULT path=/slow-body outcome=4 status=200 error=-1 bytes=2 live=0 peak=6 ms=215
+HTTP_RESULT path=/get?name=a%20b&n=42 outcome=0 status=200 error=-1 bytes=38 live=0 peak=6 ms=0
+HTTP_RESULT path=/large outcome=3 status=200 error=-1 bytes=0 live=0 peak=6 ms=0
+HTTP_RESULT path=/get?name=a%20b&n=42 outcome=0 status=200 error=-1 bytes=38 live=0 peak=6 ms=0
+HTTP_STREAM_ERROR hyper error: error reading a body from connection
+HTTP_RESULT path=/truncated outcome=1 status=200 error=-1 bytes=2 live=0 peak=6 ms=0
+HTTP_RESULT path=/get?name=a%20b&n=42 outcome=0 status=200 error=-1 bytes=38 live=0 peak=6 ms=0
+HTTP_RESULT path=/status/404 outcome=0 status=404 error=-1 bytes=9 live=0 peak=6 ms=0
+HTTP_RESULT path=/get?name=a%20b&n=42 outcome=0 status=200 error=-1 bytes=38 live=0 peak=6 ms=0
+HTTP_RESULT path=/status/500 outcome=0 status=500 error=-1 bytes=9 live=0 peak=6 ms=0
+HTTP_RESULT path=/get?name=a%20b&n=42 outcome=0 status=200 error=-1 bytes=38 live=0 peak=6 ms=0
+HTTP_RESULT path=/refused outcome=1 status=0 error=6 bytes=0 live=0 peak=3 ms=2048
+Error: failed to run main module `C:\Java\guicedee-wasi-experiment\target\c\c-http\http-leak.wasm`
+
+Caused by:
+    0: failed to invoke `run` function
+    1: error while executing at wasm backtrace:
+    0:  0x9d480 - wit-component:shim!indirect-wasi:io/poll@0.2.0-poll
+    1:  0x2e0b3 - http-leak-core.wasm!wasi_io_poll_poll
+    2:  0x2dcab - http-leak-core.wasm!wait_ready
+    3:  0x2d75a - http-leak-core.wasm!guicedee_http_exchange
+    4:   0x6277 - http-leak-core.wasm!meth_cgwe_HttpProbe_request
+    5:   0x7f4a - http-leak-core.wasm!meth_cgwe_HttpProbe_ok
+    6:   0x8e80 - http-leak-core.wasm!meth_cgwe_HttpProbe_failures
+    7:   0x9ca1 - http-leak-core.wasm!meth_cgwe_HttpProbe_main
+    8:  0x26a18 - http-leak-core.wasm!meth_otr_Fiber_startMain_lambda__38_0_run
+    9:  0x26745 - http-leak-core.wasm!meth_otr_Fiber_start_0
+   10:  0x26691 - http-leak-core.wasm!meth_otr_Fiber_start
+   11:  0x26966 - http-leak-core.wasm!meth_otr_Fiber_startMain
+   12:  0x2c769 - http-leak-core.wasm!main
+   13:  0x2fdd9 - http-leak-core.wasm!__main_void
+   14:   0x28e7 - http-leak-core.wasm!_start
+   15:  0x9b5d2 - wit-component:adapter:wasi_snapshot_preview1!wasi:cli/run@0.2.12#run
+note: using the `WASMTIME_BACKTRACE_DETAILS=1` environment variable may show more debugging information
+    2: cannot lend resource: store handle limit exceeded
+

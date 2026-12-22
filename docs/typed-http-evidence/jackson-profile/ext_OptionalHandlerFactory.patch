@@ -1,0 +1,81 @@
+--- upstream/tools/jackson/databind/ext/OptionalHandlerFactory.java
++++ wasi/tools/jackson/databind/ext/OptionalHandlerFactory.java
+@@ -22,7 +22,7 @@
+     // // Since 2.7, we will assume DOM classes are always found, both due to JDK 1.6 minimum
+     // // and because Android (and presumably GAE) have these classes
+ 
+-    private final static Class<?> CLASS_DOM_NODE = org.w3c.dom.Node.class;
++    private final static Class<?> CLASS_DOM_NODE = null;
+ 
+     public final static OptionalHandlerFactory instance = new OptionalHandlerFactory();
+ 
+@@ -37,55 +37,16 @@
+ 
+     public ValueSerializer<?> findSerializer(SerializationConfig config, JavaType type)
+     {
+-        final Class<?> rawType = type.getRawClass();
+-        if (_IsXOfY(rawType, CLASS_DOM_NODE)) {
+-            return new DOMSerializer();
+-        }
+-
+-        String className = rawType.getName();
+-        if (className.startsWith(PACKAGE_PREFIX_JAVAX_XML)
+-                || hasSuperClassStartingWith(rawType, PACKAGE_PREFIX_JAVAX_XML)) {
+-            if (Duration.class.isAssignableFrom(rawType)) {
+-                return ToStringSerializer.instance;
+-            }
+-            if (QName.class.isAssignableFrom(rawType)) {
+-                return QNameSerializer.instance;
+-            }
+-            if (XMLGregorianCalendar.class.isAssignableFrom(rawType)) {
+-                return XMLGregorianCalendarSerializer.instance;
+-            }
+-        }
+-        return JavaSqlTypeHandlerFactory.instance.findSerializer(config, type);
++        guard(type.getRawClass()); return null;
+     }
+ 
+     public ValueDeserializer<?> findDeserializer(DeserializationConfig config, JavaType type)
+     {
+-        final Class<?> rawType = type.getRawClass();
+-        if (_IsXOfY(rawType, CLASS_DOM_NODE)) {
+-            return DOMDeserializer.findDeserializer(rawType);
+-        }
+-        String className = rawType.getName();
+-        if (className.startsWith(PACKAGE_PREFIX_JAVAX_XML)
+-                || hasSuperClassStartingWith(rawType, PACKAGE_PREFIX_JAVAX_XML)) {
+-            return CoreXMLDeserializers.findBeanDeserializer(config, type);
+-        }
+-        return JavaSqlTypeHandlerFactory.instance.findDeserializer(config, type);
++        guard(type.getRawClass()); return null;
+     }
+ 
+     public boolean hasDeserializerFor(Class<?> valueType) {
+-        // 23-Jul-2026, tatu: [databind#6113] No separate `Document` check needed
+-        //    (unlike in `findDeserializer()`, which returns differing handlers):
+-        //    `Document` is a subtype of `Node` so this covers both
+-        if (_IsXOfY(valueType, CLASS_DOM_NODE)) {
+-            return true;
+-        }
+-        String className = valueType.getName();
+-
+-        if (className.startsWith(PACKAGE_PREFIX_JAVAX_XML)
+-                || hasSuperClassStartingWith(valueType, PACKAGE_PREFIX_JAVAX_XML)) {
+-            return CoreXMLDeserializers.hasDeserializerFor(valueType);
+-        }
+-        return JavaSqlTypeHandlerFactory.instance.hasDeserializerFor(valueType);
++        guard(valueType); return false;
+     }
+ 
+     private boolean _IsXOfY(Class<?> valueType, Class<?> expType) {
+@@ -116,4 +77,9 @@
+         }
+         return false;
+     }
+-}
++    private static void guard(Class<?> type) {
++        String n = type.getName();
++        if (n.startsWith("javax.xml.") || n.startsWith("org.w3c.") || n.startsWith("java.sql.") || n.startsWith("java.time."))
++            throw new UnsupportedOperationException("Outside WASI Jackson DTO profile: " + n);
++    }
++}

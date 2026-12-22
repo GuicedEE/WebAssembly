@@ -1,0 +1,17 @@
+❯ Building...
+✔ Building...
+Application bundle generation failed. [1.223 seconds] - 2026-11-16T18:42:18.672Z
+
+X [ERROR] TS2339: Property 'missingCounter' does not exist on type 'AngularInventory'. [plugin angular-compiler]
+
+    C:/Java/guicedee-wasi-experiment/target/angular-host/src/generated/AngularInventory.html:3:71:
+      3 │ ... id="increment" type="button">Clicks: {{ missingCounter }}</button>
+        ╵                                             ~~~~~~~~~~~~~~
+
+  Error occurs in the template of component AngularInventory.
+
+    C:/Java/guicedee-wasi-experiment/target/angular-host/src/generated/AngularInventory.ts:7:13:
+      7 │   templateUrl:'./AngularInventory.html',
+        ╵               ~~~~~~~~~~~~~~~~~~~~~~~~~
+
+

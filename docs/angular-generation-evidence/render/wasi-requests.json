@@ -1,0 +1,57 @@
+[
+  {
+    "method": "GET",
+    "path": "/render/alpha",
+    "headers": {
+      "host": "127.0.0.1:63975",
+      "x-probe-token": "4a1837da33206ff4c129a8ed4fc5f51a",
+      "accept": "application/json",
+      "content-length": "0"
+    },
+    "body_base64": ""
+  },
+  {
+    "method": "GET",
+    "path": "/render/beta",
+    "headers": {
+      "host": "127.0.0.1:63975",
+      "x-probe-token": "4a1837da33206ff4c129a8ed4fc5f51a",
+      "accept": "application/json",
+      "content-length": "0"
+    },
+    "body_base64": ""
+  },
+  {
+    "method": "GET",
+    "path": "/render/empty",
+    "headers": {
+      "host": "127.0.0.1:63975",
+      "x-probe-token": "4a1837da33206ff4c129a8ed4fc5f51a",
+      "accept": "application/json",
+      "content-length": "0"
+    },
+    "body_base64": ""
+  },
+  {
+    "method": "GET",
+    "path": "/render/malformed",
+    "headers": {
+      "host": "127.0.0.1:63975",
+      "x-probe-token": "4a1837da33206ff4c129a8ed4fc5f51a",
+      "accept": "application/json",
+      "content-length": "0"
+    },
+    "body_base64": ""
+  },
+  {
+    "method": "GET",
+    "path": "/render/alpha",
+    "headers": {
+      "host": "127.0.0.1:63975",
+      "x-probe-token": "4a1837da33206ff4c129a8ed4fc5f51a",
+      "accept": "application/json",
+      "content-length": "0"
+    },
+    "body_base64": ""
+  }
+]

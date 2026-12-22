@@ -1,0 +1,20 @@
+{
+  "version": "0.16.0-guicedee-wasi-2",
+  "original_jar_sha256": "c94539912c1b951fa741aecfcb6b4acad75c2e2360dc8859b1edd0c44175608a",
+  "original_sources_sha256": "687cabf23e0d17a15be30fbc070809c2931714340aca224120fe31579f95519b",
+  "upstream_reference": "5e8f489fa49676ca166bd98625ac8a65dc44c883",
+  "fixes": [
+    "upstream: entry-block coroutine liveness",
+    "local: restore SSA before irreducible-graph cloning"
+  ],
+  "patched_source_sha256": "ec17382b91d91860a78cc1684c0f5b48fe9a67bf2f7413a70a08773cdcd008fd",
+  "patched_sources_sha256": {
+    "org\\teavm\\backend\\lowlevel\\transform\\CoroutineTransformation.java": "ec17382b91d91860a78cc1684c0f5b48fe9a67bf2f7413a70a08773cdcd008fd"
+  },
+  "patched_jar_sha256": "f7516ee6be9959ecacc1b486c3f1b4d60afcbb3a306ee5a0bc796d796ea6a91f",
+  "replacement_classes": [
+    "org/teavm/backend/lowlevel/transform/CoroutineTransformation$1.class",
+    "org/teavm/backend/lowlevel/transform/CoroutineTransformation$SplittingBackend.class",
+    "org/teavm/backend/lowlevel/transform/CoroutineTransformation.class"
+  ]
+}

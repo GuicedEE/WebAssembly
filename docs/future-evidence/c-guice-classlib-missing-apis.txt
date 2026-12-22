@@ -1,0 +1,11 @@
+[ERROR] Method java.lang.reflect.Constructor.getAnnotatedParameterTypes()[Ljava/lang/reflect/AnnotatedType; was not found
+[ERROR] Method java.lang.Class.getGenericInterfaces()[Ljava/lang/reflect/Type; was not found
+[ERROR] Method java.lang.Class.getGenericSuperclass()Ljava/lang/reflect/Type; was not found
+[ERROR] Method java.util.concurrent.ConcurrentHashMap.newKeySet()Ljava/util/concurrent/ConcurrentHashMap$KeySetView; was not found
+[ERROR] Method java.lang.reflect.Field.getAnnotatedType()Ljava/lang/reflect/AnnotatedType; was not found
+[ERROR] Method java.lang.reflect.Method.getAnnotatedParameterTypes()[Ljava/lang/reflect/AnnotatedType; was not found
+[ERROR] Method java.lang.Class.getAnnotatedSuperclass()Ljava/lang/reflect/AnnotatedType; was not found
+[ERROR] Method java.lang.reflect.Constructor.getParameters()[Ljava/lang/reflect/Parameter; was not found
+[ERROR] Class java.lang.reflect.Parameter was not found
+[ERROR] Method java.lang.reflect.Method.getParameters()[Ljava/lang/reflect/Parameter; was not found
+[ERROR] Method java.lang.reflect.Method.getDefaultValue()Ljava/lang/Object; was not found

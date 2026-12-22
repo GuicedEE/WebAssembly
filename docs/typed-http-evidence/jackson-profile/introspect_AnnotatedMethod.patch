@@ -1,0 +1,73 @@
+--- upstream/tools/jackson/databind/introspect/AnnotatedMethod.java
++++ wasi/tools/jackson/databind/introspect/AnnotatedMethod.java
+@@ -21,8 +21,8 @@
+     extends AnnotatedWithParams
+ {
+     // Invocation types for the arity-specific handles; constant so no per-use lookup
+-    private static final MethodType INVOKER_NULLARY_TYPE = methodType(Object.class);
+-    private static final MethodType INVOKER_UNARY_TYPE = methodType(Object.class, Object.class);
++    private static final MethodType INVOKER_NULLARY_TYPE = null;
++    private static final MethodType INVOKER_UNARY_TYPE = null;
+ 
+     final protected transient Method _method;
+ 
+@@ -101,49 +101,30 @@
+ 
+     @Override
+     public final Object call() throws Exception {
+-        try {
+-            return _invokerNullaryHandle().invokeExact();
+-        } catch (final Throwable e) {
+-            throw sneakyThrow(e);
+-        }
++        try { return _method.invoke(null, new Object[0]); }
++        catch (java.lang.reflect.InvocationTargetException e) { throw ClassUtil.sneakyThrow(e.getCause()); }
+     }
+ 
+     @Override
+     public final Object call(Object[] args) throws Exception {
+-        try {
+-            return _invokerFixedArityHandle().invokeWithArguments(args);
+-        } catch (final Throwable e) {
+-            throw sneakyThrow(e);
+-        }
++        try { return _method.invoke(null, args); }
++        catch (java.lang.reflect.InvocationTargetException e) { throw ClassUtil.sneakyThrow(e.getCause()); }
+     }
+ 
+     @Override
+     public final Object call1(Object arg) throws Exception {
+-        try {
+-            return _invokerUnaryHandle().invokeExact(arg);
+-        } catch (final Throwable e) {
+-            throw sneakyThrow(e);
+-        }
++        try { return _method.invoke(null, new Object[]{arg}); }
++        catch (java.lang.reflect.InvocationTargetException e) { throw ClassUtil.sneakyThrow(e.getCause()); }
+     }
+ 
+     public final Object callOn(Object pojo) throws Exception {
+-        try {
+-            return _invokerUnaryHandle().invokeExact(pojo);
+-        } catch (Throwable e) {
+-            throw sneakyThrow(e);
+-        }
++        try { return _method.invoke(pojo, new Object[0]); }
++        catch (java.lang.reflect.InvocationTargetException e) { throw ClassUtil.sneakyThrow(e.getCause()); }
+     }
+ 
+     public final Object callOnWith(Object pojo, Object... args) throws Exception {
+-        try {
+-            MethodHandle invoker = _invokerFixedArityHandle();
+-            if (!Modifier.isStatic(_method.getModifiers())) {
+-                invoker = invoker.bindTo(pojo);
+-            }
+-            return invoker.invokeWithArguments(args);
+-        } catch (Throwable e) {
+-            throw sneakyThrow(e);
+-        }
++        try { return _method.invoke(pojo, args); }
++        catch (java.lang.reflect.InvocationTargetException e) { throw ClassUtil.sneakyThrow(e.getCause()); }
+     }
+ 
+     private MethodHandle _invokerNullaryHandle() throws IllegalAccessException {

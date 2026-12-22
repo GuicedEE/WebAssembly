@@ -1,0 +1,41 @@
+[WARNING] Detected deprecated option use in CLI
+[WARNING] The option -gs,--global-settings is deprecated and will be removed in a future version since Maven 4.0.0
+[INFO] Scanning for projects...
+[WARNING] The top project (C:\Java\guicedee-wasi-experiment\classlib\pom.xml) cannot be found in the reactor from root project (C:\Java\guicedee-wasi-experiment\pom.xml). Make sure the root directory is correct (a missing '.mvn' directory in the root project is the most common cause) and the project is correctly included in the reactor (missing activated profiles, command line options, etc.). For this build, the top project will be used as the root project.
+[INFO] 
+[INFO] --------------< com.guicedee.experimental:wasi-classlib >---------------
+[INFO] Building wasi-classlib 0.1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] Loaded 24506 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[INFO] Loaded 64 auto-discovered prefixes for remote repository apache.snapshots (prefixes-apache.snapshots.txt)
+[WARNING] Version not locked for default bindings plugins [maven-surefire-plugin], you should define versions in pluginManagement section of your pom.xml or parent
+[INFO] 
+[INFO] --- resources:3.5.0:resources (default-resources) @ wasi-classlib ---
+[INFO] skip non existing resourceDirectory C:\Java\guicedee-wasi-experiment\classlib\src\main\resources
+[INFO] 
+[INFO] --- compiler:3.14.1:compile (default-compile) @ wasi-classlib ---
+[INFO] Loaded 64 auto-discovered prefixes for remote repository apache.snapshots (prefixes-apache.snapshots.txt)
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ wasi-classlib ---
+[INFO] skip non existing resourceDirectory C:\Java\guicedee-wasi-experiment\classlib\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.14.1:testCompile (default-testCompile) @ wasi-classlib ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] --- surefire:3.6.0:test (default-test) @ wasi-classlib ---
+[INFO] Tests are skipped.
+[INFO] 
+[INFO] --- jar:3.4.2:jar (default-jar) @ wasi-classlib ---
+[INFO] 
+[INFO] --- install:3.1.4:install (default-install) @ wasi-classlib ---
+[INFO] Installing C:\Java\guicedee-wasi-experiment\classlib\target\wasi-classlib-0.1.0-SNAPSHOT.jar to C:\Java\guicedee-wasi-experiment\.cache\m2\com\guicedee\experimental\wasi-classlib\0.1.0-SNAPSHOT\wasi-classlib-0.1.0-SNAPSHOT.jar
+[INFO] Installing C:\Java\guicedee-wasi-experiment\classlib\pom.xml to C:\Java\guicedee-wasi-experiment\.cache\m2\com\guicedee\experimental\wasi-classlib\0.1.0-SNAPSHOT\wasi-classlib-0.1.0-SNAPSHOT-build.pom
+[INFO] Installing C:\Java\guicedee-wasi-experiment\classlib\target\consumer-6787614791651860039.pom to C:\Java\guicedee-wasi-experiment\.cache\m2\com\guicedee\experimental\wasi-classlib\0.1.0-SNAPSHOT\wasi-classlib-0.1.0-SNAPSHOT.pom
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  1.820 s
+[INFO] Finished at: 2026-11-16T17:01:25+02:00
+[INFO] ------------------------------------------------------------------------

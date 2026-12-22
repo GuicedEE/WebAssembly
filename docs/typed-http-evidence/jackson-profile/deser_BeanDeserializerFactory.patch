@@ -1,0 +1,20 @@
+--- upstream/tools/jackson/databind/deser/BeanDeserializerFactory.java
++++ wasi/tools/jackson/databind/deser/BeanDeserializerFactory.java
+@@ -159,16 +159,7 @@
+             BeanDescription.Supplier valueBeanDescRef,
+             Class<?> builderClass)
+     {
+-        // First: need a BeanDescription for builder class
+-        JavaType builderType;
+-        if (ctxt.isEnabled(MapperFeature.INFER_BUILDER_TYPE_BINDINGS)) {
+-            builderType = ctxt.getTypeFactory().constructParametricType(builderClass, valueType.getBindings());
+-        } else {
+-            builderType = ctxt.constructType(builderClass);
+-        }
+-        BeanDescription.Supplier builderDescRef = ctxt.lazyIntrospectBeanDescriptionForBuilder(builderType,
+-                valueBeanDescRef.get());
+-        return buildBuilderBasedDeserializer(ctxt, valueType, builderDescRef, valueBeanDescRef);
++        throw new UnsupportedOperationException("Builder DTOs outside WASI Jackson profile");
+     }
+ 
+     /**

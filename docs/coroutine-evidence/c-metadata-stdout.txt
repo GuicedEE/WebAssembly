@@ -1,0 +1,2 @@
+WASI_METADATA_OK inheritance interfaces owner wildcard variable type-literal
+WASI_METADATA_LIMITS_OK unavailable metadata rejected

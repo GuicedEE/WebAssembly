@@ -1,0 +1,49 @@
+[FINE] Module execution: 4ms
+[FINE] Interceptors creation: 0ms
+[FINE] TypeListeners & ProvisionListener creation: 0ms
+[FINE] Scopes creation: 0ms
+[FINE] Converters creation: 0ms
+[FINE] Binding creation: 0ms
+[FINE] Module annotated method scanners creation: 0ms
+[FINE] Private environment creation: 0ms
+[FINE] Injector construction: 0ms
+[FINE] Binding initialization: 0ms
+[FINE] Binding indexing: 0ms
+[FINE] Collecting injection requests: 0ms
+[FINE] Binding validation: 0ms
+[FINE] Static validation: 0ms
+[FINE] Instance member validation: 0ms
+[FINE] Provider verification: 0ms
+[FINE] Delayed Binding initialization: 0ms
+[FINE] Static member injection: 0ms
+[FINE] Instance injection: 0ms
+[FINE] Preloading singletons: 0ms
+TYPED_HTTP_RESULT path=/render/alpha outcome=0 status=200 live=0
+Error: failed to run main module `C:\Java\guicedee-wasi-experiment\target\c\c-jwebmp-render\render.wasm`
+
+Caused by:
+    0: failed to invoke `run` function
+    1: error while executing at wasm backtrace:
+    0: 0x143cb42 - render-core.wasm!meth_otrr_AnnotationInfoUtil_createAnnotation
+    1: 0x27bf5c - render-core.wasm!meth_jl_Class_getDeclaredAnnotations
+    2: 0x2711de - render-core.wasm!meth_jl_Class_getAnnotations
+    3: 0x13b4af3 - render-core.wasm!meth_cjchc_CSSPropertiesFactory_getAllAppliedCSSAnnotations
+    4: 0x13b47e2 - render-core.wasm!meth_cjchc_CSSPropertiesFactory_getCSS
+    5: 0x13ee753 - render-core.wasm!meth_cjchcc_CSSComposer_addComponent_0
+    6: 0x13fa2b0 - render-core.wasm!meth_cjchcc_CSSComposer_lambda_addComponent_0
+    7: 0x13fa8ce - render-core.wasm!meth_cjchcc_CSSComposer_addComponent_lambda__1_0_accept_0
+    8: 0x13fa6f1 - render-core.wasm!meth_cjchcc_CSSComposer_addComponent_lambda__1_0_accept
+    9:  0xb1131 - render-core.wasm!meth_jl_Iterable_forEach
+   10: 0x13ec2cf - render-core.wasm!meth_cjchcc_CSSComposer_addComponent
+   11: 0x134b4b7 - render-core.wasm!meth_cjcb_ComponentStyleBase_renderCss_0
+   12: 0x133b2cc - render-core.wasm!meth_cjcb_ComponentStyleBase_renderCss
+   13: 0x132e870 - render-core.wasm!meth_cgwr_InventoryRenderer_render
+   14: 0x1355e6f - render-core.wasm!meth_cgwr_RenderingApplication_render
+   15: 0x1358558 - render-core.wasm!meth_cgwr_RenderingApplication_run
+   16: 0x135b573 - render-core.wasm!meth_cgwr_WasiRenderingProbe_main
+   17: 0x16e0251 - render-core.wasm!meth_otr_Fiber_lambda_startMain_0
+   18: 0x16e0bd7 - render-core.wasm!meth_otr_Fiber_startMain_lambda__38_0_run
+   19: 0x16dff2d - render-core.wasm!meth_otr_Fiber_start_0
+note: using the `WASMTIME_BACKTRACE_DETAILS=1` environment variable may show more debugging information
+    2: wasm trap: uninitialized element
+

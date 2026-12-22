@@ -1,0 +1,171 @@
+{
+  "status": "PASS",
+  "deployment": false,
+  "node_compilation_location": "host",
+  "steps": [
+    {
+      "name": "node-version",
+      "exit_code": 0
+    },
+    {
+      "name": "npm-version",
+      "exit_code": 0
+    },
+    {
+      "name": "npm-ci",
+      "exit_code": 0
+    },
+    {
+      "name": "npm-peer-resolution",
+      "exit_code": 0
+    },
+    {
+      "name": "jvm-alpha-typescript",
+      "exit_code": 0
+    },
+    {
+      "name": "jvm-alpha-angular-aot",
+      "exit_code": 0
+    },
+    {
+      "name": "wasi-beta-typescript",
+      "exit_code": 0
+    },
+    {
+      "name": "wasi-beta-angular-aot",
+      "exit_code": 0
+    },
+    {
+      "name": "wasi-empty-typescript",
+      "exit_code": 0
+    },
+    {
+      "name": "wasi-empty-angular-aot",
+      "exit_code": 0
+    },
+    {
+      "name": "wasi-alpha-typescript",
+      "exit_code": 0
+    },
+    {
+      "name": "wasi-alpha-angular-aot",
+      "exit_code": 0
+    },
+    {
+      "name": "negative-template",
+      "exit_code": 1
+    },
+    {
+      "name": "negative-typescript",
+      "exit_code": 2
+    }
+  ],
+  "browser": {
+    "jvm-alpha": {
+      "status": "PASS",
+      "dto_items": 2,
+      "ngOnInit": true,
+      "click_updates": 2,
+      "typed_css": true,
+      "ngOnDestroy": true,
+      "dom_released": true,
+      "errors": []
+    },
+    "wasi-beta": {
+      "status": "PASS",
+      "dto_items": 1,
+      "ngOnInit": true,
+      "click_updates": 2,
+      "typed_css": true,
+      "ngOnDestroy": true,
+      "dom_released": true,
+      "errors": []
+    },
+    "wasi-empty": {
+      "status": "PASS",
+      "dto_items": 0,
+      "ngOnInit": true,
+      "click_updates": 2,
+      "typed_css": true,
+      "ngOnDestroy": true,
+      "dom_released": true,
+      "errors": []
+    },
+    "wasi-alpha": {
+      "status": "PASS",
+      "dto_items": 2,
+      "ngOnInit": true,
+      "click_updates": 2,
+      "typed_css": true,
+      "ngOnDestroy": true,
+      "dom_released": true,
+      "errors": []
+    }
+  },
+  "controls": {
+    "invalid_template_rejected": true,
+    "invalid_typescript_rejected": true
+  },
+  "render_result_sha256": "4ae2929196a60c4ed9c7f52cc7d023eb161d787cf27422aed78f64315bd84ac8",
+  "host_sources_sha256": {
+    "package.json": "9d4dcfaafdfe79f23d1535d36aacf0537eb7f8d5dfb5ca0fda17abbbf5965bd2",
+    "package-lock.json": "2d9b1ddbf95410b0eeedc2c776687776e6468631f65b0d8b9405032dd017ff63",
+    "angular.json": "1826d618dc3a4428803d3fe2c72e857cc7cdab27e56002834e1a024fef1620e6",
+    "tsconfig.json": "8f64ef637da0e82e7cb4638c03e5f424337d31a8e6ce81546d1fc93b84fb30a0",
+    "src/main.ts": "58a5ef6f479e45a7f1fbb060d7e942ace52a3813024074cb866b7cecd50c6128",
+    "src/index.html": "690c7ead0ee066602b5f8c3b559009222d9e3d72538175f38008608ae2f6d400"
+  },
+  "node": "v24.22.1",
+  "npm": "11.19.1",
+  "package_lock_sha256": "2d9b1ddbf95410b0eeedc2c776687776e6468631f65b0d8b9405032dd017ff63",
+  "generated_inputs": {
+    "jvm-alpha": {
+      "AngularInventory.html": "b2ff6c26fc150046a0d4469139e8354c3893c65fcbaac9057f3ac5c423ddcf0e",
+      "AngularInventory.scss": "33b573ddc0306d85e0000803c69f8710850eeb71c7667a7e32934b1f50c29fae",
+      "AngularInventory.ts": "51be9c9167d839dcd43926f9b4c3aaaf99f8bb70c0dbedafea974708f946d973"
+    },
+    "wasi-beta": {
+      "AngularInventory.html": "4b539dd2ae093e6a73ba287a29bb20d7ee3abd2324592611a227ef5d19edfab1",
+      "AngularInventory.scss": "33b573ddc0306d85e0000803c69f8710850eeb71c7667a7e32934b1f50c29fae",
+      "AngularInventory.ts": "51be9c9167d839dcd43926f9b4c3aaaf99f8bb70c0dbedafea974708f946d973"
+    },
+    "wasi-empty": {
+      "AngularInventory.html": "8c87ab4ebf92f6eff9f83cc9e10d085883e3d4578632b875e981173999d555c9",
+      "AngularInventory.scss": "33b573ddc0306d85e0000803c69f8710850eeb71c7667a7e32934b1f50c29fae",
+      "AngularInventory.ts": "51be9c9167d839dcd43926f9b4c3aaaf99f8bb70c0dbedafea974708f946d973"
+    },
+    "wasi-alpha": {
+      "AngularInventory.html": "b2ff6c26fc150046a0d4469139e8354c3893c65fcbaac9057f3ac5c423ddcf0e",
+      "AngularInventory.scss": "33b573ddc0306d85e0000803c69f8710850eeb71c7667a7e32934b1f50c29fae",
+      "AngularInventory.ts": "51be9c9167d839dcd43926f9b4c3aaaf99f8bb70c0dbedafea974708f946d973"
+    }
+  },
+  "built_outputs": {
+    "jvm-alpha": {
+      "3rdpartylicenses.txt": "2209276d1da26bee8cb5c93f5a70e0d1a273775c865fb25ad8e150ef981ca9d4",
+      "browser/index.html": "4709edfea724872a56b29e30ad86b784d353f102c4e09d4e0a63a9f711443d9d",
+      "browser/main-Z5KUL4BK.js": "867ec8c303c8de71df589ba863205a3d79254834dfd93147b61c54350ad1a74b"
+    },
+    "wasi-beta": {
+      "3rdpartylicenses.txt": "2209276d1da26bee8cb5c93f5a70e0d1a273775c865fb25ad8e150ef981ca9d4",
+      "browser/index.html": "b6cfa5b0b1437c1f4567bdd45a568e77946d42b2e27d2071d325fc540443eb89",
+      "browser/main-2ZFN6ESO.js": "30064c8c8fd46ac99660c37c832fe1d7d3890d62c26fdc7697441a801f48d63b"
+    },
+    "wasi-empty": {
+      "3rdpartylicenses.txt": "2209276d1da26bee8cb5c93f5a70e0d1a273775c865fb25ad8e150ef981ca9d4",
+      "browser/index.html": "d3b4314aabdd1474f59f9f9d917e7f1b8115825a5d7a2b0c75b9e3f71171a56b",
+      "browser/main-Y7N2EZSN.js": "d7e3bcb7392e559becf666f56c4cee8ae900d92d8461e71a9b66e7f76a44c742"
+    },
+    "wasi-alpha": {
+      "3rdpartylicenses.txt": "2209276d1da26bee8cb5c93f5a70e0d1a273775c865fb25ad8e150ef981ca9d4",
+      "browser/index.html": "4709edfea724872a56b29e30ad86b784d353f102c4e09d4e0a63a9f711443d9d",
+      "browser/main-Z5KUL4BK.js": "867ec8c303c8de71df589ba863205a3d79254834dfd93147b61c54350ad1a74b"
+    }
+  },
+  "chromium": "156.0.8078.4",
+  "cleanup": {
+    "server_closed": true,
+    "thread_joined": true
+  },
+  "script_sha256": "c32fe154fb115858457320e39a8d1137b59e3546cb835d8d4d587f1c9542323d"
+}

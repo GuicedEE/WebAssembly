@@ -1,0 +1,33 @@
+NUMERIC text=0.0 bits=0 parsed=0 fast=0
+NUMERIC text=-0.0 bits=8000000000000000 parsed=8000000000000000 fast=8000000000000000
+NUMERIC text=0.125 bits=3fc0000000000000 parsed=3fc0000000000000 fast=3fc0000000000000
+NUMERIC text=-12345.5 bits=c0c81cc000000000 parsed=c0c81cc000000000 fast=c0c81cc000000000
+NUMERIC text=4.940656458412465E-324 bits=1 parsed=0 fast=0
+NUMERIC text=-4.940656458412465E-324 bits=8000000000000001 parsed=8000000000000000 fast=8000000000000000
+NUMERIC text=2.2250738585072014E-308 bits=10000000000000 parsed=10000000000000 fast=10000000000000
+NUMERIC text=2.225073858507201E-308 bits=fffffffffffff parsed=fffffffffffff fast=fffffffffffff
+NUMERIC text=1.7976931348623157E308 bits=7fefffffffffffff parsed=7fefffffffffffff fast=7fefffffffffffff
+	at com.guicedee.wasi.experiment.NumericProbe.main(NumericProbe.java:18)
+	at org.teavm.runtime.Fiber.lambda$startMain$0(Fiber.java:332)
+	at org.teavm.runtime.Fiber$startMain$lambda$_38_0.run(Fiber.java:332)
+	at org.teavm.runtime.Fiber.start(Fiber.java:341)
+	at org.teavm.runtime.Fiber.start(Fiber.java:328)
+	at org.teavm.runtime.Fiber.startMain(Fiber.java:332)
+Error: failed to run main module `C:\Java\guicedee-wasi-experiment\target\c\c-numeric-stock\c-numeric-stock.wasm`
+
+Caused by:
+    0: failed to invoke command default
+    1: error while executing at wasm backtrace:
+    0:  0x3599e - c-numeric-stock.wasm!abort
+    1:   0x390d - c-numeric-stock.wasm!meth_otr_ExceptionHandling_throwException
+    2:   0x1db0 - c-numeric-stock.wasm!meth_cgwe_NumericProbe_main
+    3:  0x255c2 - c-numeric-stock.wasm!meth_otr_Fiber_startMain_lambda__38_0_run
+    4:  0x252ef - c-numeric-stock.wasm!meth_otr_Fiber_start_0
+    5:  0x2523b - c-numeric-stock.wasm!meth_otr_Fiber_start
+    6:  0x25510 - c-numeric-stock.wasm!meth_otr_Fiber_startMain
+    7:  0x34efd - c-numeric-stock.wasm!main
+    8:  0x35845 - c-numeric-stock.wasm!__main_void
+    9:    0x7a1 - c-numeric-stock.wasm!_start
+note: using the `WASMTIME_BACKTRACE_DETAILS=1` environment variable may show more debugging information
+    2: wasm trap: wasm `unreachable` instruction executed
+

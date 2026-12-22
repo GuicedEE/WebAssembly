@@ -1,0 +1,10 @@
+--- org/teavm/backend/c/generate/ClassReflectionGenerator.java
++++ org/teavm/backend/c/generate/ClassReflectionGenerator.java
+@@ -488,6 +488,7 @@
+                 generateAnnotations(annots);
+             }
+             if (paramGenericType != null) {
++                if (!annots.isEmpty()) writer.print(",");
+                 writer.print(" .genericType = ");
+                 generateGenericType(paramGenericType, contextClass, method);
+             }

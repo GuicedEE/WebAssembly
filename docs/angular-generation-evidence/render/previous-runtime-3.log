@@ -1,0 +1,109 @@
+[FINE] Module execution: 4ms
+[FINE] Interceptors creation: 1ms
+[FINE] TypeListeners & ProvisionListener creation: 0ms
+[FINE] Scopes creation: 0ms
+[FINE] Converters creation: 0ms
+[FINE] Binding creation: 0ms
+[FINE] Module annotated method scanners creation: 0ms
+[FINE] Private environment creation: 0ms
+[FINE] Injector construction: 0ms
+[FINE] Binding initialization: 0ms
+[FINE] Binding indexing: 0ms
+[FINE] Collecting injection requests: 0ms
+[FINE] Binding validation: 0ms
+[FINE] Static validation: 0ms
+[FINE] Instance member validation: 0ms
+[FINE] Provider verification: 0ms
+[FINE] Delayed Binding initialization: 0ms
+[FINE] Static member injection: 0ms
+[FINE] Instance injection: 0ms
+[FINE] Preloading singletons: 0ms
+TYPED_HTTP_RESULT path=/render/alpha outcome=0 status=200 live=0
+[SEVERE] Error on component added
+java.lang.IllegalMonitorStateException
+	at java.lang.Throwable.fillInStackTrace(TThrowable.java:125)
+	at java.lang.Throwable.<init>(TThrowable.java:73)
+	at java.lang.Exception.<init>(TException.java:22)
+	at java.lang.RuntimeException.<init>(TRuntimeException.java:25)
+	at java.lang.IllegalMonitorStateException.<init>(TIllegalMonitorStateException.java:22)
+	at java.lang.Object.monitorExit(TObject.java:162)
+	at java.lang.Object.monitorExit(TObject.java:157)
+	at com.jwebmp.core.base.angular.client.services.AnnotationHelper.scanClassHierarchy(AnnotationHelper.java:150)
+	at com.jwebmp.core.base.angular.client.services.AnnotationHelper.scanClass(AnnotationHelper.java:93)
+	at com.jwebmp.core.base.angular.client.services.AnnotationHelper.getAnnotationFromClass(AnnotationHelper.java:193)
+	at com.jwebmp.core.base.angular.client.services.interfaces.AnnotationUtils.collectAnnotations(AnnotationUtils.java:231)
+	at com.jwebmp.core.base.angular.client.services.interfaces.AnnotationUtils.getAnnotation(AnnotationUtils.java:206)
+	at com.jwebmp.core.base.angular.implementations.configurations.ConfigureImportReferences.addFieldInputDirectives(ConfigureImportReferences.java:1588)
+	at com.jwebmp.core.base.angular.implementations.configurations.ConfigureImportReferences.processClassToComponent(ConfigureImportReferences.java:1161)
+	at com.jwebmp.core.base.angular.implementations.configurations.ConfigureImportReferences.onComponentConfigured(ConfigureImportReferences.java:49)
+	at com.jwebmp.core.base.angular.implementations.configurations.ConfigureImportReferences.onComponentConfigured(ConfigureImportReferences.java:38)
+	at com.jwebmp.core.base.ComponentHierarchyBase.preConfigure(ComponentHierarchyBase.java:988)
+	at com.jwebmp.core.base.ComponentFeatureBase.checkAssignedFunctions(ComponentFeatureBase.java:474)
+	at com.jwebmp.core.base.ComponentEventBase.checkAssignedFunctions(ComponentEventBase.java:366)
+	at com.jwebmp.core.base.ComponentHierarchyBase.checkAssignedFunctions(ComponentHierarchyBase.java:1026)
+	at com.jwebmp.core.base.ComponentHierarchyBase.renderHTML(ComponentHierarchyBase.java:910)
+	at com.jwebmp.core.base.ComponentHTMLBase.toString(ComponentHTMLBase.java:518)
+	at com.jwebmp.core.base.angular.services.compiler.generators.TypeScriptCodeGenerator.renderComponentTS(TypeScriptCodeGenerator.java:268)
+	at com.jwebmp.core.base.angular.services.compiler.generators.TypeScriptCodeGenerator.generateTypeScriptByComponentType(TypeScriptCodeGenerator.java:90)
+	at com.jwebmp.core.base.angular.services.compiler.generators.TypeScriptCodeGenerator.generateTypeScriptForComponent(TypeScriptCodeGenerator.java:64)
+	at com.guicedee.wasi.render.angular.AngularApplication.render(AngularApplication.java:28)
+	at com.guicedee.wasi.render.angular.AngularApplication.run(AngularApplication.java:51)
+	at com.guicedee.wasi.render.angular.WasiAngularProbe.main(WasiAngularProbe.java:24)
+	at org.teavm.runtime.Fiber.lambda$startMain$0(Fiber.java:332)
+	at org.teavm.runtime.Fiber$startMain$lambda$_38_0.run(Fiber.java:332)
+	at org.teavm.runtime.Fiber.start(Fiber.java:341)
+	at org.teavm.runtime.Fiber.start(Fiber.java:328)
+	at org.teavm.runtime.Fiber.startMain(Fiber.java:332)
+java.lang.ClassCastException
+	at java.lang.Throwable.fillInStackTrace(TThrowable.java:125)
+	at java.lang.Throwable.<init>(TThrowable.java:73)
+	at java.lang.Exception.<init>(TException.java:22)
+	at java.lang.RuntimeException.<init>(TRuntimeException.java:25)
+	at java.lang.ClassCastException.<init>(TClassCastException.java:22)
+	at java.lang.Class.getComponentType(TClass.java:204)
+	at java.util.Arrays.copyOf(TArrays.java:115)
+	at java.util.TreeMap.pathToFirst(TTreeMap.java:312)
+	at java.util.TreeMap$EntrySet.ascendingIterator(TTreeMap.java:651)
+	at java.util.TreeMap$EntrySet.iterator(TTreeMap.java:643)
+	at com.jwebmp.core.base.ComponentHTMLAttributeBase.renderAttributes(ComponentHTMLAttributeBase.java:121)
+	at com.jwebmp.core.base.ComponentHTMLBase.renderOpeningTag(ComponentHTMLBase.java:644)
+	at com.jwebmp.core.base.ComponentHTMLBase.renderHTML(ComponentHTMLBase.java:329)
+	at com.jwebmp.core.base.ComponentHierarchyBase.renderHTML(ComponentHierarchyBase.java:913)
+	at com.jwebmp.core.base.ComponentHTMLBase.toString(ComponentHTMLBase.java:518)
+	at com.jwebmp.core.base.angular.services.compiler.generators.TypeScriptCodeGenerator.renderComponentTS(TypeScriptCodeGenerator.java:268)
+	at com.jwebmp.core.base.angular.services.compiler.generators.TypeScriptCodeGenerator.generateTypeScriptByComponentType(TypeScriptCodeGenerator.java:90)
+	at com.jwebmp.core.base.angular.services.compiler.generators.TypeScriptCodeGenerator.generateTypeScriptForComponent(TypeScriptCodeGenerator.java:64)
+	at com.guicedee.wasi.render.angular.AngularApplication.render(AngularApplication.java:28)
+	at com.guicedee.wasi.render.angular.AngularApplication.run(AngularApplication.java:51)
+	at com.guicedee.wasi.render.angular.WasiAngularProbe.main(WasiAngularProbe.java:24)
+	at org.teavm.runtime.Fiber.lambda$startMain$0(Fiber.java:332)
+	at org.teavm.runtime.Fiber$startMain$lambda$_38_0.run(Fiber.java:332)
+	at org.teavm.runtime.Fiber.start(Fiber.java:341)
+	at org.teavm.runtime.Fiber.start(Fiber.java:328)
+	at org.teavm.runtime.Fiber.startMain(Fiber.java:332)
+	at com.guicedee.wasi.render.angular.WasiAngularProbe.main(WasiAngularProbe.java:27)
+	at org.teavm.runtime.Fiber.lambda$startMain$0(Fiber.java:332)
+	at org.teavm.runtime.Fiber$startMain$lambda$_38_0.run(Fiber.java:332)
+	at org.teavm.runtime.Fiber.start(Fiber.java:341)
+	at org.teavm.runtime.Fiber.start(Fiber.java:328)
+	at org.teavm.runtime.Fiber.startMain(Fiber.java:332)
+Error: failed to run main module `C:\Java\guicedee-wasi-experiment\target\c\c-angular-render\render.wasm`
+
+Caused by:
+    0: failed to invoke `run` function
+    1: error while executing at wasm backtrace:
+    0: 0x2913536 - render-core.wasm!abort
+    1:  0x3a08d - render-core.wasm!meth_otr_ExceptionHandling_throwException
+    2: 0x17a344b - render-core.wasm!meth_cgwra_WasiAngularProbe_main
+    3: 0x1cbe45f - render-core.wasm!meth_otr_Fiber_lambda_startMain_0
+    4: 0x1cbede5 - render-core.wasm!meth_otr_Fiber_startMain_lambda__38_0_run
+    5: 0x1cbe13b - render-core.wasm!meth_otr_Fiber_start_0
+    6: 0x1cbe048 - render-core.wasm!meth_otr_Fiber_start
+    7: 0x1cbe2c8 - render-core.wasm!meth_otr_Fiber_startMain
+    8: 0x290c424 - render-core.wasm!main
+    9: 0x29133dd - render-core.wasm!__main_void
+   10:  0x3083f - render-core.wasm!_start
+   11: 0x431f1aa - wit-component:adapter:wasi_snapshot_preview1!wasi:cli/run@0.2.12#run
+note: using the `WASMTIME_BACKTRACE_DETAILS=1` environment variable may show more debugging information
+    2: wasm trap: wasm `unreachable` instruction executed
+

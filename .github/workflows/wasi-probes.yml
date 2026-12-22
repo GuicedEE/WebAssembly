@@ -12,7 +12,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        probe: [jvm, baseline, guice-minimal, guice, c-baseline, c-runtime, c-reflection, c-guice-minimal, c-guice-compat, c-concurrency, c-guice-classlib]
+        probe: [jvm, c-http, c-jackson, c-jackson-stock, c-typed-http, c-numeric, c-numeric-stock, c-typed-compiler, c-typed-compiler-legacy, baseline, guice-minimal, guice, c-baseline, c-runtime, c-reflection, c-guice-minimal, c-guice-compat, c-concurrency, c-guice-classlib, c-parking, c-future, c-future-patched, c-metadata, c-annotations, c-keyset, c-guice-metadata, c-coroutine, c-coroutine-patched, c-properties, c-guice-scopes, c-monitor, c-monitor-legacy, c-fiber-failure, c-fiber-failure-legacy]
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
@@ -34,6 +34,8 @@ jobs:
             target/surefire-reports/
             target/wasi/
             target/c/
+            target/compiler-fix/
+            target/jackson-profile/
           if-no-files-found: warn
       - name: Report gate result
         if: always()

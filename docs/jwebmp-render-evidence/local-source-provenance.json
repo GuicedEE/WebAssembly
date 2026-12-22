@@ -1,0 +1,18 @@
+{
+  "core": {
+    "jar_sha256": "03dfdcaa17a664f9425dea4e27ff6fb7eb95aa3212eb6b5c5b0fa4b70f20e7da",
+    "matches_current_target_jar": true,
+    "source_archive_java_files": 355,
+    "source_differences": [],
+    "git_head": "485e4456240908050e72ac207c49f75b460344a8",
+    "git_status": []
+  },
+  "client": {
+    "jar_sha256": "9d1927959bc130fd6cb1ec133315cba4f9f9639590c983fb145600fae2c81512",
+    "matches_current_target_jar": true,
+    "source_archive_java_files": 303,
+    "source_differences": [],
+    "git_head": "749070f161a72afef70d5c7d0750b31551efe5be",
+    "git_status": []
+  }
+}

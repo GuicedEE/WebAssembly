@@ -1,0 +1,176 @@
+[FINE] Module execution: 8ms
+[FINE] Interceptors creation: 43ms
+[FINE] TypeListeners & ProvisionListener creation: 0ms
+[FINE] Scopes creation: 0ms
+[FINE] Converters creation: 0ms
+[FINE] Binding creation: 0ms
+[FINE] Module annotated method scanners creation: 0ms
+[FINE] Private environment creation: 0ms
+[FINE] Injector construction: 0ms
+[FINE] Binding initialization: 0ms
+[FINE] Binding indexing: 0ms
+[FINE] Collecting injection requests: 0ms
+[FINE] Binding validation: 0ms
+[FINE] Static validation: 0ms
+[FINE] Instance member validation: 0ms
+[FINE] Provider verification: 0ms
+[FINE] Delayed Binding initialization: 0ms
+[FINE] Static member injection: 0ms
+[FINE] Instance injection: 0ms
+[FINE] Preloading singletons: 0ms
+[FINE] Module execution: 0ms
+[FINE] Interceptors creation: 0ms
+[FINE] TypeListeners & ProvisionListener creation: 0ms
+[FINE] Scopes creation: 0ms
+[FINE] Converters creation: 0ms
+[FINE] Binding creation: 0ms
+[FINE] Module annotated method scanners creation: 0ms
+[FINE] Private environment creation: 0ms
+[FINE] Injector construction: 0ms
+[FINE] Binding initialization: 62ms
+[FINE] Binding indexing: 0ms
+[FINE] Collecting injection requests: 0ms
+[FINE] Binding validation: 0ms
+[FINE] Static validation: 0ms
+[FINE] Instance member validation: 0ms
+[FINE] Provider verification: 0ms
+[FINE] Delayed Binding initialization: 0ms
+[FINE] Static member injection: 0ms
+[FINE] Instance injection: 0ms
+[FINE] Preloading singletons: 0ms
+WASI_GUICE_PROVIDERS_SINGLETON_OK
+[FINE] Module execution: 0ms
+[FINE] Interceptors creation: 0ms
+[FINE] TypeListeners & ProvisionListener creation: 0ms
+[FINE] Scopes creation: 0ms
+[FINE] Converters creation: 0ms
+[FINE] Binding creation: 0ms
+[FINE] Module annotated method scanners creation: 0ms
+[FINE] Private environment creation: 0ms
+[FINE] Injector construction: 0ms
+[FINE] Binding initialization: 0ms
+[FINE] Binding indexing: 0ms
+[FINE] Collecting injection requests: 0ms
+[FINE] Binding validation: 0ms
+[FINE] Static validation: 0ms
+[FINE] Instance member validation: 0ms
+[FINE] Provider verification: 0ms
+[FINE] Delayed Binding initialization: 0ms
+[FINE] Static member injection: 0ms
+[FINE] Instance injection: 0ms
+[FINE] Preloading singletons: 0ms
+WASI_GUICE_SCOPE_LIFECYCLE_OK
+[FINE] Module execution: 0ms
+[FINE] Interceptors creation: 0ms
+[FINE] TypeListeners & ProvisionListener creation: 0ms
+[FINE] Scopes creation: 0ms
+[FINE] Converters creation: 0ms
+[FINE] Binding creation: 0ms
+[FINE] Module annotated method scanners creation: 0ms
+[FINE] Private environment creation: 0ms
+[FINE] Injector construction: 0ms
+[FINE] Binding initialization: 0ms
+[FINE] Binding indexing: 0ms
+[FINE] Collecting injection requests: 0ms
+[FINE] Binding validation: 0ms
+[FINE] Static validation: 0ms
+[FINE] Instance member validation: 0ms
+[FINE] Provider verification: 0ms
+[FINE] Delayed Binding initialization: 0ms
+[FINE] Static member injection: 0ms
+[FINE] Instance injection: 0ms
+[FINE] Preloading singletons: 0ms
+[FINE] Module execution: 0ms
+[FINE] Interceptors creation: 0ms
+[FINE] TypeListeners & ProvisionListener creation: 0ms
+[FINE] Scopes creation: 0ms
+[FINE] Converters creation: 0ms
+[FINE] Binding creation: 0ms
+[FINE] Module annotated method scanners creation: 0ms
+[FINE] Private environment creation: 0ms
+[FINE] Injector construction: 0ms
+[FINE] Binding initialization: 0ms
+[FINE] Binding indexing: 0ms
+[FINE] Collecting injection requests: 0ms
+[FINE] Binding validation: 0ms
+[FINE] Static validation: 0ms
+[FINE] Instance member validation: 0ms
+[FINE] Provider verification: 0ms
+[FINE] Delayed Binding initialization: 0ms
+[FINE] Static member injection: 0ms
+[FINE] Instance injection: 0ms
+[FINE] Preloading singletons: 0ms
+[FINE] Module execution: 0ms
+[FINE] Interceptors creation: 0ms
+[FINE] TypeListeners & ProvisionListener creation: 0ms
+[FINE] Scopes creation: 0ms
+[FINE] Converters creation: 0ms
+[FINE] Binding creation: 0ms
+[FINE] Module annotated method scanners creation: 0ms
+[FINE] Private environment creation: 0ms
+[FINE] Injector construction: 0ms
+[FINE] Binding initialization: 0ms
+[FINE] Binding indexing: 0ms
+[FINE] Collecting injection requests: 0ms
+[FINE] Binding validation: 0ms
+[FINE] Static validation: 0ms
+[FINE] Instance member validation: 0ms
+[FINE] Provider verification: 0ms
+[FINE] Delayed Binding initialization: 0ms
+[FINE] Static member injection: 0ms
+[FINE] Instance injection: 0ms
+[FINE] Preloading singletons: 0ms
+WASI_GUICE_PROVISION_FAILURES_OK
+[FINE] Module execution: 0ms
+[FINE] Interceptors creation: 0ms
+[FINE] TypeListeners & ProvisionListener creation: 0ms
+[FINE] Scopes creation: 0ms
+[FINE] Converters creation: 0ms
+[FINE] Binding creation: 0ms
+[FINE] Module annotated method scanners creation: 0ms
+[FINE] Private environment creation: 0ms
+[FINE] Injector construction: 0ms
+[FINE] Binding initialization: 0ms
+[FINE] Binding indexing: 0ms
+[FINE] Collecting injection requests: 0ms
+[FINE] Binding validation: 0ms
+[FINE] Static validation: 0ms
+[FINE] Instance member validation: 0ms
+[FINE] Provider verification: 0ms
+[FINE] Delayed Binding initialization: 0ms
+[FINE] Static member injection: 0ms
+[FINE] Instance injection: 0ms
+[FINE] Preloading singletons: 0ms
+WASI_GUICE_CLEA	at java.lang.Object.monitorExit(TObject.java:162)
+	at java.lang.Object.monitorExit(TObject.java:157)
+	at java.lang.Thread.runThread(TThread.java:88)
+	at java.lang.Thread$lambda$start$0$lambda$_39_0.run(TThread.java:71)
+	at org.teavm.runtime.Fiber.start(Fiber.java:341)
+	at org.teavm.runtime.Fiber.resume(Fiber.java:356)
+	at org.teavm.runtime.Fiber$AsyncCallbackImpl.complete(Fiber.java:290)
+	at java.lang.Thread$SleepHandler.run(TThread.java:263)
+	at org.teavm.runtime.EventQueue.next(EventQueue.java:126)
+	at org.teavm.runtime.EventQueue.process(EventQueue.java:85)
+Error: failed to run main module `C:\Java\guicedee-wasi-experiment\target\c\c-guice-scopes\c-guice-scopes.wasm`
+
+Caused by:
+    0: failed to invoke command default
+    1: error while executing at wasm backtrace:
+    0: 0x8405bd - c-guice-scopes.wasm!abort
+    1:   0xa50c - c-guice-scopes.wasm!meth_otr_ExceptionHandling_throwException
+    2:   0xb6ea - c-guice-scopes.wasm!meth_jl_Object_monitorExit_0
+    3:  0x32527 - c-guice-scopes.wasm!meth_jl_Object_monitorExit
+    4: 0x69d8c5 - c-guice-scopes.wasm!meth_jl_Thread_runThread
+    5: 0x69feb2 - c-guice-scopes.wasm!meth_jl_Thread_lambda_start_0_lambda__39_0_run
+    6: 0x69f536 - c-guice-scopes.wasm!meth_otr_Fiber_start_0
+    7: 0x832f9a - c-guice-scopes.wasm!meth_otr_Fiber_resume
+    8: 0x833361 - c-guice-scopes.wasm!meth_otr_Fiber_AsyncCallbackImpl_complete
+    9: 0x69faac - c-guice-scopes.wasm!meth_jl_Thread_SleepHandler_run
+   10: 0x83223b - c-guice-scopes.wasm!meth_otr_EventQueue_next
+   11: 0x832031 - c-guice-scopes.wasm!meth_otr_EventQueue_process
+   12: 0x83f55c - c-guice-scopes.wasm!main
+   13: 0x840464 - c-guice-scopes.wasm!__main_void
+   14:   0x7273 - c-guice-scopes.wasm!_start
+note: using the `WASMTIME_BACKTRACE_DETAILS=1` environment variable may show more debugging information
+    2: wasm trap: wasm `unreachable` instruction executed
+

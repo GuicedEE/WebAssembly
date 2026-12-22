@@ -1,0 +1,11 @@
+❯ Building...
+✔ Building...
+Initial chunk files | Names         | Raw size | Estimated transfer size
+main-Y7N2EZSN.js    | main          | 97.71 kB |                29.52 kB
+
+                    | Initial total | 97.71 kB |                29.52 kB
+
+Application bundle generation complete. [1.387 seconds] - 2026-11-16T18:42:13.579Z
+
+Output location: C:\Java\guicedee-wasi-experiment\target\angular-host\dist\wasi-empty
+

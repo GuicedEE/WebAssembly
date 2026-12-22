@@ -1,0 +1,87 @@
+{
+  "probe": "c-coroutine",
+  "timestamp_utc": "2026-11-15T20:26:44.715459+00:00",
+  "status": "FAIL",
+  "steps": [
+    {
+      "name": "java-version",
+      "exit_code": 0,
+      "elapsed_seconds": 0.105,
+      "log": "java-version.log"
+    },
+    {
+      "name": "maven-version",
+      "exit_code": 0,
+      "elapsed_seconds": 0.671,
+      "log": "maven-version.log"
+    },
+    {
+      "name": "wasmtime-version",
+      "exit_code": 0,
+      "elapsed_seconds": 0.011,
+      "log": "wasmtime-version.log"
+    },
+    {
+      "name": "build-compiler-fix",
+      "exit_code": 0,
+      "elapsed_seconds": 0.863,
+      "log": "build-compiler-fix.log"
+    },
+    {
+      "name": "install-compiler-fix",
+      "exit_code": 0,
+      "elapsed_seconds": 3.055,
+      "log": "install-compiler-fix.log"
+    },
+    {
+      "name": "compile-c",
+      "exit_code": 0,
+      "elapsed_seconds": 5.211,
+      "log": "compile-c.log"
+    },
+    {
+      "name": "clang-version",
+      "exit_code": 0,
+      "elapsed_seconds": 0.011,
+      "log": "clang-version.log"
+    },
+    {
+      "name": "compile-wasm",
+      "exit_code": 0,
+      "elapsed_seconds": 3.35,
+      "log": "compile-wasm.log"
+    },
+    {
+      "name": "execute-wasi",
+      "exit_code": 3,
+      "elapsed_seconds": 0.283,
+      "log": "execute-wasi.log"
+    }
+  ],
+  "http_component_tested": false,
+  "compiler_backend": "TeaVM 0.16 C + wasi-sdk 34",
+  "compatibility_extension": false,
+  "classlib_extension": false,
+  "compiler_backport": "0.16.0-guicedee-wasi-1",
+  "compiler_backport_details": {
+    "version": "0.16.0-guicedee-wasi-1",
+    "original_jar_sha256": "c94539912c1b951fa741aecfcb6b4acad75c2e2360dc8859b1edd0c44175608a",
+    "original_sources_sha256": "687cabf23e0d17a15be30fbc070809c2931714340aca224120fe31579f95519b",
+    "upstream_reference": "5e8f489fa49676ca166bd98625ac8a65dc44c883",
+    "fixes": [
+      "upstream: entry-block coroutine liveness"
+    ],
+    "patched_source_sha256": "e74468e94307332ec4a4a73e10308b13b779bb3e4bd0e74a0cb2739cc5eab5b1",
+    "patched_jar_sha256": "2fc4af25bcb69a9be222d3b5edef655637b3be1f0d2b3ec0baec08a84518fdff",
+    "replacement_classes": [
+      "org/teavm/backend/lowlevel/transform/CoroutineTransformation$1.class",
+      "org/teavm/backend/lowlevel/transform/CoroutineTransformation$SplittingBackend.class",
+      "org/teavm/backend/lowlevel/transform/CoroutineTransformation.class"
+    ]
+  },
+  "c_optimization": "-O1",
+  "wasm_bytes": 729597,
+  "wasm_sha256": "746f47d035454c931c713ca589911dd12fac361a0c627d30be68b285f7a0b933",
+  "marker_found": false,
+  "failed_gate": "WASI execution/output"
+}

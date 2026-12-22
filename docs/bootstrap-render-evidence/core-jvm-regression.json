@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "original_renderer_default_bindings": true,
+  "full_module_path": true,
+  "requests": {
+    "/render/alpha": 2,
+    "/render/beta": 1,
+    "/render/empty": 1,
+    "/render/malformed": 1
+  },
+  "outputs": 8,
+  "deployment": false
+}

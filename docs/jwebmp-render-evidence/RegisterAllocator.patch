@@ -1,0 +1,12 @@
+--- org/teavm/model/util/RegisterAllocator.java
++++ org/teavm/model/util/RegisterAllocator.java
+@@ -288,6 +288,9 @@
+ 
+     private void removeRedundantCopies(Program program, List<MutableGraphNode> interferenceGraph,
+             DisjointSet congruenceClasses, Object[] categories) {
++        // Copy coalescing is optional. Keep assignments in very large generated
++        // methods rather than repeatedly scanning their entire interference graph.
++        if (program.variableCount() > 8192) return;
+         for (int i = 0; i < program.basicBlockCount(); ++i) {
+             BasicBlock block = program.basicBlockAt(i);
+             Instruction nextInsn;

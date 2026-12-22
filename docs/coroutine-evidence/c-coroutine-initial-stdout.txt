@@ -1,0 +1,33 @@
+	at com.guicedee.wasi.experiment.CoroutineProbe.collect(CoroutineProbe.java:18)
+	at com.guicedee.wasi.experiment.CoroutineProbe.verify(CoroutineProbe.java:30)
+	at com.guicedee.wasi.experiment.CoroutineProbe.main(CoroutineProbe.java:34)
+	at org.teavm.runtime.Fiber.lambda$startMain$0(Fiber.java:332)
+	at org.teavm.runtime.Fiber$startMain$lambda$_38_0.run(Fiber.java:332)
+	at org.teavm.runtime.Fiber.start(Fiber.java:341)
+	at org.teavm.runtime.Fiber.resume(Fiber.java:356)
+	at org.teavm.runtime.Fiber$AsyncCallbackImpl.complete(Fiber.java:290)
+	at java.lang.Thread$SleepHandler.run(TThread.java:263)
+	at org.teavm.runtime.EventQueue.next(EventQueue.java:126)
+	at org.teavm.runtime.EventQueue.process(EventQueue.java:85)
+Error: failed to run main module `C:\Java\guicedee-wasi-experiment\target\c\c-coroutine\c-coroutine.wasm`
+
+Caused by:
+    0: failed to invoke command default
+    1: error while executing at wasm backtrace:
+    0:  0x4f245 - c-coroutine.wasm!abort
+    1:   0x233f - c-coroutine.wasm!meth_otr_ExceptionHandling_throwException
+    2:   0x2f0b - c-coroutine.wasm!teavm_throwNullPointerException
+    3:  0x15ab3 - c-coroutine.wasm!meth_cgwe_CoroutineProbe_collect
+    4:  0x343c9 - c-coroutine.wasm!meth_cgwe_CoroutineProbe_verify
+    5:  0x36274 - c-coroutine.wasm!meth_cgwe_CoroutineProbe_main
+    6:  0x49173 - c-coroutine.wasm!meth_otr_Fiber_startMain_lambda__38_0_run
+    7:  0x4897e - c-coroutine.wasm!meth_otr_Fiber_start_0
+    8:  0x48d51 - c-coroutine.wasm!meth_otr_Fiber_AsyncCallbackImpl_complete
+    9:  0x41b6e - c-coroutine.wasm!meth_jl_Thread_SleepHandler_run
+   10:  0x48176 - c-coroutine.wasm!meth_otr_EventQueue_next
+   11:  0x4e80f - c-coroutine.wasm!main
+   12:  0x4f0ec - c-coroutine.wasm!__main_void
+   13:    0x6c4 - c-coroutine.wasm!_start
+note: using the `WASMTIME_BACKTRACE_DETAILS=1` environment variable may show more debugging information
+    2: wasm trap: wasm `unreachable` instruction executed
+

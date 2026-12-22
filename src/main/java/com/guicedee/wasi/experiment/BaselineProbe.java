@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: Apache-2.0
 package com.guicedee.wasi.experiment;
 
 /** Java 25 bytecode, allocation, collections, exceptions and WASI stdout. No JavaScript host. */

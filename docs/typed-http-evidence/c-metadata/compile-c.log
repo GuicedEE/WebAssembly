@@ -1,0 +1,43 @@
+[WARNING] Detected deprecated option use in CLI
+[WARNING] The option -gs,--global-settings is deprecated and will be removed in a future version since Maven 4.0.0
+[INFO] Scanning for projects...
+[INFO] Loaded 24506 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[INFO] 
+[INFO] -------------< com.guicedee.experimental:wasi-experiment >--------------
+[INFO] Building GuicedEE WASI feasibility experiment 0.1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] Loaded 24506 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[INFO] Loaded 50 auto-discovered prefixes for remote repository ow2-snapshot (prefixes-ow2-snapshot.txt)
+[INFO] 
+[INFO] --- enforcer:3.6.3:enforce (baseline) @ wasi-experiment ---
+[INFO] Rule 0: org.apache.maven.enforcer.rules.version.RequireMavenVersion passed
+[INFO] Rule 1: org.apache.maven.enforcer.rules.version.RequireJavaVersion passed
+[INFO] 
+[INFO] --- resources:3.5.0:resources (default-resources) @ wasi-experiment ---
+[INFO] skip non existing resourceDirectory C:\Java\guicedee-wasi-experiment\src\main\resources
+[INFO] 
+[INFO] --- compiler:3.14.1:compile (default-compile) @ wasi-experiment ---
+[INFO] Loaded 64 auto-discovered prefixes for remote repository apache.snapshots (prefixes-apache.snapshots.txt)
+[INFO] Loaded 64 auto-discovered prefixes for remote repository apache.snapshots (prefixes-apache.snapshots.txt)
+[WARNING] Can't extract module name from teavm-relocated-libs-asm-0.16.0.jar: Module 'org.objectweb.asm' is already on the module path!
+[WARNING] ************************************************************************************************************************************************
+[WARNING] * Required filename-based automodules detected: [teavm-interop-0.16.0.jar]. Please don't publish this project to a public artifact repository! *
+[WARNING] ************************************************************************************************************************************************
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- org.teavm:teavm-maven-plugin:0.16.0:compile (wasi-compile) @ wasi-experiment ---
+[INFO] Preparing classpath for TeaVM
+[INFO] Using the following classpath for TeaVM: C:\Java\guicedee-wasi-experiment\.cache\m2\tools\jackson\core\jackson-databind\3.3.0\jackson-databind-3.3.0.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\tools\jackson\core\jackson-core\3.3.0\jackson-core-3.3.0.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\com\fasterxml\jackson\core\jackson-annotations\2.22\jackson-annotations-2.22.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\org\teavm\teavm-interop\0.16.0\teavm-interop-0.16.0.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\com\guicedee\modules\services\guice\2.5.1\guice-2.5.1.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\com\guicedee\modules\services\aopalliance-core\2.5.1\aopalliance-core-2.5.1.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\com\google\guava\guava\33.8.0-jre\guava-33.8.0-jre.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\com\google\guava\failureaccess\1.0.3\failureaccess-1.0.3.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\org\jspecify\jspecify\1.0.1\jspecify-1.0.1.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\com\google\errorprone\error_prone_annotations\2.52.0\error_prone_annotations-2.52.0.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\com\google\j2objc\j2objc-annotations\3.1\j2objc-annotations-3.1.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\jakarta\annotation\jakarta.annotation-api\3.0.0\jakarta.annotation-api-3.0.0.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\org\ow2\asm\asm\9.11.1\asm-9.11.1.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\jakarta\inject\jakarta.inject-api\2.0.1\jakarta.inject-api-2.0.1.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\org\junit\platform\junit-platform-commons\6.1.3\junit-platform-commons-6.1.3.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\org\junit\platform\junit-platform-engine\6.1.3\junit-platform-engine-6.1.3.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\org\teavm\teavm-classlib\0.16.0\teavm-classlib-0.16.0.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\org\teavm\teavm-core\0.16.0\teavm-core-0.16.0.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\org\teavm\teavm-metaprogramming-api\0.16.0\teavm-metaprogramming-api-0.16.0.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\org\teavm\teavm-extension-apis\0.16.0\teavm-extension-apis-0.16.0.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\org\teavm\teavm-relocated-libs-asm-commons\0.16.0\teavm-relocated-libs-asm-commons-0.16.0.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\org\ow2\asm\asm-commons\9.10.1\asm-commons-9.10.1.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\org\ow2\asm\asm-tree\9.10.1\asm-tree-9.10.1.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\org\teavm\teavm-relocated-libs-asm-tree\0.16.0\teavm-relocated-libs-asm-tree-0.16.0.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\org\teavm\teavm-relocated-libs-asm-util\0.16.0\teavm-relocated-libs-asm-util-0.16.0.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\org\ow2\asm\asm-util\9.10.1\asm-util-9.10.1.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\org\ow2\asm\asm-analysis\9.10.1\asm-analysis-9.10.1.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\org\teavm\teavm-relocated-libs-asm-analysis\0.16.0\teavm-relocated-libs-asm-analysis-0.16.0.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\org\teavm\teavm-relocated-libs-hppc\0.16.0\teavm-relocated-libs-hppc-0.16.0.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\com\carrotsearch\hppc\0.10.0\hppc-0.10.0.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\org\teavm\teavm-relocated-libs-rhino\0.16.0\teavm-relocated-libs-rhino-0.16.0.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\org\mozilla\rhino\1.9.1\rhino-1.9.1.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\org\teavm\teavm-platform\0.16.0\teavm-platform-0.16.0.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\org\teavm\teavm-jso-apis\0.16.0\teavm-jso-apis-0.16.0.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\org\teavm\teavm-jso\0.16.0\teavm-jso-0.16.0.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\org\teavm\teavm-jso-impl\0.16.0\teavm-jso-impl-0.16.0.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\org\teavm\teavm-metaprogramming-impl\0.16.0\teavm-metaprogramming-impl-0.16.0.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\org\teavm\teavm-relocated-libs-asm\0.16.0\teavm-relocated-libs-asm-0.16.0.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\com\jcraft\jzlib\1.1.3\jzlib-1.1.3.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\joda-time\joda-time\2.12.2\joda-time-2.12.2.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\org\teavm\teavm-extension-spi\0.16.0\teavm-extension-spi-0.16.0.jar:C:\Java\guicedee-wasi-experiment\.cache\m2\org\teavm\teavm-extension-spi-util\0.16.0\teavm-extension-spi-util-0.16.0.jar:C:\Java\guicedee-wasi-experiment\.mvn\target\project-local-repo\com.guicedee.experimental\teavm-guice-compatibility\0.1.0-SNAPSHOT\teavm-guice-compatibility-0.1.0-SNAPSHOT.jar:C:\Java\guicedee-wasi-experiment\.mvn\target\project-local-repo\com.guicedee.experimental\wasi-classlib\0.1.0-SNAPSHOT\wasi-classlib-0.1.0-SNAPSHOT.jar:C:\Java\guicedee-wasi-experiment\.mvn\target\project-local-repo\com.guicedee.experimental\wasi-reflection-metadata\0.1.0-SNAPSHOT\wasi-reflection-metadata-0.1.0-SNAPSHOT.jar:C:\Java\guicedee-wasi-experiment\target\classes
+[INFO] Running TeaVM
+[INFO] [stdout] Fiber compatibility: clear consumed async exception before rethrow
+[INFO] [stdout] WASI_METADATA_INPUT com.google.inject.TypeLiteral sha256=e518b373833545b269759df2596f552f7796eb407f8c42cb223ce181d47e180a
+[INFO] Output file successfully built
+[INFO] Classes compiled: 277
+[INFO] Methods compiled: 2466
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  4.379 s
+[INFO] Finished at: 2026-11-16T17:01:41+02:00
+[INFO] ------------------------------------------------------------------------

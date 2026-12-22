@@ -1,0 +1,62 @@
+--- upstream/tools/jackson/databind/deser/jdk/JDKMiscDeserializers.java
++++ wasi/tools/jackson/databind/deser/jdk/JDKMiscDeserializers.java
+@@ -19,57 +19,14 @@
+ {
+     private final static HashSet<String> _classNames = new HashSet<String>();
+     static {
+-        // note: can skip primitive types; other ways to check them:
+-        _classNames.add(UUID.class.getName());
+-        _classNames.add(AtomicBoolean.class.getName());
+-        _classNames.add(AtomicInteger.class.getName());
+-        _classNames.add(AtomicLong.class.getName());
+-        _classNames.add(StackTraceElement.class.getName());
+-        _classNames.add(ByteBuffer.class.getName());
+         _classNames.add(Void.class.getName());
+-        _classNames.add(ThreadGroup.class.getName());
+-        _classNames.add(Pattern.class.getName());
+-        for (Class<?> cls : JDKFromStringDeserializer.types()) {
+-            _classNames.add(cls.getName());
+-        }
+     }
+ 
+     public static ValueDeserializer<?> find(DeserializationContext ctxt,
+             Class<?> rawType, String clsName)
+     {
+-        if (_classNames.contains(clsName)) {
+-            ValueDeserializer<?> d = JDKFromStringDeserializer.findDeserializer(rawType);
+-            if (d != null) {
+-                return d;
+-            }
+-            if (rawType == Pattern.class) {
+-                return new PatternDeserializer();
+-            }
+-            if (rawType == UUID.class) {
+-                return new UUIDDeserializer();
+-            }
+-            if (rawType == StackTraceElement.class) {
+-                return StackTraceElementDeserializer.construct(ctxt);
+-            }
+-            if (rawType == AtomicBoolean.class) {
+-                return new AtomicBooleanDeserializer();
+-            }
+-            if (rawType == AtomicInteger.class) {
+-                return new AtomicIntegerDeserializer();
+-            }
+-            if (rawType == AtomicLong.class) {
+-                return new AtomicLongDeserializer();
+-            }
+-            if (rawType == ByteBuffer.class) {
+-                return new ByteBufferDeserializer();
+-            }
+-            if (rawType == Void.class) {
+-                return NullifyingDeserializer.instance;
+-            }
+-            if (rawType == ThreadGroup.class) {
+-                return new ThreadGroupDeserializer();
+-            }
+-        }
++        if (rawType == Void.class) return NullifyingDeserializer.instance;
++        if (clsName.startsWith("java.")) throw new UnsupportedOperationException("Outside WASI Jackson DTO profile: " + clsName);
+         return null;
+     }
+ 

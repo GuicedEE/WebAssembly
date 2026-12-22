@@ -1,0 +1,15 @@
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-metadata\wasi_all.c:208:
+org/teavm/classlib/java/util/TComparator.java:115:115: warning: left operand of comma operator has no effect [-Wunused-value]
+  115 |     teavm_local_4 = TEAVM_WITH_CALL_SITE_ID(1068, (TEAVM_WITH_CALL_SITE_ID(1069, teavm_nullCheck(teavm_local_3)), teavm_local_2, 0));
+      |                                                                                                                   ^~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-metadata\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-metadata\wasi_all.c:282:
+C:\Java\guicedee-wasi-experiment\target\c\c-metadata\log.c:38:47: warning: passing 'wchar_t *' (aka 'int *') to parameter of type 'char32_t *' (aka 'unsigned int *') converts between pointers to integer types with different sign [-Wpointer-sign]
+   38 |                     s = teavm_utf16ToUtf32(s, out++);
+      |                                               ^~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-metadata\log.c:13:69: note: passing argument to parameter 'target' here
+   13 |     static char16_t* teavm_utf16ToUtf32(char16_t* source, char32_t* target) {
+      |                                                                     ^
+2 warnings generated.

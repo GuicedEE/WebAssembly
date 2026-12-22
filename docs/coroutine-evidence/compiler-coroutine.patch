@@ -1,0 +1,50 @@
+--- teavm-0.16.0/org/teavm/backend/lowlevel/transform/CoroutineTransformation.java
++++ guicedee-wasi-2/org/teavm/backend/lowlevel/transform/CoroutineTransformation.java
+@@ -15,9 +15,9 @@
+  */
+ package org.teavm.backend.lowlevel.transform;
+ 
+-import com.carrotsearch.hppc.IntHashSet;
+-import com.carrotsearch.hppc.IntIntHashMap;
+-import com.carrotsearch.hppc.IntSet;
++import org.teavm.hppc.IntHashSet;
++import org.teavm.hppc.IntIntHashMap;
++import org.teavm.hppc.IntSet;
+ import java.util.ArrayList;
+ import java.util.Arrays;
+ import java.util.BitSet;
+@@ -80,6 +80,7 @@
+     private Variable fiberVar;
+     private BasicBlockSplitter splitter;
+     private SwitchInstruction resumeSwitch;
++    private int entryBlockReplacement;
+     private int parameterCount;
+     private ValueType returnType;
+     private boolean hasThreads;
+@@ -135,6 +136,7 @@
+ 
+         BasicBlock firstBlock = program.basicBlockAt(0);
+         BasicBlock continueBlock = splitter.split(firstBlock, null);
++        entryBlockReplacement = continueBlock.getIndex();
+         BasicBlock switchStateBlock = program.createBasicBlock();
+         TextLocation location = continueBlock.getFirstInstruction().getLocation();
+ 
+@@ -191,7 +193,8 @@
+             return Collections.emptyMap();
+         }
+ 
+-        BitSet live = livenessAnalysis.liveOut(block.getIndex());
++        int livenessIndex = block.getIndex() == entryBlockReplacement ? 0 : block.getIndex();
++        BitSet live = livenessAnalysis.liveOut(livenessIndex);
+ 
+         Map<Instruction, BitSet> result = new LinkedHashMap<>();
+         UsageExtractor use = new UsageExtractor();
+@@ -504,6 +507,8 @@
+             return;
+         }
+ 
++        // Restore SSA before cloning blocks to make the resumed CFG reducible.
++        new PhiUpdater().updatePhis(program, parameterCount + 1);
+         SplittingBackend splittingBackend = new SplittingBackend();
+         int[] weights = new int[graph.size()];
+         for (int i = 0; i < program.basicBlockCount(); ++i) {

@@ -1,0 +1,34 @@
+	at org.teavm.runtime.Fiber.suspend(Fiber.java:250)
+	at java.lang.Thread.sleep()
+	at com.guicedee.wasi.experiment.FiberFailureProbe.verify(FiberFailureProbe.java:12)
+	at com.guicedee.wasi.experiment.FiberFailureProbe.main(FiberFailureProbe.java:20)
+	at org.teavm.runtime.Fiber.lambda$startMain$0(Fiber.java:332)
+	at org.teavm.runtime.Fiber$startMain$lambda$_38_0.run(Fiber.java:332)
+	at org.teavm.runtime.Fiber.start(Fiber.java:341)
+	at org.teavm.runtime.Fiber.resume(Fiber.java:356)
+	at org.teavm.runtime.Fiber$AsyncCallbackImpl.complete(Fiber.java:290)
+	at java.lang.Thread$SleepHandler.run(TThread.java:263)
+	at org.teavm.runtime.EventQueue.next(EventQueue.java:126)
+	at org.teavm.runtime.EventQueue.process(EventQueue.java:85)
+Error: failed to run main module `C:\Java\guicedee-wasi-experiment\target\c\c-fiber-failure-legacy\c-fiber-failure-legacy.wasm`
+
+Caused by:
+    0: failed to invoke command default
+    1: error while executing at wasm backtrace:
+    0:  0x28b43 - c-fiber-failure-legacy.wasm!abort
+    1:   0x209c - c-fiber-failure-legacy.wasm!meth_otr_ExceptionHandling_throwException
+    2:   0x83c8 - c-fiber-failure-legacy.wasm!meth_otr_Fiber_suspend
+    3:   0x6e0f - c-fiber-failure-legacy.wasm!meth_jl_Thread_sleep
+    4:   0x44d8 - c-fiber-failure-legacy.wasm!meth_cgwe_FiberFailureProbe_verify
+    5:   0x93bd - c-fiber-failure-legacy.wasm!meth_cgwe_FiberFailureProbe_main
+    6:  0x22a4d - c-fiber-failure-legacy.wasm!meth_otr_Fiber_startMain_lambda__38_0_run
+    7:  0x1a9f0 - c-fiber-failure-legacy.wasm!meth_otr_Fiber_start_0
+    8:  0x2261f - c-fiber-failure-legacy.wasm!meth_otr_Fiber_AsyncCallbackImpl_complete
+    9:  0x1adc1 - c-fiber-failure-legacy.wasm!meth_jl_Thread_SleepHandler_run
+   10:  0x21cb8 - c-fiber-failure-legacy.wasm!meth_otr_EventQueue_next
+   11:  0x28108 - c-fiber-failure-legacy.wasm!main
+   12:  0x289ea - c-fiber-failure-legacy.wasm!__main_void
+   13:    0x72e - c-fiber-failure-legacy.wasm!_start
+note: using the `WASMTIME_BACKTRACE_DETAILS=1` environment variable may show more debugging information
+    2: wasm trap: wasm `unreachable` instruction executed
+

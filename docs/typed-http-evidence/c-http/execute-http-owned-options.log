@@ -1,0 +1,81 @@
+HTTP_RESULT path=/get?name=a%20b&n=42 outcome=0 status=200 error=-1 bytes=38 live=0 peak=6 ms=2
+HTTP_RESULT path=/post outcome=0 status=201 error=-1 bytes=71 live=0 peak=6 ms=22
+HTTP_RESULT path=/empty outcome=0 status=204 error=-1 bytes=0 live=0 peak=6 ms=0
+WASI_HTTP_GET_POST_OK
+HTTP_RESULT path=/status/404 outcome=0 status=404 error=-1 bytes=9 live=0 peak=6 ms=14
+HTTP_RESULT path=/get?name=a%20b&n=42 outcome=0 status=200 error=-1 bytes=38 live=0 peak=6 ms=15
+HTTP_RESULT path=/status/500 outcome=0 status=500 error=-1 bytes=9 live=0 peak=6 ms=0
+HTTP_RESULT path=/get?name=a%20b&n=42 outcome=0 status=200 error=-1 bytes=38 live=0 peak=6 ms=0
+HTTP_RESULT path=/refused outcome=1 status=0 error=6 bytes=0 live=0 peak=3 ms=2053
+HTTP_RESULT path=/get?name=a%20b&n=42 outcome=0 status=200 error=-1 bytes=38 live=0 peak=6 ms=1
+HTTP_RESULT path=/slow-headers outcome=4 status=0 error=-1 bytes=0 live=0 peak=3 ms=202
+HTTP_RESULT path=/get?name=a%20b&n=42 outcome=0 status=200 error=-1 bytes=38 live=0 peak=6 ms=0
+HTTP_RESULT path=/slow-body outcome=4 status=200 error=-1 bytes=2 live=0 peak=6 ms=215
+HTTP_RESULT path=/get?name=a%20b&n=42 outcome=0 status=200 error=-1 bytes=38 live=0 peak=6 ms=1
+HTTP_RESULT path=/large outcome=3 status=200 error=-1 bytes=0 live=0 peak=6 ms=14
+HTTP_RESULT path=/get?name=a%20b&n=42 outcome=0 status=200 error=-1 bytes=38 live=0 peak=6 ms=0
+HTTP_STREAM_ERROR hyper error: error reading a body from connection
+HTTP_RESULT path=/truncated outcome=1 status=200 error=-1 bytes=2 live=0 peak=6 ms=0
+HTTP_RESULT path=/get?name=a%20b&n=42 outcome=0 status=200 error=-1 bytes=38 live=0 peak=6 ms=0
+WASI_HTTP_FAILURE_RECOVERY_OK
+HTTP_RESULT path=/status/404 outcome=0 status=404 error=-1 bytes=9 live=0 peak=6 ms=0
+HTTP_RESULT path=/get?name=a%20b&n=42 outcome=0 status=200 error=-1 bytes=38 live=0 peak=6 ms=0
+HTTP_RESULT path=/status/500 outcome=0 status=500 error=-1 bytes=9 live=0 peak=6 ms=0
+HTTP_RESULT path=/get?name=a%20b&n=42 outcome=0 status=200 error=-1 bytes=38 live=0 peak=6 ms=0
+HTTP_RESULT path=/refused outcome=1 status=0 error=6 bytes=0 live=0 peak=3 ms=2016
+HTTP_RESULT path=/get?name=a%20b&n=42 outcome=0 status=200 error=-1 bytes=38 live=0 peak=6 ms=0
+HTTP_RESULT path=/slow-headers outcome=4 status=0 error=-1 bytes=0 live=0 peak=3 ms=215
+HTTP_RESULT path=/get?name=a%20b&n=42 outcome=0 status=200 error=-1 bytes=38 live=0 peak=6 ms=0
+HTTP_RESULT path=/slow-body outcome=4 status=200 error=-1 bytes=2 live=0 peak=6 ms=203
+HTTP_RESULT path=/get?name=a%20b&n=42 outcome=0 status=200 error=-1 bytes=38 live=0 peak=6 ms=15
+HTTP_RESULT path=/large outcome=3 status=200 error=-1 bytes=0 live=0 peak=6 ms=0
+HTTP_RESULT path=/get?name=a%20b&n=42 outcome=0 status=200 error=-1 bytes=38 live=0 peak=6 ms=0
+HTTP_STREAM_ERROR hyper error: error reading a body from connection
+HTTP_RESULT path=/truncated outcome=1 status=200 error=-1 bytes=2 live=0 peak=6 ms=0
+HTTP_RESULT path=/get?name=a%20b&n=42 outcome=0 status=200 error=-1 bytes=38 live=0 peak=6 ms=0
+HTTP_RESULT path=/status/404 outcome=0 status=404 error=-1 bytes=9 live=0 peak=6 ms=0
+HTTP_RESULT path=/get?name=a%20b&n=42 outcome=0 status=200 error=-1 bytes=38 live=0 peak=6 ms=0
+HTTP_RESULT path=/status/500 outcome=0 status=500 error=-1 bytes=9 live=0 peak=6 ms=0
+HTTP_RESULT path=/get?name=a%20b&n=42 outcome=0 status=200 error=-1 bytes=38 live=0 peak=6 ms=0
+HTTP_RESULT path=/refused outcome=1 status=0 error=6 bytes=0 live=0 peak=3 ms=2042
+HTTP_RESULT path=/get?name=a%20b&n=42 outcome=0 status=200 error=-1 bytes=38 live=0 peak=6 ms=0
+HTTP_RESULT path=/slow-headers outcome=4 status=0 error=-1 bytes=0 live=0 peak=3 ms=203
+HTTP_RESULT path=/get?name=a%20b&n=42 outcome=0 status=200 error=-1 bytes=38 live=0 peak=6 ms=0
+HTTP_RESULT path=/slow-body outcome=4 status=200 error=-1 bytes=2 live=0 peak=6 ms=202
+HTTP_RESULT path=/get?name=a%20b&n=42 outcome=0 status=200 error=-1 bytes=38 live=0 peak=6 ms=1
+HTTP_RESULT path=/large outcome=3 status=200 error=-1 bytes=0 live=0 peak=6 ms=1
+HTTP_RESULT path=/get?name=a%20b&n=42 outcome=0 status=200 error=-1 bytes=38 live=0 peak=6 ms=1
+HTTP_STREAM_ERROR hyper error: error reading a body from connection
+HTTP_RESULT path=/truncated outcome=1 status=200 error=-1 bytes=2 live=0 peak=6 ms=1
+HTTP_RESULT path=/get?name=a%20b&n=42 outcome=0 status=200 error=-1 bytes=38 live=0 peak=6 ms=0
+HTTP_RESULT path=/status/404 outcome=0 status=404 error=-1 bytes=9 live=0 peak=6 ms=0
+HTTP_RESULT path=/get?name=a%20b&n=42 outcome=0 status=200 error=-1 bytes=38 live=0 peak=6 ms=0
+HTTP_RESULT path=/status/500 outcome=0 status=500 error=-1 bytes=9 live=0 peak=6 ms=0
+HTTP_RESULT path=/get?name=a%20b&n=42 outcome=0 status=200 error=-1 bytes=38 live=0 peak=6 ms=0
+HTTP_RESULT path=/refused outcome=1 status=0 error=6 bytes=0 live=0 peak=3 ms=2044
+HTTP_RESULT path=/get?name=a%20b&n=42 outcome=0 status=200 error=-1 bytes=38 live=0 peak=6 ms=1
+HTTP_RESULT path=/slow-headers outcome=4 status=0 error=-1 bytes=0 live=0 peak=3 ms=216
+Error: failed to run main module `C:\Java\guicedee-wasi-experiment\target\c\c-http\http-owned-options.wasm`
+
+Caused by:
+    0: failed to invoke `run` function
+    1: error while executing at wasm backtrace:
+    0:  0x2e2d2 - http-owned-options-core.wasm!wasi_clocks_monotonic_clock_subscribe_instant
+    1:  0x2de34 - http-owned-options-core.wasm!wait_ready
+    2:  0x2d939 - http-owned-options-core.wasm!exchange
+    3:  0x2cfe0 - http-owned-options-core.wasm!guicedee_http_exchange
+    4:   0x632e - http-owned-options-core.wasm!meth_cgwe_HttpProbe_request
+    5:   0x8001 - http-owned-options-core.wasm!meth_cgwe_HttpProbe_ok
+    6:   0x95a5 - http-owned-options-core.wasm!meth_cgwe_HttpProbe_failures
+    7:   0x9d58 - http-owned-options-core.wasm!meth_cgwe_HttpProbe_main
+    8:  0x26acf - http-owned-options-core.wasm!meth_otr_Fiber_startMain_lambda__38_0_run
+    9:  0x267fc - http-owned-options-core.wasm!meth_otr_Fiber_start_0
+   10:  0x26748 - http-owned-options-core.wasm!meth_otr_Fiber_start
+   11:  0x26a1d - http-owned-options-core.wasm!meth_otr_Fiber_startMain
+   12:  0x2c820 - http-owned-options-core.wasm!main
+   13:  0x2ffd8 - http-owned-options-core.wasm!__main_void
+   14:   0x299e - http-owned-options-core.wasm!_start
+   15:  0x9b8e1 - wit-component:adapter:wasi_snapshot_preview1!wasi:cli/run@0.2.12#run
+note: using the `WASMTIME_BACKTRACE_DETAILS=1` environment variable may show more debugging information
+    2: resource table has no free keys
+

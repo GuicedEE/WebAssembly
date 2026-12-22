@@ -1,0 +1,40 @@
+--- org/teavm/backend/c/generate/ClassGenerator.java
++++ org/teavm/backend/c/generate/ClassGenerator.java
+@@ -91,6 +91,7 @@
+     private CodeWriter prologueWriter;
+     private CodeWriter codeWriter;
+     private CodeWriter initWriter;
++    private CodeWriter classMetadataWriter;
+     private CodeWriter headerWriter;
+     private CodeWriter callSitesWriter;
+     private IncludeManager includes;
+@@ -612,6 +613,7 @@
+         if (classLayout != null) {
+             codeWriter.println("static int16_t teavm_classLayouts_" + name + "[" + (classLayout.length + 1) + "];");
+         }
++        classMetadataWriter = codeWriter.fragment();
+         codeWriter.print("alignas(8) ").print(structName).print(" ").print(name);
+ 
+         if (className != null) {
+@@ -968,7 +970,20 @@
+             }
+         }
+ 
+-        if (initMethod) {
++        if (initMethod && !context.isIncremental()) {
++            // Compound literals referenced by a vtable must outlive sysinitclass.
++            // Emit them at file scope and copy the scalar/pointer header at startup.
++            String headerStorageName = context.getNames().forClassInstance(type) + "_metadata";
++            classMetadataWriter.print("static const TeaVM_Class ").print(headerStorageName).println(" = {").indent();
++            for (int i = 0; i < initializers.size(); ++i) {
++                if (i > 0) classMetadataWriter.println(",");
++                FieldInitializer initializer = initializers.get(i);
++                classMetadataWriter.print(".").print(initializer.name).print(" = ");
++                initializer.value.accept(classMetadataWriter);
++            }
++            classMetadataWriter.outdent().println("};");
++            initWriter.print("*vt_").print(String.valueOf(depth)).print(" = ").print(headerStorageName).println(";");
++        } else if (initMethod) {
+             for (FieldInitializer initializer : initializers) {
+                 initWriter.print("vt_").print(String.valueOf(depth)).print("->").print(initializer.name)
+                         .print(" = ");

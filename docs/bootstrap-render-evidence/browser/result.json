@@ -1,0 +1,136 @@
+{
+  "status": "FAIL",
+  "deployment": false,
+  "assets": [
+    {
+      "package": "bootstrap",
+      "version": "5.3.8",
+      "tarball": "https://registry.npmjs.org/bootstrap/-/bootstrap-5.3.8.tgz",
+      "integrity": "sha512-HP1SZDqaLDPwsNiqRqi5NcP0SSXciX2s9E+RyqJIIqGo+vJeN5AJVM98CXmW/Wux0nQ5L7jeWUdplCEf0Ee+tg==",
+      "member": "package/dist/css/bootstrap.min.css",
+      "file": "bootstrap-5.3.8-bootstrap.min.css",
+      "sha256": "d85327d99c7a3ee1f9b5d0500d1370acea3ad2db39c163c2f51f232baedbdede"
+    },
+    {
+      "package": "bootstrap",
+      "version": "5.3.8",
+      "tarball": "https://registry.npmjs.org/bootstrap/-/bootstrap-5.3.8.tgz",
+      "integrity": "sha512-HP1SZDqaLDPwsNiqRqi5NcP0SSXciX2s9E+RyqJIIqGo+vJeN5AJVM98CXmW/Wux0nQ5L7jeWUdplCEf0Ee+tg==",
+      "member": "package/dist/js/bootstrap.min.js",
+      "file": "bootstrap-5.3.8-bootstrap.min.js",
+      "sha256": "7b0f14895d69247fd88e93840489cfd47c55bd3fd27eb0a6c12a14cc5f492207"
+    },
+    {
+      "package": "bootstrap",
+      "version": "5.3.8",
+      "tarball": "https://registry.npmjs.org/bootstrap/-/bootstrap-5.3.8.tgz",
+      "integrity": "sha512-HP1SZDqaLDPwsNiqRqi5NcP0SSXciX2s9E+RyqJIIqGo+vJeN5AJVM98CXmW/Wux0nQ5L7jeWUdplCEf0Ee+tg==",
+      "member": "package/LICENSE",
+      "file": "bootstrap-5.3.8-LICENSE",
+      "sha256": "4620c84ad5ce8602ff65640ed6b7c8b78ebb9e036584f0ebc1ccc88206a4bb51"
+    },
+    {
+      "package": "@popperjs/core",
+      "version": "2.11.8",
+      "tarball": "https://registry.npmjs.org/@popperjs/core/-/core-2.11.8.tgz",
+      "integrity": "sha512-P1st0aksCrn9sGZhp8GMYwBnQsbvAWsZAX44oXNNvLHGqAOcoVxmjZiohstwQ7SqKnbR47akdNi+uleWD8+g6A==",
+      "member": "package/dist/umd/popper.min.js",
+      "file": "@popperjs-core-2.11.8-popper.min.js",
+      "sha256": "c212f4b505a86352aed62b24a8f16f999f821ecbe6456c7f3c8a04bc87968782"
+    },
+    {
+      "package": "@popperjs/core",
+      "version": "2.11.8",
+      "tarball": "https://registry.npmjs.org/@popperjs/core/-/core-2.11.8.tgz",
+      "integrity": "sha512-P1st0aksCrn9sGZhp8GMYwBnQsbvAWsZAX44oXNNvLHGqAOcoVxmjZiohstwQ7SqKnbR47akdNi+uleWD8+g6A==",
+      "member": "package/LICENSE.md",
+      "file": "@popperjs-core-2.11.8-LICENSE.md",
+      "sha256": "bf67e2c9b7974543bb18ced3a0b37f53729aaff953b442dd89a3adaf90fd93e8"
+    }
+  ],
+  "runtimes": {
+    "jvm": {
+      "checks": {
+        "desktop_two_columns": true,
+        "card_style": true,
+        "button_style": true,
+        "disabled_button": true,
+        "typed_css": true,
+        "badge_color": false,
+        "badge_pill": false,
+        "collapse_initially_hidden": true,
+        "collapse_opens": false,
+        "collapse_closes": false,
+        "mobile_stacked": true,
+        "no_horizontal_overflow": true,
+        "no_script_injection": true,
+        "no_browser_errors": true
+      },
+      "observations": {
+        "badge_background": "rgba(0, 0, 0, 0)",
+        "badge_radius": "6px",
+        "badge_classes": "badge badge-pill badge-primary",
+        "collapse_attributes": {
+          "aria-controls": "item-0-details",
+          "aria-expanded": "false",
+          "class": "btn btn-primary",
+          "data-target": "#item-0-details",
+          "data-toggle": "collapse",
+          "id": "item-0-toggle",
+          "type": "button"
+        }
+      },
+      "errors": [],
+      "html_sha256": "fd792abe15220f13c576ce937249929dc396b83904f62dcb8497ae7b7d1b9324",
+      "css_sha256": "4fe873f9fd8471e2dc0c1ff1b1904e86c1ae109ae59f67fb8e4cc32d8eb8694e"
+    },
+    "wasi": {
+      "checks": {
+        "desktop_two_columns": true,
+        "card_style": true,
+        "button_style": true,
+        "disabled_button": true,
+        "typed_css": true,
+        "badge_color": false,
+        "badge_pill": false,
+        "collapse_initially_hidden": true,
+        "collapse_opens": false,
+        "collapse_closes": false,
+        "mobile_stacked": true,
+        "no_horizontal_overflow": true,
+        "no_script_injection": true,
+        "no_browser_errors": true
+      },
+      "observations": {
+        "badge_background": "rgba(0, 0, 0, 0)",
+        "badge_radius": "6px",
+        "badge_classes": "badge badge-pill badge-primary",
+        "collapse_attributes": {
+          "aria-controls": "item-0-details",
+          "aria-expanded": "false",
+          "class": "btn btn-primary",
+          "data-target": "#item-0-details",
+          "data-toggle": "collapse",
+          "id": "item-0-toggle",
+          "type": "button"
+        }
+      },
+      "errors": [],
+      "html_sha256": "fd792abe15220f13c576ce937249929dc396b83904f62dcb8497ae7b7d1b9324",
+      "css_sha256": "4fe873f9fd8471e2dc0c1ff1b1904e86c1ae109ae59f67fb8e4cc32d8eb8694e"
+    }
+  },
+  "controls": {
+    "bootstrap_version": true,
+    "badge": true,
+    "collapse": true
+  },
+  "playwright_version": "1.64.1",
+  "render_result_sha256": "db422f8e67369da02a48857621dfa422419c0af68690b761997dcc0583c1282c",
+  "browser": "156.0.8078.4",
+  "cleanup": {
+    "server_closed": true,
+    "thread_joined": true
+  },
+  "script_sha256": "a2d7f2ec15d2cb8736352bd8384d1a28348cc31b621c57482d663496d59b4daf"
+}

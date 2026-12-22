@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: Apache-2.0
 package com.guicedee.wasi.experiment;
 
 /** Exercise heap growth/live references, object-array class packing and cooperative timer waits. */

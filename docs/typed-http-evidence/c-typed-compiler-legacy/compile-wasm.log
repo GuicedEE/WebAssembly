@@ -1,0 +1,88 @@
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-typed-compiler-legacy\wasi_all.c:13:
+com/guicedee/wasi/experiment/TypedCompilerProbe.java:30:24: error: assigning to 'void *' from incompatible type 'double'
+   30 |         teavm_local_30 = TEAVM_ARRAY_AT(teavm_local_19, double, teavm_local_11);
+      |                        ^ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+com/guicedee/wasi/experiment/TypedCompilerProbe.java:30:105: error: passing 'void *' to parameter of incompatible type 'double'
+   30 |         teavm_local_20 = (teavm_local_20 ^ TEAVM_WITH_CALL_SITE_ID(295, meth_jl_Double_doubleToLongBits(teavm_local_30)));
+      |                                                                                                         ^~~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-typed-compiler-legacy\classes/com/guicedee/wasi/experiment\../../../../java/lang/Double.h:11:54: note: passing argument to parameter here
+   11 | extern int64_t meth_jl_Double_doubleToLongBits(double);
+      |                                                      ^
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-typed-compiler-legacy\wasi_all.c:13:
+com/guicedee/wasi/experiment/TypedCompilerProbe.java:30:71: error: passing 'void *' to parameter of incompatible type 'double'
+   30 |     TEAVM_WITH_CALL_SITE_ID(302, meth_otr_Fiber_push_3(teavm_local_2, teavm_local_30));
+      |                                                                       ^~~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-typed-compiler-legacy\classes/com/guicedee/wasi/experiment\../../../../org/teavm/runtime/Fiber.h:33:48: note: passing argument to parameter here
+   33 | extern void meth_otr_Fiber_push_3(void*, double);
+      |                                                ^
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-typed-compiler-legacy\wasi_all.c:13:
+com/guicedee/wasi/experiment/TypedCompilerProbe.java:33:24: error: assigning to 'void *' from incompatible type 'float'
+   33 |         teavm_local_30 = TEAVM_ARRAY_AT(teavm_local_16, float, teavm_local_11);
+      |                        ^ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+com/guicedee/wasi/experiment/TypedCompilerProbe.java:33:42: error: invalid operands to binary expression ('float' and 'void *')
+   33 |         teavm_local_17 = (teavm_local_17 + teavm_local_30);
+      |                           ~~~~~~~~~~~~~~ ^ ~~~~~~~~~~~~~~
+com/guicedee/wasi/experiment/TypedCompilerProbe.java:33:71: error: passing 'void *' to parameter of incompatible type 'float'
+   33 |     TEAVM_WITH_CALL_SITE_ID(317, meth_otr_Fiber_push_2(teavm_local_2, teavm_local_30));
+      |                                                                       ^~~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-typed-compiler-legacy\classes/com/guicedee/wasi/experiment\../../../../org/teavm/runtime/Fiber.h:32:47: note: passing argument to parameter here
+   32 | extern void meth_otr_Fiber_push_2(void*, float);
+      |                                               ^
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-typed-compiler-legacy\wasi_all.c:13:
+com/guicedee/wasi/experiment/TypedCompilerProbe.java:39:40: error: invalid operands to binary expression ('int64_t' (aka 'long long') and 'void *')
+   39 |         teavm_local_9 = (teavm_local_9 ^ teavm_local_30);
+      |                          ~~~~~~~~~~~~~ ^ ~~~~~~~~~~~~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-typed-compiler-legacy\wasi_all.c:17:
+classes/com/guicedee/wasi/experiment/TypedCompilerProbe@dTarget.c:74:44: error: no member named 'genericType' in 'struct (unnamed at classes/com/guicedee/wasi/experiment/TypedCompilerProbe@dTarget.c:65:88)'
+   65 |                                         { .annotations = (TeaVM_AnnotationInfoList*) &(struct { int32_t count; TeaVM_AnnotationInfo data[1]; }) {
+      |                                                                                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   66 |                                             .count = 1,
+      |                                             ~~~~~~~~~~~
+   67 |                                             .data = {
+      |                                             ~~~~~~~~~
+   68 |                                                 {
+      |                                                 ~
+   69 |                                                     .constructor = &meth_cgwe_TypedCompilerProbe_Tag___impl_create,
+      |                                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   70 |                                                     .data = &(cls_cgwe_TypedCompilerProbe_Tag___nativeData) {
+      |                                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   71 |                                                         .fld_value = (TeaVM_Object**) TEAVM_GET_STRING_ADDRESS(48)}
+      |                                                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   72 |                                                 }
+      |                                                 ~
+   73 |                                             }
+      |                                             ~
+   74 |                                         } .genericType = &(TeaVM_GenericTypeInfo) { .kind = 0, .parameterized = {
+      |                                         ~  ^
+classes/com/guicedee/wasi/experiment/TypedCompilerProbe@dTarget.c:74:56: error: expression is not assignable
+   65 |                                         { .annotations = (TeaVM_AnnotationInfoList*) &(struct { int32_t count; TeaVM_AnnotationInfo data[1]; }) {
+      |                                                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   66 |                                             .count = 1,
+      |                                             ~~~~~~~~~~~
+   67 |                                             .data = {
+      |                                             ~~~~~~~~~
+   68 |                                                 {
+      |                                                 ~
+   69 |                                                     .constructor = &meth_cgwe_TypedCompilerProbe_Tag___impl_create,
+      |                                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   70 |                                                     .data = &(cls_cgwe_TypedCompilerProbe_Tag___nativeData) {
+      |                                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   71 |                                                         .fld_value = (TeaVM_Object**) TEAVM_GET_STRING_ADDRESS(48)}
+      |                                                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   72 |                                                 }
+      |                                                 ~
+   73 |                                             }
+      |                                             ~
+   74 |                                         } .genericType = &(TeaVM_GenericTypeInfo) { .kind = 0, .parameterized = {
+      |                                         ~~~~~~~~~~~~~~ ^
+classes/com/guicedee/wasi/experiment/TypedCompilerProbe@dTarget.c:63:37: error: initializer element is not a compile-time constant
+   63 |                                     .count = 1,
+      |                                     ^
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-typed-compiler-legacy\wasi_all.c:212:
+C:\Java\guicedee-wasi-experiment\target\c\c-typed-compiler-legacy\log.c:38:47: warning: passing 'wchar_t *' (aka 'int *') to parameter of type 'char32_t *' (aka 'unsigned int *') converts between pointers to integer types with different sign [-Wpointer-sign]
+   38 |                     s = teavm_utf16ToUtf32(s, out++);
+      |                                               ^~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-typed-compiler-legacy\log.c:13:69: note: passing argument to parameter 'target' here
+   13 |     static char16_t* teavm_utf16ToUtf32(char16_t* source, char32_t* target) {
+      |                                                                     ^
+1 warning and 10 errors generated.

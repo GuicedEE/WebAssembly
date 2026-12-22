@@ -1,0 +1,55 @@
+--- upstream/tools/jackson/databind/deser/impl/MethodProperty.java
++++ wasi/tools/jackson/databind/deser/impl/MethodProperty.java
+@@ -26,9 +26,9 @@
+     extends SettableBeanProperty
+ {
+     // @since 3.3
+-    private static final MethodType SETTER_TYPE = methodType(void.class, Object.class, Object.class);
+-    // @since 3.3
+-    private static final MethodType SETTER_RETURN_TYPE = methodType(Object.class, Object.class, Object.class);
++    private static final MethodType SETTER_TYPE = null;
++    // @since 3.3
++    private static final MethodType SETTER_RETURN_TYPE = null;
+ 
+     protected final AnnotatedMember _annotated;
+ 
+@@ -141,7 +141,7 @@
+             value = _valueDeserializer.deserializeWithType(p, ctxt, _valueTypeDeserializer);
+         }
+         try {
+-            _setterHandle().invokeExact(instance, value);
++            _annotated.setValue(instance, value);
+         } catch (Throwable e) {
+             _throwAsJacksonE(p, e, value);
+         }
+@@ -170,7 +170,9 @@
+             value = _valueDeserializer.deserializeWithType(p, ctxt, _valueTypeDeserializer);
+         }
+         try {
+-            Object result = _setterReturnHandle().invokeExact(instance, value);
++            Object result;
++            if (_annotated instanceof AnnotatedMethod m) result = m.callOnWith(instance, value);
++            else { _annotated.setValue(instance, value); result = null; }
+             return (result == null) ? instance : result;
+         } catch (Throwable e) {
+             _throwAsJacksonE(p, e, value);
+@@ -188,7 +190,7 @@
+             }
+         }
+         try {
+-            _setterHandle().invokeExact(instance, value);
++            _annotated.setValue(instance, value);
+         } catch (Throwable e) {
+             _throwAsJacksonE(ctxt.getParser(), e, value);
+         }
+@@ -204,7 +206,9 @@
+             }
+         }
+         try {
+-            Object result = _setterReturnHandle().invokeExact(instance, value);
++            Object result;
++            if (_annotated instanceof AnnotatedMethod m) result = m.callOnWith(instance, value);
++            else { _annotated.setValue(instance, value); result = null; }
+             return (result == null) ? instance : result;
+         } catch (Throwable e) {
+             _throwAsJacksonE(ctxt.getParser(), e, value);

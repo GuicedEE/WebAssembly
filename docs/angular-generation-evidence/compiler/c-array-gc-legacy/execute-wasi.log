@@ -1,0 +1,26 @@
+WASI_CLASS_ROOTS before=125 after=125 expected=125
+WASI_GC_COLLECTION
+	at com.guicedee.wasi.experiment.ArrayGcProbe.main(ArrayGcProbe.java:20)
+	at org.teavm.runtime.Fiber.lambda$startMain$0(Fiber.java:332)
+	at org.teavm.runtime.Fiber$startMain$lambda$_38_0.run(Fiber.java:332)
+	at org.teavm.runtime.Fiber.start(Fiber.java:341)
+	at org.teavm.runtime.Fiber.start(Fiber.java:328)
+	at org.teavm.runtime.Fiber.startMain(Fiber.java:332)
+Error: failed to run main module `C:\Java\guicedee-wasi-experiment\target\c\c-array-gc-legacy\c-array-gc-legacy.wasm`
+
+Caused by:
+    0: failed to invoke command default
+    1: error while executing at wasm backtrace:
+    0:  0x205f2 - c-array-gc-legacy.wasm!abort
+    1:   0x1c02 - c-array-gc-legacy.wasm!meth_otr_ExceptionHandling_throwException
+    2:   0x1536 - c-array-gc-legacy.wasm!meth_cgwe_ArrayGcProbe_main
+    3:  0x19be7 - c-array-gc-legacy.wasm!meth_otr_Fiber_startMain_lambda__38_0_run
+    4:  0x19916 - c-array-gc-legacy.wasm!meth_otr_Fiber_start_0
+    5:  0x19862 - c-array-gc-legacy.wasm!meth_otr_Fiber_start
+    6:  0x19b37 - c-array-gc-legacy.wasm!meth_otr_Fiber_startMain
+    7:  0x1fb51 - c-array-gc-legacy.wasm!main
+    8:  0x20499 - c-array-gc-legacy.wasm!__main_void
+    9:    0x672 - c-array-gc-legacy.wasm!_start
+note: using the `WASMTIME_BACKTRACE_DETAILS=1` environment variable may show more debugging information
+    2: wasm trap: wasm `unreachable` instruction executed
+

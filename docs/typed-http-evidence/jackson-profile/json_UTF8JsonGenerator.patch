@@ -1,0 +1,11 @@
+--- upstream/tools/jackson/core/json/UTF8JsonGenerator.java
++++ wasi/tools/jackson/core/json/UTF8JsonGenerator.java
+@@ -1651,7 +1651,7 @@
+             ++offset;
+         }
+         if (offset > start) {
+-            text.getBytes(start, offset, _outputBuffer, _outputTail);
++            for (int i = start; i < offset; i++) _outputBuffer[_outputTail + i - start] = (byte) text.charAt(i);
+             _outputTail += (offset - start);
+         }
+         return offset;

@@ -1,0 +1,20 @@
+--- upstream/tools/jackson/databind/ser/BeanPropertyWriter.java
++++ wasi/tools/jackson/databind/ser/BeanPropertyWriter.java
+@@ -45,7 +45,7 @@
+ public class BeanPropertyWriter
+     extends PropertyWriter // which extends `ConcreteBeanPropertyBase`
+ {
+-    private static final MethodType GETTER_TYPE = methodType(Object.class, Object.class);
++    private static final MethodType GETTER_TYPE = null;
+ 
+     /**
+      * Marker object used to indicate "do not serialize if empty"
+@@ -880,7 +880,7 @@
+      */
+     public final Object get(Object bean) throws Exception {
+         try {
+-            return _accessorHandle().invokeExact(bean);
++            return _member.getValue(bean);
+         } catch (Throwable e) {
+             throw sneakyThrow(e);
+         }

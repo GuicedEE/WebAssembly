@@ -1,0 +1,104 @@
+WASI_JACKSON_OK dto annotation generic-list unicode null malformed recovery
+[FINE] Module execution: 0ms
+[FINE] Interceptors creation: 0ms
+[FINE] TypeListeners & ProvisionListener creation: 0ms
+[FINE] Scopes creation: 0ms
+[FINE] Converters creation: 0ms
+[FINE] Binding creation: 0ms
+[FINE] Module annotated method scanners creation: 0ms
+[FINE] Private environment creation: 0ms
+[FINE] Injector construction: 0ms
+[FINE] Binding initialization: 0ms
+[FINE] Binding indexing: 0ms
+[FINE] Collecting injection requests: 0ms
+[FINE] Binding validation: 0ms
+[FINE] Static validation: 0ms
+[FINE] Instance member validation: 0ms
+[FINE] Provider verification: 0ms
+[FINE] Delayed Binding initialization: 0ms
+[FINE] Static member injection: 0ms
+[FINE] Instance injection: 0ms
+[FINE] Preloading singletons: 0ms
+TYPED_HTTP_RESULT path=/dto/caf%C3%A9%20%2F%3F?search=a%20b%26c outcome=0 status=200 live=0
+TYPED_HTTP_RESULT path=/post outcome=0 status=201 live=0
+TYPED_HTTP_RESULT path=/list outcome=0 status=200 live=0
+TYPED_HTTP_RESULT path=/empty outcome=0 status=204 live=0
+WASI_TYPED_HTTP_INJECTION_OK named provider singleton full-generic-types
+TYPED_HTTP_RESULT path=/dto/caf%C3%A9%20%2F%3F?search=a%20b%26c outcome=0 status=200 live=0
+TYPED_HTTP_RESULT path=/dto/caf%C3%A9%20%2F%3F?search=a%20b%26c outcome=0 status=200 live=0
+TYPED_HTTP_RESULT path=/status/404 outcome=0 status=404 live=0
+TYPED_HTTP_RESULT path=/dto/caf%C3%A9%20%2F%3F?search=a%20b%26c outcome=0 status=200 live=0
+TYPED_HTTP_RESULT path=/status/500 outcome=0 status=500 live=0
+TYPED_HTTP_RESULT path=/dto/caf%C3%A9%20%2F%3F?search=a%20b%26c outcome=0 status=200 live=0
+TYPED_HTTP_RESULT path=/malformed outcome=0 status=200 live=0
+TYPED_HTTP_RESULT path=/dto/caf%C3%A9%20%2F%3F?search=a%20b%26c outcome=0 status=200 live=0
+TYPED_HTTP_RESULT path=/wrong-shape outcome=0 status=200 live=0
+TYPED_HTTP_RESULT path=/dto/caf%C3%A9%20%2F%3F?search=a%20b%26c outcome=0 status=200 live=0
+TYPED_HTTP_RESULT path=/slow-headers outcome=4 status=0 live=0
+TYPED_HTTP_RESULT path=/dto/caf%C3%A9%20%2F%3F?search=a%20b%26c outcome=0 status=200 live=0
+TYPED_HTTP_RESULT path=/slow-body outcome=4 status=200 live=0
+TYPED_HTTP_RESULT path=/dto/caf%C3%A9%20%2F%3F?search=a%20b%26c outcome=0 status=200 live=0
+TYPED_HTTP_RESULT path=/large outcome=3 status=200 live=0
+TYPED_HTTP_RESULT path=/dto/caf%C3%A9%20%2F%3F?search=a%20b%26c outcome=0 status=200 live=0
+HTTP_STREAM_ERROR hyper error: error reading a body from connection
+TYPED_HTTP_RESULT path=/truncated outcome=1 status=200 live=0
+TYPED_HTTP_RESULT path=/dto/caf%C3%A9%20%2F%3F?search=a%20b%26c outcome=0 status=200 live=0
+TYPED_HTTP_RESULT path=/status/404 outcome=0 status=404 live=0
+TYPED_HTTP_RESULT path=/dto/caf%C3%A9%20%2F%3F?search=a%20b%26c outcome=0 status=200 live=0
+TYPED_HTTP_RESULT path=/status/500 outcome=0 status=500 live=0
+TYPED_HTTP_RESULT path=/dto/caf%C3%A9%20%2F%3F?search=a%20b%26c outcome=0 status=200 live=0
+TYPED_HTTP_RESULT path=/malformed outcome=0 status=200 live=0
+TYPED_HTTP_RESULT path=/dto/caf%C3%A9%20%2F%3F?search=a%20b%26c outcome=0 status=200 live=0
+TYPED_HTTP_RESULT path=/wrong-shape outcome=0 status=200 live=0
+TYPED_HTTP_RESULT path=/dto/caf%C3%A9%20%2F%3F?search=a%20b%26c outcome=0 status=200 live=0
+TYPED_HTTP_RESULT path=/slow-headers outcome=4 status=0 live=0
+TYPED_HTTP_RESULT path=/dto/caf%C3%A9%20%2F%3F?search=a%20b%26c outcome=0 status=200 live=0
+TYPED_HTTP_RESULT path=/slow-body outcome=4 status=200 live=0
+TYPED_HTTP_RESULT path=/dto/caf%C3%A9%20%2F%3F?search=a%20b%26c outcome=0 status=200 live=0
+TYPED_HTTP_RESULT path=/large outcome=3 status=200 live=0
+TYPED_HTTP_RESULT path=/dto/caf%C3%A9%20%2F%3F?search=a%20b%26c outcome=0 status=200 live=0
+HTTP_STREAM_ERROR hyper error: error reading a body from connection
+TYPED_HTTP_RESULT path=/truncated outcome=1 status=200 live=0
+TYPED_HTTP_RESULT path=/dto/caf%C3%A9%20%2F%3F?search=a%20b%26c outcome=0 status=200 live=0
+TYPED_HTTP_RESULT path=/status/404 outcome=0 status=404 live=0
+TYPED_HTTP_RESULT path=/dto/caf%C3%A9%20%2F%3F?search=a%20b%26c outcome=0 status=200 live=0
+TYPED_HTTP_RESULT path=/status/500 outcome=0 status=500 live=0
+TYPED_HTTP_RESULT path=/dto/caf%C3%A9%20%2F%3F?search=a%20b%26c outcome=0 status=200 live=0
+TYPED_HTTP_RESULT path=/malformed outcome=0 status=200 live=0
+TYPED_HTTP_RESULT path=/dto/caf%C3%A9%20%2F%3F?search=a%20b%26c outcome=0 status=200 live=0
+TYPED_HTTP_RESULT path=/wrong-shape outcome=0 status=200 live=0
+TYPED_HTTP_RESULT path=/dto/caf%C3%A9%20%2F%3F?search=a%20b%26c outcome=0 status=200 live=0
+TYPED_HTTP_RESULT path=/slow-headers outcome=4 status=0 live=0
+TYPED_HTTP_RESULT path=/dto/caf%C3%A9%20%2F%3F?search=a%20b%26c outcome=0 status=200 live=0
+TYPED_HTTP_RESULT path=/slow-body outcome=4 status=200 live=0
+TYPED_HTTP_RESULT path=/dto/caf%C3%A9%20%2F%3F?search=a%20b%26c outcome=0 status=200 live=0
+TYPED_HTTP_RESULT path=/large outcome=3 status=200 live=0
+TYPED_HTTP_RESULT path=/dto/caf%C3%A9%20%2F%3F?search=a%20b%26c outcome=0 status=200 live=0
+Error: failed to run main module `C:\Java\guicedee-wasi-experiment\target\c\c-typed-http-compiler-4\http-owned-options.wasm`
+
+Caused by:
+    0: failed to invoke `run` function
+    1: error while executing at wasm backtrace:
+    0: 0x220332b - http-owned-options-core.wasm!wasi_clocks_monotonic_clock_subscribe_instant
+    1: 0x220254a - http-owned-options-core.wasm!wait_ready
+    2: 0x2201fae - http-owned-options-core.wasm!exchange
+    3: 0x2202758 - http-owned-options-core.wasm!guicedee_http_json_exchange
+    4: 0x506fc0 - http-owned-options-core.wasm!meth_cgwr_NativeHttp_send
+    5: 0x5056fa - http-owned-options-core.wasm!meth_cgwe_WasiHttpTransport_send
+    6: 0x4fb8ac - http-owned-options-core.wasm!meth_cgwe_WasiRestClient_send_0
+    7: 0x4f8d62 - http-owned-options-core.wasm!meth_cgwe_WasiRestClient_send
+    8: 0x4f51f5 - http-owned-options-core.wasm!meth_cgwe_TypedHttpProbe_Application_failure
+    9: 0x4f2bf3 - http-owned-options-core.wasm!meth_cgwe_TypedHttpProbe_Application_run
+   10: 0x4eb303 - http-owned-options-core.wasm!meth_cgwe_TypedHttpProbe_main
+   11: 0x15b7074 - http-owned-options-core.wasm!meth_otr_Fiber_lambda_startMain_0
+   12: 0x15b79fa - http-owned-options-core.wasm!meth_otr_Fiber_startMain_lambda__38_0_run
+   13: 0x15b6d50 - http-owned-options-core.wasm!meth_otr_Fiber_start_0
+   14: 0x15b6c5d - http-owned-options-core.wasm!meth_otr_Fiber_start
+   15: 0x15b6edd - http-owned-options-core.wasm!meth_otr_Fiber_startMain
+   16: 0x2200a94 - http-owned-options-core.wasm!main
+   17: 0x2207a9d - http-owned-options-core.wasm!__main_void
+   18:  0x2697b - http-owned-options-core.wasm!_start
+   19: 0x3473dda - wit-component:adapter:wasi_snapshot_preview1!wasi:cli/run@0.2.12#run
+note: using the `WASMTIME_BACKTRACE_DETAILS=1` environment variable may show more debugging information
+    2: resource table has no free keys
+

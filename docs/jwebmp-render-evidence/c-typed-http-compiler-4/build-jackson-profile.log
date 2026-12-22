@@ -1,0 +1,13 @@
+C:\Java\guicedee-wasi-experiment\target\jackson-profile\sources\tools\jackson\databind\cfg\MapperBuilder.java:1192: warning: [removal] SecurityManager in java.lang has been deprecated and marked for removal
+        final SecurityManager sm = System.getSecurityManager();
+              ^
+C:\Java\guicedee-wasi-experiment\target\jackson-profile\sources\tools\jackson\databind\cfg\MapperBuilder.java:1192: warning: [removal] getSecurityManager() in System has been deprecated and marked for removal
+        final SecurityManager sm = System.getSecurityManager();
+                                         ^
+C:\Java\guicedee-wasi-experiment\target\jackson-profile\sources\tools\jackson\databind\cfg\MapperBuilder.java:1197: warning: [removal] AccessController in java.security has been deprecated and marked for removal
+        return AccessController.doPrivileged(new PrivilegedAction<ServiceLoader<T>>() {
+               ^
+Note: C:\Java\guicedee-wasi-experiment\target\jackson-profile\sources\tools\jackson\databind\deser\jdk\JDKFromStringDeserializer.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+3 warnings
+Jackson profile built: 3.3.0-guicedee-wasi-1 23 adapted sources

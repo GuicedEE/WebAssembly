@@ -1,0 +1,18 @@
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-reflective-annotation-legacy\wasi_all.c:16:
+C:\Java\guicedee-wasi-experiment\target\c\c-reflective-annotation-legacy\classes/com/guicedee/wasi/experiment/ReflectiveAnnotationProbe@dLabel@d@d_impl.c:22:175: error: member reference base type 'cls_cgwe_ReflectiveAnnotationProbe_Label___nativeData' (aka 'void') is not a structure or union
+   22 |     return *((TeaVM_String**) ((cls_cgwe_ReflectiveAnnotationProbe_Label___nativeData*) (TEAVM_FIELD(teavm_this_, cls_cgwe_ReflectiveAnnotationProbe_Label___impl, fld_info)))->fld_value);
+      |                               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^ ~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-reflective-annotation-legacy\classes/com/guicedee/wasi/experiment/ReflectiveAnnotationProbe@dLabel@d@d_impl.c:25:156: error: member reference base type 'cls_cgwe_ReflectiveAnnotationProbe_Label___nativeData' (aka 'void') is not a structure or union
+   25 |     return ((cls_cgwe_ReflectiveAnnotationProbe_Label___nativeData*) (TEAVM_FIELD(teavm_this_, cls_cgwe_ReflectiveAnnotationProbe_Label___impl, fld_info)))->fld_number;
+      |            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^ ~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-reflective-annotation-legacy\classes/com/guicedee/wasi/experiment/ReflectiveAnnotationProbe@dLabel@d@d_impl.c:28:156: error: member reference base type 'cls_cgwe_ReflectiveAnnotationProbe_Label___nativeData' (aka 'void') is not a structure or union
+   28 |     return ((cls_cgwe_ReflectiveAnnotationProbe_Label___nativeData*) (TEAVM_FIELD(teavm_this_, cls_cgwe_ReflectiveAnnotationProbe_Label___impl, fld_info)))->fld_enabled;
+      |            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^ ~~~~~~~~~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-reflective-annotation-legacy\wasi_all.c:171:
+C:\Java\guicedee-wasi-experiment\target\c\c-reflective-annotation-legacy\log.c:38:47: warning: passing 'wchar_t *' (aka 'int *') to parameter of type 'char32_t *' (aka 'unsigned int *') converts between pointers to integer types with different sign [-Wpointer-sign]
+   38 |                     s = teavm_utf16ToUtf32(s, out++);
+      |                                               ^~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-reflective-annotation-legacy\log.c:13:69: note: passing argument to parameter 'target' here
+   13 |     static char16_t* teavm_utf16ToUtf32(char16_t* source, char32_t* target) {
+      |                                                                     ^
+1 warning and 3 errors generated.

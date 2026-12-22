@@ -1,0 +1,14 @@
+--- upstream/tools/jackson/databind/introspect/AnnotatedCreatorCollector.java
++++ wasi/tools/jackson/databind/introspect/AnnotatedCreatorCollector.java
+@@ -71,9 +71,9 @@
+             if (_defaultConstructor != null && _intr.hasIgnoreMarker(_config, _defaultConstructor)) {
+                 _defaultConstructor = null;
+             }
+-            constructors.removeIf(constructor ->
++            if (!constructors.isEmpty()) constructors.removeIf(constructor ->
+                     _intr.hasIgnoreMarker(_config, constructor));
+-            factories.removeIf(factory ->
++            if (!factories.isEmpty()) factories.removeIf(factory ->
+                     _intr.hasIgnoreMarker(_config, factory));
+         }
+ 

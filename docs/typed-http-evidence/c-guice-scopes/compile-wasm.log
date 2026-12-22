@@ -1,0 +1,274 @@
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-guice-scopes\wasi_all.c:352:
+com/google/common/collect/Multisets.java:910:41: warning: left operand of comma operator has no effect [-Wunused-value]
+  910 |         TEAVM_WITH_CALL_SITE_ID(43189, (teavm_local_2, teavm_local_3, NULL));
+      |                                         ^~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-guice-scopes\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-guice-scopes\wasi_all.c:352:
+com/google/common/collect/Multisets.java:910:56: warning: left operand of comma operator has no effect [-Wunused-value]
+  910 |         TEAVM_WITH_CALL_SITE_ID(43189, (teavm_local_2, teavm_local_3, NULL));
+      |                                                        ^~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-guice-scopes\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-guice-scopes\wasi_all.c:494:
+com/google/inject/gee/BindingAnnotationProvider.java:21:57: warning: left operand of comma operator has no effect [-Wunused-value]
+   21 |         teavm_local_5 = TEAVM_WITH_CALL_SITE_ID(34593, (teavm_local_7, NULL));
+      |                                                         ^~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-guice-scopes\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-guice-scopes\wasi_all.c:495:
+com/google/inject/gee/InjectionPoint.java:547:53: warning: left operand of comma operator has no effect [-Wunused-value]
+  547 |     teavm_local_5 = TEAVM_WITH_CALL_SITE_ID(47183, (teavm_local_3, teavm_local_1, NULL));
+      |                                                     ^~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-guice-scopes\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-guice-scopes\wasi_all.c:495:
+com/google/inject/gee/InjectionPoint.java:547:68: warning: left operand of comma operator has no effect [-Wunused-value]
+  547 |     teavm_local_5 = TEAVM_WITH_CALL_SITE_ID(47183, (teavm_local_3, teavm_local_1, NULL));
+      |                                                                    ^~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-guice-scopes\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-guice-scopes\wasi_all.c:511:
+com/google/inject/gee/InjectorAnnotationsProvider.java:18:57: warning: left operand of comma operator has no effect [-Wunused-value]
+   18 |         teavm_local_8 = TEAVM_WITH_CALL_SITE_ID(22805, (teavm_local_7, teavm_local_1, 0));
+      |                                                         ^~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-guice-scopes\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-guice-scopes\wasi_all.c:511:
+com/google/inject/gee/InjectorAnnotationsProvider.java:18:72: warning: left operand of comma operator has no effect [-Wunused-value]
+   18 |         teavm_local_8 = TEAVM_WITH_CALL_SITE_ID(22805, (teavm_local_7, teavm_local_1, 0));
+      |                                                                        ^~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-guice-scopes\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-guice-scopes\wasi_all.c:513:
+com/google/inject/gee/ScopeAnnotationProvider.java:23:56: warning: left operand of comma operator has no effect [-Wunused-value]
+   23 |         teavm_local_5 = TEAVM_WITH_CALL_SITE_ID(8993, (teavm_local_7, NULL));
+      |                                                        ^~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-guice-scopes\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-guice-scopes\wasi_all.c:521:
+com/google/inject/internal/Annotations.java:423:57: warning: left operand of comma operator has no effect [-Wunused-value]
+  423 |         teavm_local_8 = TEAVM_WITH_CALL_SITE_ID(25895, (teavm_local_7, teavm_local_1, NULL));
+      |                                                         ^~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-guice-scopes\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-guice-scopes\wasi_all.c:521:
+com/google/inject/internal/Annotations.java:423:72: warning: left operand of comma operator has no effect [-Wunused-value]
+  423 |         teavm_local_8 = TEAVM_WITH_CALL_SITE_ID(25895, (teavm_local_7, teavm_local_1, NULL));
+      |                                                                        ^~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-guice-scopes\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-guice-scopes\wasi_all.c:614:
+com/google/inject/internal/InjectorImpl.java:789:54: warning: left operand of comma operator has no effect [-Wunused-value]
+  789 |     teavm_local_11 = TEAVM_WITH_CALL_SITE_ID(12646, (teavm_local_3, NULL));
+      |                                                      ^~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-guice-scopes\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-guice-scopes\wasi_all.c:614:
+com/google/inject/internal/InjectorImpl.java:836:53: warning: left operand of comma operator has no effect [-Wunused-value]
+  836 |     teavm_local_8 = TEAVM_WITH_CALL_SITE_ID(12727, (teavm_local_3, NULL));
+      |                                                     ^~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-guice-scopes\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-guice-scopes\wasi_all.c:631:
+com/google/inject/internal/InjectorShell.java:342:41: warning: left operand of comma operator has no effect [-Wunused-value]
+  342 |         TEAVM_WITH_CALL_SITE_ID(95492, (teavm_local_8, teavm_local_4, NULL));
+      |                                         ^~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-guice-scopes\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-guice-scopes\wasi_all.c:631:
+com/google/inject/internal/InjectorShell.java:342:56: warning: left operand of comma operator has no effect [-Wunused-value]
+  342 |         TEAVM_WITH_CALL_SITE_ID(95492, (teavm_local_8, teavm_local_4, NULL));
+      |                                                        ^~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-guice-scopes\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-guice-scopes\wasi_all.c:671:
+com/google/inject/internal/MembersInjectorImpl.java:130:45: warning: left operand of comma operator has no effect [-Wunused-value]
+  130 |             TEAVM_WITH_CALL_SITE_ID(31620, (teavm_local_9, teavm_local_1, NULL));
+      |                                             ^~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-guice-scopes\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-guice-scopes\wasi_all.c:671:
+com/google/inject/internal/MembersInjectorImpl.java:130:60: warning: left operand of comma operator has no effect [-Wunused-value]
+  130 |             TEAVM_WITH_CALL_SITE_ID(31620, (teavm_local_9, teavm_local_1, NULL));
+      |                                                            ^~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-guice-scopes\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-guice-scopes\wasi_all.c:673:
+com/google/inject/internal/MembersInjectorStore.java:111:45: warning: left operand of comma operator has no effect [-Wunused-value]
+  111 |             TEAVM_WITH_CALL_SITE_ID(31965, (teavm_local_10, teavm_local_1, teavm_local_6, NULL));
+      |                                             ^~~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-guice-scopes\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-guice-scopes\wasi_all.c:673:
+com/google/inject/internal/MembersInjectorStore.java:111:61: warning: left operand of comma operator has no effect [-Wunused-value]
+  111 |             TEAVM_WITH_CALL_SITE_ID(31965, (teavm_local_10, teavm_local_1, teavm_local_6, NULL));
+      |                                                             ^~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-guice-scopes\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-guice-scopes\wasi_all.c:673:
+com/google/inject/internal/MembersInjectorStore.java:111:76: warning: left operand of comma operator has no effect [-Wunused-value]
+  111 |             TEAVM_WITH_CALL_SITE_ID(31965, (teavm_local_10, teavm_local_1, teavm_local_6, NULL));
+      |                                                                            ^~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-guice-scopes\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-guice-scopes\wasi_all.c:716:
+com/google/inject/internal/ProviderMethod.java:199:121: warning: left operand of comma operator has no effect [-Wunused-value]
+  199 |         teavm_local_4 = TEAVM_WITH_CALL_SITE_ID(67788, (TEAVM_WITH_CALL_SITE_ID(67789, teavm_nullCheck(teavm_local_3)), teavm_this_, NULL));
+      |                                                                                                                         ^~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-guice-scopes\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-guice-scopes\wasi_all.c:723:
+com/google/inject/internal/ProvidesMethodScanner.java:127:49: warning: left operand of comma operator has no effect [-Wunused-value]
+  127 |             if (TEAVM_WITH_CALL_SITE_ID(94705, (teavm_local_19, 0))) {
+      |                                                 ^~~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-guice-scopes\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-guice-scopes\wasi_all.c:731:
+com/google/inject/internal/ProvisionListenerStackCallback.java:117:109: warning: left operand of comma operator has no effect [-Wunused-value]
+  117 |             TEAVM_WITH_CALL_SITE_ID(87356, (TEAVM_WITH_CALL_SITE_ID(87357, teavm_nullCheck(teavm_local_5)), teavm_this_, NULL));
+      |                                                                                                             ^~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-guice-scopes\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-guice-scopes\wasi_all.c:733:
+com/google/inject/internal/ProxyFactory.java:76:55: warning: left operand of comma operator has no effect [-Wunused-value]
+   76 |     teavm_local_28 = TEAVM_WITH_CALL_SITE_ID(105581, (teavm_local_20, NULL));
+      |                                                       ^~~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-guice-scopes\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-guice-scopes\wasi_all.c:733:
+com/google/inject/internal/ProxyFactory.java:110:59: warning: left operand of comma operator has no effect [-Wunused-value]
+  110 |         teavm_local_12 = TEAVM_WITH_CALL_SITE_ID(105671, (teavm_local_20, teavm_local_17, NULL));
+      |                                                           ^~~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-guice-scopes\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-guice-scopes\wasi_all.c:733:
+com/google/inject/internal/ProxyFactory.java:110:75: warning: left operand of comma operator has no effect [-Wunused-value]
+  110 |         teavm_local_12 = TEAVM_WITH_CALL_SITE_ID(105671, (teavm_local_20, teavm_local_17, NULL));
+      |                                                                           ^~~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-guice-scopes\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-guice-scopes\wasi_all.c:740:
+com/google/inject/internal/RealMapBinder.java:837:119: warning: left operand of comma operator has no effect [-Wunused-value]
+  837 |         teavm_local_4 = TEAVM_WITH_CALL_SITE_ID(5577, (TEAVM_WITH_CALL_SITE_ID(5578, teavm_nullCheck(teavm_local_3)), teavm_this_, NULL));
+      |                                                                                                                       ^~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-guice-scopes\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-guice-scopes\wasi_all.c:750:
+com/google/inject/internal/RealMultibinder.java:285:121: warning: left operand of comma operator has no effect [-Wunused-value]
+  285 |         teavm_local_4 = TEAVM_WITH_CALL_SITE_ID(23049, (TEAVM_WITH_CALL_SITE_ID(23050, teavm_nullCheck(teavm_local_3)), teavm_this_, NULL));
+      |                                                                                                                         ^~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-guice-scopes\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-guice-scopes\wasi_all.c:759:
+com/google/inject/internal/RealOptionalBinder.java:288:121: warning: left operand of comma operator has no effect [-Wunused-value]
+  288 |         teavm_local_4 = TEAVM_WITH_CALL_SITE_ID(22220, (TEAVM_WITH_CALL_SITE_ID(22221, teavm_nullCheck(teavm_local_3)), teavm_this_, NULL));
+      |                                                                                                                         ^~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-guice-scopes\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-guice-scopes\wasi_all.c:763:
+com/google/inject/internal/RealOptionalBinder.java:475:121: warning: left operand of comma operator has no effect [-Wunused-value]
+  475 |         teavm_local_4 = TEAVM_WITH_CALL_SITE_ID(76383, (TEAVM_WITH_CALL_SITE_ID(76384, teavm_nullCheck(teavm_local_3)), teavm_this_, NULL));
+      |                                                                                                                         ^~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-guice-scopes\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-guice-scopes\wasi_all.c:857:
+com/google/inject/spi/BindingSourceRestriction.java:74:53: warning: left operand of comma operator has no effect [-Wunused-value]
+   74 |     teavm_local_4 = TEAVM_WITH_CALL_SITE_ID(60391, (teavm_local_7, NULL));
+      |                                                     ^~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-guice-scopes\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-guice-scopes\wasi_all.c:857:
+com/google/inject/spi/BindingSourceRestriction.java:143:54: warning: left operand of comma operator has no effect [-Wunused-value]
+  143 |     teavm_local_16 = TEAVM_WITH_CALL_SITE_ID(60493, (teavm_local_14, NULL));
+      |                                                      ^~~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-guice-scopes\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-guice-scopes\wasi_all.c:857:
+com/google/inject/spi/BindingSourceRestriction.java:145:53: warning: left operand of comma operator has no effect [-Wunused-value]
+  145 |     teavm_local_3 = TEAVM_WITH_CALL_SITE_ID(60521, (teavm_local_14, NULL));
+      |                                                     ^~~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-guice-scopes\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-guice-scopes\wasi_all.c:857:
+com/google/inject/spi/BindingSourceRestriction.java:150:53: warning: left operand of comma operator has no effect [-Wunused-value]
+  150 |     teavm_local_3 = TEAVM_WITH_CALL_SITE_ID(60530, (teavm_local_14, NULL));
+      |                                                     ^~~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-guice-scopes\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-guice-scopes\wasi_all.c:857:
+com/google/inject/spi/BindingSourceRestriction.java:151:53: warning: left operand of comma operator has no effect [-Wunused-value]
+  151 |     teavm_local_3 = TEAVM_WITH_CALL_SITE_ID(60541, (teavm_local_14, NULL));
+      |                                                     ^~~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-guice-scopes\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-guice-scopes\wasi_all.c:2500:
+org/teavm/classlib/java/util/TFormatter.java:362:101: warning: left operand of comma operator has no effect [-Wunused-value]
+  362 |     TEAVM_WITH_CALL_SITE_ID(95984, (TEAVM_WITH_CALL_SITE_ID(95985, teavm_nullCheck(teavm_local_7)), teavm_local_3, teavm_local_8, teavm_local_6, teavm_local_9, NULL));
+      |                                                                                                     ^~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-guice-scopes\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-guice-scopes\wasi_all.c:2500:
+org/teavm/classlib/java/util/TFormatter.java:362:116: warning: left operand of comma operator has no effect [-Wunused-value]
+  362 |     TEAVM_WITH_CALL_SITE_ID(95984, (TEAVM_WITH_CALL_SITE_ID(95985, teavm_nullCheck(teavm_local_7)), teavm_local_3, teavm_local_8, teavm_local_6, teavm_local_9, NULL));
+      |                                                                                                                    ^~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-guice-scopes\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-guice-scopes\wasi_all.c:2500:
+org/teavm/classlib/java/util/TFormatter.java:362:131: warning: left operand of comma operator has no effect [-Wunused-value]
+  362 |     TEAVM_WITH_CALL_SITE_ID(95984, (TEAVM_WITH_CALL_SITE_ID(95985, teavm_nullCheck(teavm_local_7)), teavm_local_3, teavm_local_8, teavm_local_6, teavm_local_9, NULL));
+      |                                                                                                                                   ^~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-guice-scopes\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-guice-scopes\wasi_all.c:2500:
+org/teavm/classlib/java/util/TFormatter.java:362:146: warning: left operand of comma operator has no effect [-Wunused-value]
+  362 |     TEAVM_WITH_CALL_SITE_ID(95984, (TEAVM_WITH_CALL_SITE_ID(95985, teavm_nullCheck(teavm_local_7)), teavm_local_3, teavm_local_8, teavm_local_6, teavm_local_9, NULL));
+      |                                                                                                                                                  ^~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-guice-scopes\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-guice-scopes\wasi_all.c:2960:
+C:\Java\guicedee-wasi-experiment\target\c\c-guice-scopes\log.c:38:47: warning: passing 'wchar_t *' (aka 'int *') to parameter of type 'char32_t *' (aka 'unsigned int *') converts between pointers to integer types with different sign [-Wpointer-sign]
+   38 |                     s = teavm_utf16ToUtf32(s, out++);
+      |                                               ^~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-guice-scopes\log.c:13:69: note: passing argument to parameter 'target' here
+   13 |     static char16_t* teavm_utf16ToUtf32(char16_t* source, char32_t* target) {
+      |                                                                     ^
+39 warnings generated.

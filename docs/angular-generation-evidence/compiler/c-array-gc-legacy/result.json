@@ -1,0 +1,136 @@
+{
+  "probe": "c-array-gc-legacy",
+  "timestamp_utc": "2026-11-16T18:37:15.240317+00:00",
+  "status": "FAIL",
+  "steps": [
+    {
+      "name": "java-version",
+      "exit_code": 0,
+      "elapsed_seconds": 0.073,
+      "log": "java-version.log"
+    },
+    {
+      "name": "maven-version",
+      "exit_code": 0,
+      "elapsed_seconds": 0.652,
+      "log": "maven-version.log"
+    },
+    {
+      "name": "wasmtime-version",
+      "exit_code": 0,
+      "elapsed_seconds": 0.011,
+      "log": "wasmtime-version.log"
+    },
+    {
+      "name": "build-classlib",
+      "exit_code": 0,
+      "elapsed_seconds": 3.184,
+      "log": "build-classlib.log"
+    },
+    {
+      "name": "build-compatibility",
+      "exit_code": 0,
+      "elapsed_seconds": 3.254,
+      "log": "build-compatibility.log"
+    },
+    {
+      "name": "build-metadata",
+      "exit_code": 0,
+      "elapsed_seconds": 3.29,
+      "log": "build-metadata.log"
+    },
+    {
+      "name": "build-compiler-fix",
+      "exit_code": 0,
+      "elapsed_seconds": 1.364,
+      "log": "build-compiler-fix.log"
+    },
+    {
+      "name": "install-compiler-fix",
+      "exit_code": 0,
+      "elapsed_seconds": 2.811,
+      "log": "install-compiler-fix.log"
+    },
+    {
+      "name": "compile-c",
+      "exit_code": 0,
+      "elapsed_seconds": 6.164,
+      "log": "compile-c.log"
+    },
+    {
+      "name": "clang-version",
+      "exit_code": 0,
+      "elapsed_seconds": 0.015,
+      "log": "clang-version.log"
+    },
+    {
+      "name": "compile-wasm",
+      "exit_code": 0,
+      "elapsed_seconds": 3.036,
+      "log": "compile-wasm.log"
+    },
+    {
+      "name": "execute-wasi",
+      "exit_code": 3,
+      "elapsed_seconds": 0.083,
+      "log": "execute-wasi.log"
+    }
+  ],
+  "http_component_tested": false,
+  "compiler_backend": "TeaVM 0.16 C + wasi-sdk 34",
+  "compatibility_extension": true,
+  "classlib_extension": true,
+  "metadata_extension": true,
+  "compiler_backport": "0.16.0-guicedee-wasi-5",
+  "compiler_backport_details": {
+    "version": "0.16.0-guicedee-wasi-5",
+    "original_jar_sha256": "c94539912c1b951fa741aecfcb6b4acad75c2e2360dc8859b1edd0c44175608a",
+    "original_sources_sha256": "687cabf23e0d17a15be30fbc070809c2931714340aca224120fe31579f95519b",
+    "upstream_reference": "5e8f489fa49676ca166bd98625ac8a65dc44c883",
+    "fixes": [
+      "upstream: entry-block coroutine liveness",
+      "local: restore SSA before irreducible-graph cloning",
+      "local: sparse phi lookup tables preserve insertion indexes without blocks times variables allocation",
+      "local: retain redundant copies above 8192 variables to bound optional coalescing cost",
+      "local: include native annotation fields used by reflection-only concrete accessors",
+      "local: file-scope metadata storage for nonincremental deep-inheritance vtables",
+      "local: separate annotated generic parameter C initializers",
+      "local: infer primitive array loads from their opcode after coroutine restoration"
+    ],
+    "patched_source_sha256": "cfed27e3fb874dcdc0b52c51707a03bcf77031f698a6852573bb923001ea8997",
+    "patched_sources_sha256": {
+      "org\\teavm\\backend\\lowlevel\\transform\\CoroutineTransformation.java": "cfed27e3fb874dcdc0b52c51707a03bcf77031f698a6852573bb923001ea8997",
+      "org\\teavm\\model\\util\\PhiUpdater.java": "d670c0feacb043fed538bb4a36115d4332d12b25ac2d23d0a02199aa3d077258",
+      "org\\teavm\\model\\util\\RegisterAllocator.java": "ecca4b9039f47a29e86e099359ace73b85198b7c63b5e5ca47d778ba5054f62e",
+      "org\\teavm\\backend\\c\\generate\\ClassGenerator.java": "18cc2fc2ef54cbca429c90b7daba8addb93357e4fac7176e0f7fd34ec3d1208d",
+      "org\\teavm\\backend\\c\\generate\\ClassReflectionGenerator.java": "b981e39eff835e168acf91a7190119600a26458430520180cd4bf0291250511b",
+      "org\\teavm\\model\\util\\TypeInferer.java": "1ec6b57a65b74f97d35af041f1938bd26b234ba1ade8eba6c2948ce4a1e4ac5e"
+    },
+    "patched_jar_sha256": "e826b2ee5b76107ba2f9f3bc20cc7b9832bd0c6bceff763e38cf464c83057e1d",
+    "replacement_classes": [
+      "org/teavm/backend/c/generate/ClassGenerator$1.class",
+      "org/teavm/backend/c/generate/ClassGenerator$FieldInitializer.class",
+      "org/teavm/backend/c/generate/ClassGenerator$HeapDumpField.class",
+      "org/teavm/backend/c/generate/ClassGenerator.class",
+      "org/teavm/backend/c/generate/ClassReflectionGenerator$1.class",
+      "org/teavm/backend/c/generate/ClassReflectionGenerator.class",
+      "org/teavm/backend/lowlevel/transform/CoroutineTransformation$1.class",
+      "org/teavm/backend/lowlevel/transform/CoroutineTransformation$SplittingBackend.class",
+      "org/teavm/backend/lowlevel/transform/CoroutineTransformation.class",
+      "org/teavm/model/util/PhiUpdater$1.class",
+      "org/teavm/model/util/PhiUpdater.class",
+      "org/teavm/model/util/RegisterAllocator.class",
+      "org/teavm/model/util/TypeInferer$1.class",
+      "org/teavm/model/util/TypeInferer$2.class",
+      "org/teavm/model/util/TypeInferer$InferenceKind.class",
+      "org/teavm/model/util/TypeInferer$InferenceType.class",
+      "org/teavm/model/util/TypeInferer.class"
+    ]
+  },
+  "compiler_max_heap_mib": 4096,
+  "c_optimization": "-O1",
+  "wasm_bytes": 533432,
+  "wasm_sha256": "c1bee9dfe3f0ec73dbd0b3734edf72ccb77040cd1a2d12c86275167fa0ebccd8",
+  "marker_found": false,
+  "failed_gate": "WASI execution/output"
+}

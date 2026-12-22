@@ -1,0 +1,17 @@
+--- upstream/tools/jackson/core/util/BufferRecycler.java
++++ wasi/tools/jackson/core/util/BufferRecycler.java
+@@ -111,7 +111,13 @@
+      */
+     private final static int SLOT_PADDING = 32;
+ 
+-    private final static VarHandle SLOTS = MethodHandles.arrayElementVarHandle(Object[].class);
++    private final static Slots SLOTS = new Slots();
++    private static final class Slots {
++        // Non-suspending operations on a single cooperative guest thread.
++        Object getAndSet(Object[] a, int i, Object v) { Object old=a[i]; a[i]=v; return old; }
++        Object getVolatile(Object[] a, int i) { return a[i]; }
++        boolean compareAndSet(Object[] a, int i, Object expected, Object v) { if(a[i]!=expected) return false; a[i]=v; return true; }
++    }
+ 
+     /**
+      * Pool link, then the byte buffers, then the char buffers, with

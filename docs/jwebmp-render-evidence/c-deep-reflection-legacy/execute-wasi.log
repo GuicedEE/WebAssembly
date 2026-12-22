@@ -1,0 +1,24 @@
+	at com.guicedee.wasi.experiment.DeepReflectionProbe.main(DeepReflectionProbe.java:27)
+	at org.teavm.runtime.Fiber.lambda$startMain$0(Fiber.java:332)
+	at org.teavm.runtime.Fiber$startMain$lambda$_38_0.run(Fiber.java:332)
+	at org.teavm.runtime.Fiber.start(Fiber.java:341)
+	at org.teavm.runtime.Fiber.start(Fiber.java:328)
+	at org.teavm.runtime.Fiber.startMain(Fiber.java:332)
+Error: failed to run main module `C:\Java\guicedee-wasi-experiment\target\c\c-deep-reflection-legacy\c-deep-reflection-legacy.wasm`
+
+Caused by:
+    0: failed to invoke command default
+    1: error while executing at wasm backtrace:
+    0:  0x1edb4 - c-deep-reflection-legacy.wasm!abort
+    1:   0x2edb - c-deep-reflection-legacy.wasm!meth_otr_ExceptionHandling_throwException
+    2:   0x1ef2 - c-deep-reflection-legacy.wasm!meth_cgwe_DeepReflectionProbe_main
+    3:  0x18867 - c-deep-reflection-legacy.wasm!meth_otr_Fiber_startMain_lambda__38_0_run
+    4:  0x18596 - c-deep-reflection-legacy.wasm!meth_otr_Fiber_start_0
+    5:  0x184e2 - c-deep-reflection-legacy.wasm!meth_otr_Fiber_start
+    6:  0x187b7 - c-deep-reflection-legacy.wasm!meth_otr_Fiber_startMain
+    7:  0x1e327 - c-deep-reflection-legacy.wasm!main
+    8:  0x1ec5b - c-deep-reflection-legacy.wasm!__main_void
+    9:    0x6d1 - c-deep-reflection-legacy.wasm!_start
+note: using the `WASMTIME_BACKTRACE_DETAILS=1` environment variable may show more debugging information
+    2: wasm trap: wasm `unreachable` instruction executed
+

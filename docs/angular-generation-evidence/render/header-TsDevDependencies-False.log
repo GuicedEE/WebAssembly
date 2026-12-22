@@ -1,0 +1,8 @@
+C:\Java\guicedee-wasi-experiment\target\c\c-angular-render\classes\com\jwebmp\core\base\angular\client\annotations\typescript\TsDevDependencies@d@d_impl.c:33:21: error: use of undeclared identifier 'meth_cjcbacat_TsDevDependency___impl_create'; did you mean 'meth_cjcbacat_TsDevDependencies___impl_create'?
+   33 |     teavm_local_3 = meth_cjcbacat_TsDevDependency___impl_create;
+      |                     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+      |                     meth_cjcbacat_TsDevDependencies___impl_create
+C:\Java\guicedee-wasi-experiment\target\c\c-angular-render\classes\com\jwebmp\core\base\angular\client\annotations\typescript\TsDevDependencies@d@d_impl.c:15:7: note: 'meth_cjcbacat_TsDevDependencies___impl_create' declared here
+   15 | void* meth_cjcbacat_TsDevDependencies___impl_create(void* teavm_local_1) {
+      |       ^
+1 error generated.

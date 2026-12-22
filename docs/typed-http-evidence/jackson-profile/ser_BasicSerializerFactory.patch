@@ -1,0 +1,17 @@
+--- upstream/tools/jackson/databind/ser/BasicSerializerFactory.java
++++ wasi/tools/jackson/databind/ser/BasicSerializerFactory.java
+@@ -340,12 +340,8 @@
+         if (ByteBuffer.class.isAssignableFrom(raw)) {
+             return new ByteBufferSerializer();
+         }
+-        if (InetAddress.class.isAssignableFrom(raw)) {
+-            return new InetAddressSerializer();
+-        }
+-        if (InetSocketAddress.class.isAssignableFrom(raw)) {
+-            return new InetSocketAddressSerializer();
+-        }
++        
++        
+         if (TimeZone.class.isAssignableFrom(raw)) {
+             return new TimeZoneSerializer();
+         }

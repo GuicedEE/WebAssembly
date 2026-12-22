@@ -1,0 +1,47 @@
+[
+  {
+    "package": "bootstrap",
+    "version": "5.3.8",
+    "tarball": "https://registry.npmjs.org/bootstrap/-/bootstrap-5.3.8.tgz",
+    "integrity": "sha512-HP1SZDqaLDPwsNiqRqi5NcP0SSXciX2s9E+RyqJIIqGo+vJeN5AJVM98CXmW/Wux0nQ5L7jeWUdplCEf0Ee+tg==",
+    "member": "package/dist/css/bootstrap.min.css",
+    "file": "bootstrap-5.3.8-bootstrap.min.css",
+    "sha256": "d85327d99c7a3ee1f9b5d0500d1370acea3ad2db39c163c2f51f232baedbdede"
+  },
+  {
+    "package": "bootstrap",
+    "version": "5.3.8",
+    "tarball": "https://registry.npmjs.org/bootstrap/-/bootstrap-5.3.8.tgz",
+    "integrity": "sha512-HP1SZDqaLDPwsNiqRqi5NcP0SSXciX2s9E+RyqJIIqGo+vJeN5AJVM98CXmW/Wux0nQ5L7jeWUdplCEf0Ee+tg==",
+    "member": "package/dist/js/bootstrap.min.js",
+    "file": "bootstrap-5.3.8-bootstrap.min.js",
+    "sha256": "7b0f14895d69247fd88e93840489cfd47c55bd3fd27eb0a6c12a14cc5f492207"
+  },
+  {
+    "package": "bootstrap",
+    "version": "5.3.8",
+    "tarball": "https://registry.npmjs.org/bootstrap/-/bootstrap-5.3.8.tgz",
+    "integrity": "sha512-HP1SZDqaLDPwsNiqRqi5NcP0SSXciX2s9E+RyqJIIqGo+vJeN5AJVM98CXmW/Wux0nQ5L7jeWUdplCEf0Ee+tg==",
+    "member": "package/LICENSE",
+    "file": "bootstrap-5.3.8-LICENSE",
+    "sha256": "4620c84ad5ce8602ff65640ed6b7c8b78ebb9e036584f0ebc1ccc88206a4bb51"
+  },
+  {
+    "package": "@popperjs/core",
+    "version": "2.11.8",
+    "tarball": "https://registry.npmjs.org/@popperjs/core/-/core-2.11.8.tgz",
+    "integrity": "sha512-P1st0aksCrn9sGZhp8GMYwBnQsbvAWsZAX44oXNNvLHGqAOcoVxmjZiohstwQ7SqKnbR47akdNi+uleWD8+g6A==",
+    "member": "package/dist/umd/popper.min.js",
+    "file": "@popperjs-core-2.11.8-popper.min.js",
+    "sha256": "c212f4b505a86352aed62b24a8f16f999f821ecbe6456c7f3c8a04bc87968782"
+  },
+  {
+    "package": "@popperjs/core",
+    "version": "2.11.8",
+    "tarball": "https://registry.npmjs.org/@popperjs/core/-/core-2.11.8.tgz",
+    "integrity": "sha512-P1st0aksCrn9sGZhp8GMYwBnQsbvAWsZAX44oXNNvLHGqAOcoVxmjZiohstwQ7SqKnbR47akdNi+uleWD8+g6A==",
+    "member": "package/LICENSE.md",
+    "file": "@popperjs-core-2.11.8-LICENSE.md",
+    "sha256": "bf67e2c9b7974543bb18ced3a0b37f53729aaff953b442dd89a3adaf90fd93e8"
+  }
+]

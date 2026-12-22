@@ -1,0 +1,21 @@
+[WARNING] Detected deprecated option use in CLI
+[WARNING] The option -gs,--global-settings is deprecated and will be removed in a future version since Maven 4.0.0
+[INFO] Scanning for projects...
+[INFO] Loaded 24506 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[INFO] Loaded 24506 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[INFO] Loaded 64 auto-discovered prefixes for remote repository apache.snapshots (prefixes-apache.snapshots.txt)
+[INFO] 
+[INFO] -------------< com.guicedee.experimental:wasi-experiment >--------------
+[INFO] Building GuicedEE WASI feasibility experiment 0.1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- install:3.1.4:install-file (default-cli) @ wasi-experiment ---
+[INFO] Installing C:\Java\guicedee-wasi-experiment\target\compiler-fix\teavm-core-0.16.0-guicedee-wasi-4.jar to C:\Java\guicedee-wasi-experiment\.cache\m2\org\teavm\teavm-core\0.16.0-guicedee-wasi-4\teavm-core-0.16.0-guicedee-wasi-4.jar
+[INFO] Installing C:\Java\guicedee-wasi-experiment\target\compiler-fix\pom.xml to C:\Java\guicedee-wasi-experiment\.cache\m2\org\teavm\teavm-core\0.16.0-guicedee-wasi-4\teavm-core-0.16.0-guicedee-wasi-4.pom
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  1.339 s
+[INFO] Finished at: 2026-11-16T18:04:48+02:00
+[INFO] ------------------------------------------------------------------------

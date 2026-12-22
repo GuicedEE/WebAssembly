@@ -1,0 +1,38 @@
+{
+  "status": "PASS",
+  "deployment": false,
+  "render_result_sha256": "4ae2929196a60c4ed9c7f52cc7d023eb161d787cf27422aed78f64315bd84ac8",
+  "host_result_sha256": "2e3b43adf519441ced005413c9fa1c389d4cd3beaf5be2a836ad50128b56b851",
+  "recorded_source_hashes_verified": 124,
+  "wasm": {
+    "bytes": 70412782,
+    "sha256": "71247975ee2a88859c2a57aadd3864828800c375a368f5ceddbf79a683aacf39"
+  },
+  "exact_comparisons": 12,
+  "requests_per_runtime": 5,
+  "gc_collections": 13,
+  "browser_cases": [
+    "jvm-alpha",
+    "wasi-beta",
+    "wasi-empty",
+    "wasi-alpha"
+  ],
+  "host_compilation": true,
+  "full_compileApp_qualified": false,
+  "native_retry": {
+    "attempt": 5,
+    "timestamp_utc": "2026-11-16T18:39:13.884543+00:00",
+    "previous_result": "previous-native-attempt-5.json",
+    "amalgamation_and_factory_callers_sha256": "08069d914e617afb93b199aee726bb1d8931b97aa8badef6f1aa6596ffee2052",
+    "only_changed_sources": [
+      "scripts/prepare_c.py",
+      "scripts/run_probe.py",
+      "scripts/run_render_probe.py"
+    ],
+    "script_sha256": "5bc074cdd6ba36b2bcc05093c5ae89c56277ef16b1b26eefc508b4546c97cd2a"
+  },
+  "regression_sources_sha256": {
+    "src\\main\\java\\com\\guicedee\\wasi\\experiment\\MonitorGcProbe.java": "5d26d224fee38bc50591aefc4c21247e44ac6d87442199fb6f68ab07845a2c01",
+    "src\\main\\java\\com\\guicedee\\wasi\\experiment\\ArrayGcProbe.java": "91dc12e038374d39bdb6a2e275c4353ae763f1e7c59980df9eacfaa3ddb79d1d"
+  }
+}

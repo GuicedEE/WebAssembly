@@ -1,0 +1,66 @@
+{
+  "probe": "c-properties",
+  "timestamp_utc": "2026-11-15T20:27:11.243786+00:00",
+  "status": "PASS",
+  "steps": [
+    {
+      "name": "java-version",
+      "exit_code": 0,
+      "elapsed_seconds": 0.067,
+      "log": "java-version.log"
+    },
+    {
+      "name": "maven-version",
+      "exit_code": 0,
+      "elapsed_seconds": 0.65,
+      "log": "maven-version.log"
+    },
+    {
+      "name": "wasmtime-version",
+      "exit_code": 0,
+      "elapsed_seconds": 0.01,
+      "log": "wasmtime-version.log"
+    },
+    {
+      "name": "compile-c",
+      "exit_code": 0,
+      "elapsed_seconds": 4.732,
+      "log": "compile-c.log"
+    },
+    {
+      "name": "clang-version",
+      "exit_code": 0,
+      "elapsed_seconds": 0.011,
+      "log": "clang-version.log"
+    },
+    {
+      "name": "compile-wasm",
+      "exit_code": 0,
+      "elapsed_seconds": 3.137,
+      "log": "compile-wasm.log"
+    },
+    {
+      "name": "execute-wasi",
+      "exit_code": 0,
+      "elapsed_seconds": 0.042,
+      "log": "execute-wasi.log"
+    },
+    {
+      "name": "execute-wasi-configured",
+      "exit_code": 0,
+      "elapsed_seconds": 0.042,
+      "log": "execute-wasi-configured.log"
+    }
+  ],
+  "http_component_tested": false,
+  "compiler_backend": "TeaVM 0.16 C + wasi-sdk 34",
+  "compatibility_extension": false,
+  "classlib_extension": false,
+  "c_optimization": "-O1",
+  "wasm_bytes": 545745,
+  "wasm_sha256": "3d20fd0cf6e0a0ee418566f72007cd7f255a9030df3697db6b1e49467ea0d836",
+  "marker_found": true,
+  "default_paths_marker_found": true,
+  "configured_paths_marker_found": true,
+  "failed_gate": null
+}

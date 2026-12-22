@@ -1,0 +1,1 @@
+src/generated/AngularInventory.ts(23,2): error TS2322: Type 'string' is not assignable to type 'number'.

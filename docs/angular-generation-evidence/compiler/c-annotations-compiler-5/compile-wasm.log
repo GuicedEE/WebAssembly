@@ -1,0 +1,8 @@
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-annotations-compiler-5\wasi_all.c:269:
+C:\Java\guicedee-wasi-experiment\target\c\c-annotations-compiler-5\log.c:38:47: warning: passing 'wchar_t *' (aka 'int *') to parameter of type 'char32_t *' (aka 'unsigned int *') converts between pointers to integer types with different sign [-Wpointer-sign]
+   38 |                     s = teavm_utf16ToUtf32(s, out++);
+      |                                               ^~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-annotations-compiler-5\log.c:13:69: note: passing argument to parameter 'target' here
+   13 |     static char16_t* teavm_utf16ToUtf32(char16_t* source, char32_t* target) {
+      |                                                                     ^
+1 warning generated.

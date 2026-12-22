@@ -1,0 +1,20 @@
+{
+  "render": "PASS",
+  "exact_output_pairs": 8,
+  "jvm_requests": 5,
+  "wasi_requests": 5,
+  "jvm_tests": 24,
+  "typed_http": "PASS",
+  "typed_http_requests": 150,
+  "leak_controls": {
+    "http-leak": {
+      "resource_exhaustion_detected": true,
+      "exit_code": 1
+    },
+    "http-owned-options": {
+      "resource_exhaustion_detected": true,
+      "exit_code": 1
+    }
+  },
+  "compiler_sha256": "795dc540d454174c2691a40c6341b442f6de02510ef490c888dadfe17163c986"
+}

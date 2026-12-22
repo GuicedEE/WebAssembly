@@ -1,0 +1,12 @@
+--- upstream/tools/jackson/databind/deser/BasicDeserializerFactory.java
++++ wasi/tools/jackson/databind/deser/BasicDeserializerFactory.java
+@@ -1867,8 +1867,7 @@
+             fallbacks.put(SortedMap.class.getName(), TreeMap.class);
+ 
+             fallbacks.put(java.util.NavigableMap.class.getName(), TreeMap.class);
+-            fallbacks.put(java.util.concurrent.ConcurrentNavigableMap.class.getName(),
+-                    java.util.concurrent.ConcurrentSkipListMap.class);
++            
+ 
+             // Sequenced types added in JDK21
+             fallbacks.put("java.util.SequencedMap", LinkedHashMap.class);

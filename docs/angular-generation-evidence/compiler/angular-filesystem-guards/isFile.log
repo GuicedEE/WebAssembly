@@ -1,0 +1,15 @@
+WASI_UNSUPPORTED_PROJECT_FILESYSTEM: isFile
+Error: failed to run main module `C:\Java\guicedee-wasi-experiment\target\evidence\angular-filesystem-guards\guard.wasm`
+
+Caused by:
+    0: failed to invoke command default
+    1: error while executing at wasm backtrace:
+    0:    0x592 - guard.wasm!abort
+    1:    0x2a9 - guard.wasm!teavm_wasi_rejectProjectFile
+    2:    0x30f - guard.wasm!teavm_file_isFile
+    3:    0x3ed - guard.wasm!main
+    4:    0x4aa - guard.wasm!__main_void
+    5:    0x219 - guard.wasm!_start
+note: using the `WASMTIME_BACKTRACE_DETAILS=1` environment variable may show more debugging information
+    2: wasm trap: wasm `unreachable` instruction executed
+

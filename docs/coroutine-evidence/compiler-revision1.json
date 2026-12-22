@@ -1,0 +1,16 @@
+{
+  "version": "0.16.0-guicedee-wasi-1",
+  "original_jar_sha256": "c94539912c1b951fa741aecfcb6b4acad75c2e2360dc8859b1edd0c44175608a",
+  "original_sources_sha256": "687cabf23e0d17a15be30fbc070809c2931714340aca224120fe31579f95519b",
+  "upstream_reference": "5e8f489fa49676ca166bd98625ac8a65dc44c883",
+  "fixes": [
+    "upstream: entry-block coroutine liveness"
+  ],
+  "patched_source_sha256": "e74468e94307332ec4a4a73e10308b13b779bb3e4bd0e74a0cb2739cc5eab5b1",
+  "patched_jar_sha256": "2fc4af25bcb69a9be222d3b5edef655637b3be1f0d2b3ec0baec08a84518fdff",
+  "replacement_classes": [
+    "org/teavm/backend/lowlevel/transform/CoroutineTransformation$1.class",
+    "org/teavm/backend/lowlevel/transform/CoroutineTransformation$SplittingBackend.class",
+    "org/teavm/backend/lowlevel/transform/CoroutineTransformation.class"
+  ]
+}

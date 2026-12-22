@@ -1,0 +1,1039 @@
+{
+  "probe": "c-bootstrap-render",
+  "timestamp_utc": "2026-11-16T16:40:12.961472+00:00",
+  "status": "PASS",
+  "steps": [
+    {
+      "name": "java-version",
+      "exit_code": 0,
+      "seconds": 0.074
+    },
+    {
+      "name": "build-root-jvm-tests",
+      "exit_code": 0,
+      "seconds": 4.87
+    },
+    {
+      "name": "build-render-library",
+      "exit_code": 0,
+      "seconds": 4.222
+    },
+    {
+      "name": "build-jvm",
+      "exit_code": 0,
+      "seconds": 4.683
+    },
+    {
+      "name": "bootstrap-catalog",
+      "exit_code": 0,
+      "seconds": 0.366
+    },
+    {
+      "name": "execute-jvm",
+      "exit_code": 0,
+      "seconds": 0.764
+    },
+    {
+      "name": "build-jackson-profile",
+      "exit_code": 0,
+      "seconds": 2.634
+    },
+    {
+      "name": "install-jackson-core",
+      "exit_code": 0,
+      "seconds": 3.23
+    },
+    {
+      "name": "install-jackson-databind",
+      "exit_code": 0,
+      "seconds": 2.934
+    },
+    {
+      "name": "build-classlib",
+      "exit_code": 0,
+      "seconds": 3.349
+    },
+    {
+      "name": "build-compatibility",
+      "exit_code": 0,
+      "seconds": 3.586
+    },
+    {
+      "name": "build-metadata",
+      "exit_code": 0,
+      "seconds": 3.417
+    },
+    {
+      "name": "build-compiler-fix",
+      "exit_code": 0,
+      "seconds": 1.516
+    },
+    {
+      "name": "install-compiler-fix",
+      "exit_code": 0,
+      "seconds": 3.548
+    },
+    {
+      "name": "verify-phi-storage",
+      "exit_code": 0,
+      "seconds": 1.583
+    },
+    {
+      "name": "compile-c",
+      "exit_code": 0,
+      "seconds": 352.513
+    },
+    {
+      "name": "wasmtime-version",
+      "exit_code": 0,
+      "seconds": 0.023
+    },
+    {
+      "name": "clang-version",
+      "exit_code": 0,
+      "seconds": 0.018
+    },
+    {
+      "name": "wit-bindgen-version",
+      "exit_code": 0,
+      "seconds": 0.626
+    },
+    {
+      "name": "wasm-tools-version",
+      "exit_code": 0,
+      "seconds": 0.796
+    },
+    {
+      "name": "generate-bindings",
+      "exit_code": 0,
+      "seconds": 0.352
+    },
+    {
+      "name": "compile-wasm",
+      "exit_code": 0,
+      "seconds": 351.848
+    },
+    {
+      "name": "componentize",
+      "exit_code": 0,
+      "seconds": 0.441
+    },
+    {
+      "name": "validate",
+      "exit_code": 0,
+      "seconds": 0.081
+    },
+    {
+      "name": "component-wit",
+      "exit_code": 0,
+      "seconds": 0.067
+    },
+    {
+      "name": "execute-wasi",
+      "exit_code": 0,
+      "seconds": 6.595
+    }
+  ],
+  "deployment": false,
+  "http_component_tested": true,
+  "local_build_inputs": [
+    {
+      "coordinate": "com.jwebmp:jwebmp-core:2.0.3-SNAPSHOT",
+      "repository_path": "com/jwebmp/jwebmp-core/2.0.3-SNAPSHOT/jwebmp-core-2.0.3-SNAPSHOT.pom",
+      "sha256": "437b2977b2d172a1b26a92bff4232485a8e33d4361afb25340253e8956a34108"
+    },
+    {
+      "coordinate": "com.jwebmp:jwebmp-core:2.0.3-SNAPSHOT",
+      "repository_path": "com/jwebmp/jwebmp-core/2.0.3-SNAPSHOT/jwebmp-core-2.0.3-SNAPSHOT.jar",
+      "sha256": "03dfdcaa17a664f9425dea4e27ff6fb7eb95aa3212eb6b5c5b0fa4b70f20e7da"
+    },
+    {
+      "coordinate": "com.jwebmp:jwebmp-core:2.0.3-SNAPSHOT",
+      "repository_path": "com/jwebmp/jwebmp-core/2.0.3-SNAPSHOT/jwebmp-core-2.0.3-SNAPSHOT-sources.jar",
+      "sha256": "33ef0ff019026ef18d5acffdc5d3fc2dadd61c5ab9efb40aa13ec3384b38b4ea"
+    },
+    {
+      "coordinate": "com.jwebmp:jwebmp-client:2.0.3-SNAPSHOT",
+      "repository_path": "com/jwebmp/jwebmp-client/2.0.3-SNAPSHOT/jwebmp-client-2.0.3-SNAPSHOT.pom",
+      "sha256": "5b740eba16eb2f134da37c2a3aef8941772a5ea30bb1e094bdde6d2957a551dd"
+    },
+    {
+      "coordinate": "com.jwebmp:jwebmp-client:2.0.3-SNAPSHOT",
+      "repository_path": "com/jwebmp/jwebmp-client/2.0.3-SNAPSHOT/jwebmp-client-2.0.3-SNAPSHOT.jar",
+      "sha256": "9d1927959bc130fd6cb1ec133315cba4f9f9639590c983fb145600fae2c81512"
+    },
+    {
+      "coordinate": "com.jwebmp:jwebmp-client:2.0.3-SNAPSHOT",
+      "repository_path": "com/jwebmp/jwebmp-client/2.0.3-SNAPSHOT/jwebmp-client-2.0.3-SNAPSHOT-sources.jar",
+      "sha256": "6fe8ad9dfd615ed3ff0f6707a6320971d8818952e1a718ff86eaaab166e08ae6"
+    },
+    {
+      "coordinate": "com.guicedee:client:2.6.0",
+      "repository_path": "com/guicedee/client/2.6.0/client-2.6.0.pom",
+      "sha256": "092783123c13c9d9459724f9e59fc78b83a57dbdd7dccd49b409a7ff30454cab"
+    },
+    {
+      "coordinate": "com.guicedee:client:2.6.0",
+      "repository_path": "com/guicedee/client/2.6.0/client-2.6.0.jar",
+      "sha256": "481f551ac99836005fd54570fa9fdb80b8a42cd43b561e028af162ebe3016dd6"
+    },
+    {
+      "coordinate": "com.guicedee:client:2.6.0",
+      "repository_path": "com/guicedee/client/2.6.0/client-2.6.0-sources.jar",
+      "sha256": "3b07e8dd4188312153f789c223c60569c2ce54baef95a66b16d952d800c04653"
+    },
+    {
+      "coordinate": "com.guicedee.modules.services:guice:2.6.0",
+      "repository_path": "com/guicedee/modules/services/guice/2.6.0/guice-2.6.0.pom",
+      "sha256": "8a7ae3c361f9283e550719dead7cd181631e28816c29321adbb72a557961041a"
+    },
+    {
+      "coordinate": "com.guicedee.modules.services:guice:2.6.0",
+      "repository_path": "com/guicedee/modules/services/guice/2.6.0/guice-2.6.0.jar",
+      "sha256": "3fc29b15fe07be5c988cff4717da3148210610fae1d78ce14568ccd8039da29b"
+    },
+    {
+      "coordinate": "com.guicedee.modules.services:guice:2.6.0",
+      "repository_path": "com/guicedee/modules/services/guice/2.6.0/guice-2.6.0-sources.jar",
+      "sha256": "8208bd7138141c21bc00c36cf4bf33d9f7c74966e40a0cc7611245d7d8af4413"
+    },
+    {
+      "coordinate": "com.guicedee.modules.services:aopalliance-core:2.6.0",
+      "repository_path": "com/guicedee/modules/services/aopalliance-core/2.6.0/aopalliance-core-2.6.0.pom",
+      "sha256": "703bc707a0a7a68fc75e4a19875d325e04f1d18eeb29b36e5f5ac7db311c35eb"
+    },
+    {
+      "coordinate": "com.guicedee.modules.services:aopalliance-core:2.6.0",
+      "repository_path": "com/guicedee/modules/services/aopalliance-core/2.6.0/aopalliance-core-2.6.0.jar",
+      "sha256": "defb055158e14b86e9729492d50e6fcbae38bd98e48ea704ec294c2f63547faa"
+    },
+    {
+      "coordinate": "com.guicedee.modules.services:aopalliance-core:2.6.0",
+      "repository_path": "com/guicedee/modules/services/aopalliance-core/2.6.0/aopalliance-core-2.6.0-sources.jar",
+      "sha256": "a738ea69498be7f3428a937db72cf83d09748688e4e3804d81d4461ee5c04a94"
+    },
+    {
+      "coordinate": "com.guicedee.modules.representations:json-representation:2.6.0",
+      "repository_path": "com/guicedee/modules/representations/json-representation/2.6.0/json-representation-2.6.0.pom",
+      "sha256": "1ca713a4a23f59a83a8d2af5d3a3d9f2446f0e8f937a40e26ebd9d3c1599809a"
+    },
+    {
+      "coordinate": "com.guicedee.modules.representations:json-representation:2.6.0",
+      "repository_path": "com/guicedee/modules/representations/json-representation/2.6.0/json-representation-2.6.0.jar",
+      "sha256": "f79a363352f7b7bf7b20fd42922cfe37c8b983d0c1e94459fe546c98395a45dc"
+    },
+    {
+      "coordinate": "com.guicedee.modules.representations:json-representation:2.6.0",
+      "repository_path": "com/guicedee/modules/representations/json-representation/2.6.0/json-representation-2.6.0-sources.jar",
+      "sha256": "b3b104849f716d7b24a8cd5ebe6711009def25896430afaa36b4dff31461a1ad"
+    },
+    {
+      "coordinate": "com.guicedee.modules.services:uadetector-core:2.6.0",
+      "repository_path": "com/guicedee/modules/services/uadetector-core/2.6.0/uadetector-core-2.6.0.pom",
+      "sha256": "e0d514e9bb9722750f0ad953a5b6c5406545528a93ecdcf139181d6e3972bf3d"
+    },
+    {
+      "coordinate": "com.guicedee.modules.services:uadetector-core:2.6.0",
+      "repository_path": "com/guicedee/modules/services/uadetector-core/2.6.0/uadetector-core-2.6.0.jar",
+      "sha256": "95c68260b45d315b5bd0e2a892513b3011b437ec6a4ec5a0bd4ad51579f57346"
+    },
+    {
+      "coordinate": "com.guicedee.modules.services:uadetector-core:2.6.0",
+      "repository_path": "com/guicedee/modules/services/uadetector-core/2.6.0/uadetector-core-2.6.0-sources.jar",
+      "sha256": "4fe921af9f6073c4451a2a8a8f8f6d383c90151801ca3c8ed137a889a8cb581f"
+    },
+    {
+      "coordinate": "com.guicedee.modules.services:uadetector-resources:2.6.0",
+      "repository_path": "com/guicedee/modules/services/uadetector-resources/2.6.0/uadetector-resources-2.6.0.pom",
+      "sha256": "32cf9fe7650b1c9be86324b1c92c4d09b18d978165048889e3431a10155d283d"
+    },
+    {
+      "coordinate": "com.guicedee.modules.services:uadetector-resources:2.6.0",
+      "repository_path": "com/guicedee/modules/services/uadetector-resources/2.6.0/uadetector-resources-2.6.0.jar",
+      "sha256": "4acdde2d15e2fb12da2689f4a5b7722b581c4cabd936d155649abbee69ca618a"
+    },
+    {
+      "coordinate": "com.guicedee.modules.services:uadetector-resources:2.6.0",
+      "repository_path": "com/guicedee/modules/services/uadetector-resources/2.6.0/uadetector-resources-2.6.0-sources.jar",
+      "sha256": "1d8eda3742f723b199e10f3de6971b64a4579238735cefaad76eeb0db55fc723"
+    },
+    {
+      "coordinate": "com.guicedee:inject:2.6.0",
+      "repository_path": "com/guicedee/inject/2.6.0/inject-2.6.0.pom",
+      "sha256": "d789dc29665714f0ca19e0ac0984de0af87a54c4a1c191b47358f7b65832ef96"
+    },
+    {
+      "coordinate": "com.guicedee:inject:2.6.0",
+      "repository_path": "com/guicedee/inject/2.6.0/inject-2.6.0.jar",
+      "sha256": "fa69f391ef8c733e95b0eea312003e78e18b7d383d226834f30e0c2833022c90"
+    },
+    {
+      "coordinate": "com.guicedee:inject:2.6.0",
+      "repository_path": "com/guicedee/inject/2.6.0/inject-2.6.0-sources.jar",
+      "sha256": "bf00a707c3e474a75d29fc9d90f5b4c062ef2671a429d6f356715514ada7a30a"
+    },
+    {
+      "coordinate": "com.guicedee:vertx:2.6.0",
+      "repository_path": "com/guicedee/vertx/2.6.0/vertx-2.6.0.pom",
+      "sha256": "3b8348d061c6bb9a7c12ca14484ff31a29c659ec04377002f0dcf33e9be78824"
+    },
+    {
+      "coordinate": "com.guicedee:vertx:2.6.0",
+      "repository_path": "com/guicedee/vertx/2.6.0/vertx-2.6.0.jar",
+      "sha256": "d1dd819761410c88afbff8b8360d9fc690edf66d78b703629621fc2b30950952"
+    },
+    {
+      "coordinate": "com.guicedee:vertx:2.6.0",
+      "repository_path": "com/guicedee/vertx/2.6.0/vertx-2.6.0-sources.jar",
+      "sha256": "9b2c5fa1d75eb33fa454147a70e894559733da62c7f4344df17071c4a0a3e0cf"
+    },
+    {
+      "coordinate": "com.jwebmp.plugins:bootstrap:2.0.3-SNAPSHOT",
+      "repository_path": "com/jwebmp/plugins/bootstrap/2.0.3-SNAPSHOT/bootstrap-2.0.3-SNAPSHOT.pom",
+      "sha256": "211ece4c8feb9c8561143b1529d3d359c2c11a7fde936254a1da47c2f6ccc47f"
+    },
+    {
+      "coordinate": "com.jwebmp.plugins:bootstrap:2.0.3-SNAPSHOT",
+      "repository_path": "com/jwebmp/plugins/bootstrap/2.0.3-SNAPSHOT/bootstrap-2.0.3-SNAPSHOT.jar",
+      "sha256": "274510c0df4eca486e0eb379a6c195f0c37d1f75ca8ee09d1bf9436d268f1725"
+    },
+    {
+      "coordinate": "com.jwebmp.plugins:bootstrap:2.0.3-SNAPSHOT",
+      "repository_path": "com/jwebmp/plugins/bootstrap/2.0.3-SNAPSHOT/bootstrap-2.0.3-SNAPSHOT-sources.jar",
+      "sha256": "7f917b23f92d3b7ef535090f190d6f282a3467a5409592c105d7f3594846d236"
+    },
+    {
+      "coordinate": "com.jwebmp.plugins:angular:2.0.3-SNAPSHOT",
+      "repository_path": "com/jwebmp/plugins/angular/2.0.3-SNAPSHOT/angular-2.0.3-SNAPSHOT.pom",
+      "sha256": "c95264c6049ec8ceec192692edfd3d3762f3c125dc46aa55113c2fcfee81041a"
+    },
+    {
+      "coordinate": "com.jwebmp.plugins:angular:2.0.3-SNAPSHOT",
+      "repository_path": "com/jwebmp/plugins/angular/2.0.3-SNAPSHOT/angular-2.0.3-SNAPSHOT.jar",
+      "sha256": "fc51d4dd4b5a0cfd42f1efc0ed260bd93f8151cb143c9befa4d314e88c9feaa1"
+    },
+    {
+      "coordinate": "com.jwebmp.plugins:angular:2.0.3-SNAPSHOT",
+      "repository_path": "com/jwebmp/plugins/angular/2.0.3-SNAPSHOT/angular-2.0.3-SNAPSHOT-sources.jar",
+      "sha256": "fc7201fac43faa680ac93c950f6828a25e628ab8947ae00f08a790cca18d4e62"
+    },
+    {
+      "coordinate": "com.jwebmp.plugins:typescript-client:2.0.3-SNAPSHOT",
+      "repository_path": "com/jwebmp/plugins/typescript-client/2.0.3-SNAPSHOT/typescript-client-2.0.3-SNAPSHOT.pom",
+      "sha256": "9cadf1332159097abbdb412c5cdea7fac90bbda35a9d264d3d928083fbf04e3d"
+    },
+    {
+      "coordinate": "com.jwebmp.plugins:typescript-client:2.0.3-SNAPSHOT",
+      "repository_path": "com/jwebmp/plugins/typescript-client/2.0.3-SNAPSHOT/typescript-client-2.0.3-SNAPSHOT.jar",
+      "sha256": "87414048b52ff1db983e4a23d43b692bc8485c28b9c602cc8b3dc9bba01602d0"
+    },
+    {
+      "coordinate": "com.jwebmp.plugins:typescript-client:2.0.3-SNAPSHOT",
+      "repository_path": "com/jwebmp/plugins/typescript-client/2.0.3-SNAPSHOT/typescript-client-2.0.3-SNAPSHOT-sources.jar",
+      "sha256": "644c07126173be30b28decf0c57729328998c104b0f21e12ad798d17d9caf1fe"
+    },
+    {
+      "coordinate": "com.jwebmp:jwebmp-vertx:2.0.3-SNAPSHOT",
+      "repository_path": "com/jwebmp/jwebmp-vertx/2.0.3-SNAPSHOT/jwebmp-vertx-2.0.3-SNAPSHOT.pom",
+      "sha256": "4ee8935eabb08e0d29b5ac0a1ec68a23af683e90a970b7f59f5e3a9a578732ea"
+    },
+    {
+      "coordinate": "com.jwebmp:jwebmp-vertx:2.0.3-SNAPSHOT",
+      "repository_path": "com/jwebmp/jwebmp-vertx/2.0.3-SNAPSHOT/jwebmp-vertx-2.0.3-SNAPSHOT.jar",
+      "sha256": "7479e8badeb0ee503f013325c243789ba5c0549b32585b5b716bd2c5570afba1"
+    },
+    {
+      "coordinate": "com.jwebmp:jwebmp-vertx:2.0.3-SNAPSHOT",
+      "repository_path": "com/jwebmp/jwebmp-vertx/2.0.3-SNAPSHOT/jwebmp-vertx-2.0.3-SNAPSHOT-sources.jar",
+      "sha256": "eed080f2a735a0cf23513a6d4e813d29c6cf7577a71b06094c413b0d8fc09b97"
+    },
+    {
+      "coordinate": "com.guicedee:web:2.6.0",
+      "repository_path": "com/guicedee/web/2.6.0/web-2.6.0.pom",
+      "sha256": "8798e62e8f7f3db2ccda062eb29fdff690c68b676ac808bf2bc09fda182437b9"
+    },
+    {
+      "coordinate": "com.guicedee:web:2.6.0",
+      "repository_path": "com/guicedee/web/2.6.0/web-2.6.0.jar",
+      "sha256": "68e60ae3eb6c7f05105ffa54e2d10b8a3601eeff653d4397db8f8028e391e547"
+    },
+    {
+      "coordinate": "com.guicedee:web:2.6.0",
+      "repository_path": "com/guicedee/web/2.6.0/web-2.6.0-sources.jar",
+      "sha256": "2bcbc0f78dcbaf1e4a345432ecb0e1a5bba443138e20ea82c256bc39b23819b6"
+    },
+    {
+      "coordinate": "com.jwebmp.plugins:angular-forms:2.0.3-SNAPSHOT",
+      "repository_path": "com/jwebmp/plugins/angular-forms/2.0.3-SNAPSHOT/angular-forms-2.0.3-SNAPSHOT.pom",
+      "sha256": "e34ce398e9b4f14b6c3ee268abb18a09bd615f129962cfcd8ebe0143b8fb9d19"
+    },
+    {
+      "coordinate": "com.jwebmp.plugins:angular-forms:2.0.3-SNAPSHOT",
+      "repository_path": "com/jwebmp/plugins/angular-forms/2.0.3-SNAPSHOT/angular-forms-2.0.3-SNAPSHOT.jar",
+      "sha256": "67f8924c8349c02e356ccfce34494e3bdcb2b057696f7b4e6eebeb3f647ecb7d"
+    },
+    {
+      "coordinate": "com.jwebmp.plugins:angular-forms:2.0.3-SNAPSHOT",
+      "repository_path": "com/jwebmp/plugins/angular-forms/2.0.3-SNAPSHOT/angular-forms-2.0.3-SNAPSHOT-sources.jar",
+      "sha256": "3b97e15cd8b39a75101dfa48beac52f453a809a49502c9f2f7dac74d78d004f2"
+    }
+  ],
+  "jvm_module_path": [
+    {
+      "file": "jwebmp-render-probe-0.1.0-SNAPSHOT.jar",
+      "sha256": "d4980f51bea26747790a04c76b39c07e7ad9d54b79bbbe9f7478cf6f9a2139ea"
+    },
+    {
+      "file": "wasi-experiment-0.1.0-SNAPSHOT.jar",
+      "sha256": "0a7c448ec547fd353560aecec945793e83e8d0ae7da247d8ca2f07fcabb9183c"
+    },
+    {
+      "file": "guice-2.5.1.jar",
+      "sha256": "56cb67b7ee9ec5073f8091efbcddb0e02439c54f9a9756e6ee0decf9b64b4931"
+    },
+    {
+      "file": "aopalliance-core-2.5.1.jar",
+      "sha256": "b64c350842b2c8d69d477611d986f53215ee13271a5b9e5c00b40048398c0760"
+    },
+    {
+      "file": "guava-33.8.0-jre.jar",
+      "sha256": "97b79ec3f2c0a6313a0c2df51ce1abdf8907e6531803467b81efcaaf99b35161"
+    },
+    {
+      "file": "failureaccess-1.0.3.jar",
+      "sha256": "cbfc3906b19b8f55dd7cfd6dfe0aa4532e834250d7f080bd8d211a3e246b59cb"
+    },
+    {
+      "file": "jspecify-1.0.1.jar",
+      "sha256": "070d75f261fe4c5b8202508366715f7f2d4660f88c8ef7e6d3575e48c9683b66"
+    },
+    {
+      "file": "error_prone_annotations-2.52.0.jar",
+      "sha256": "24822b246a2da324006fc5a1c940b1d2cf9cd716e530155c39fea695d5ab01c4"
+    },
+    {
+      "file": "j2objc-annotations-3.1.jar",
+      "sha256": "84d3a150518485f8140ea99b8a985656749629f6433c92b80c75b36aba3b099b"
+    },
+    {
+      "file": "jakarta.annotation-api-3.0.0.jar",
+      "sha256": "b01f55552284cfb149411e64eabca75e942d26d2e1786b32914250e4330afaa2"
+    },
+    {
+      "file": "asm-9.11.1.jar",
+      "sha256": "ae4e6e10d59d0a1500317764b21881ad883f8550e33c66e6142f7032c6fb566c"
+    },
+    {
+      "file": "jakarta.inject-api-2.0.1.jar",
+      "sha256": "f7dc98062fccf14126abb751b64fab12c312566e8cbdc8483598bffcea93af7c"
+    },
+    {
+      "file": "jwebmp-core-2.0.3-SNAPSHOT.jar",
+      "sha256": "03dfdcaa17a664f9425dea4e27ff6fb7eb95aa3212eb6b5c5b0fa4b70f20e7da"
+    },
+    {
+      "file": "jwebmp-client-2.0.3-SNAPSHOT.jar",
+      "sha256": "9d1927959bc130fd6cb1ec133315cba4f9f9639590c983fb145600fae2c81512"
+    },
+    {
+      "file": "client-2.6.0.jar",
+      "sha256": "481f551ac99836005fd54570fa9fdb80b8a42cd43b561e028af162ebe3016dd6"
+    },
+    {
+      "file": "log4j-layout-template-json-2.26.1.jar",
+      "sha256": "91783f86db7f17700e4c4b4c2a1ea14132485d4faee91a11ff62fb6320eb26f7"
+    },
+    {
+      "file": "classgraph-6.0.2.jar",
+      "sha256": "c0e736a4aac136d2d30c753851704e82162c51837ff0dbaefb7abe487d41b2fb"
+    },
+    {
+      "file": "classgraph-classpath-6.0.2.jar",
+      "sha256": "ac75282d6780a0338eb5431809e69eb82a714369e4edfafa54e4ba1e4389ef99"
+    },
+    {
+      "file": "classgraph-vfs-6.0.2.jar",
+      "sha256": "0ff7c89f2b9b721d8fe8acad02a19a22c9933e831d81cc656a5a8799e2490632"
+    },
+    {
+      "file": "classgraph-base-6.0.2.jar",
+      "sha256": "4afdb7cb8aa3b2cc2a214f4e8eddda894a32861fd89fd22087fc7726aea23be7"
+    },
+    {
+      "file": "log4j-api-2.26.1.jar",
+      "sha256": "f1810a4704ccce019d02bba029dc02a4f2ac0c997f647b465e7d409c1927f822"
+    },
+    {
+      "file": "log4j-core-2.26.1.jar",
+      "sha256": "2ec8c3bf5a6d7c89be8620116a2fc973f7dda1ad0261ad393c4d4726edfd3dcb"
+    },
+    {
+      "file": "log4j-slf4j2-impl-2.26.1.jar",
+      "sha256": "cbdfb4c2bcc10f0927c61036db54924250f3924ecd13ea913cefe4f99c08fa66"
+    },
+    {
+      "file": "slf4j-api-2.0.17.jar",
+      "sha256": "7b751d952061954d5abfed7181c1f645d336091b679891591d63329c622eb832"
+    },
+    {
+      "file": "log4j-jul-2.26.1.jar",
+      "sha256": "6ac54ce38bdf0334d36b9ff30433c2a650e37747b907d6e040e9d47d12659e9f"
+    },
+    {
+      "file": "mutiny-3.3.1.jar",
+      "sha256": "3c481e8335c6fb0bffa9acdac39a34acc4ee6b54e5124e0d7d4897822ad344ce"
+    },
+    {
+      "file": "smallrye-common-annotation-2.21.1.jar",
+      "sha256": "ff110b621b1d17e47793a1a6f1b0e85ab1762490f2ef4752cebc5c9067e92d30"
+    },
+    {
+      "file": "jctools-core-4.0.7.jar",
+      "sha256": "fab373e48733e00bdf7114edbdb49f54114b0237e088b161c05984a6705fed50"
+    },
+    {
+      "file": "jakarta.activation-api-2.1.4.jar",
+      "sha256": "c9db52100ce6c8aac95cc39075f95720d2e561b11f8051b81c121ad4effd7004"
+    },
+    {
+      "file": "json-representation-2.6.0.jar",
+      "sha256": "f79a363352f7b7bf7b20fd42922cfe37c8b983d0c1e94459fe546c98395a45dc"
+    },
+    {
+      "file": "commons-io-2.22.0.jar",
+      "sha256": "2b9a7b1f726fb86216dbd2c8321eabe0221dbd5b1be81c18e1cb53811b104758"
+    },
+    {
+      "file": "uadetector-core-2.6.0.jar",
+      "sha256": "95c68260b45d315b5bd0e2a892513b3011b437ec6a4ec5a0bd4ad51579f57346"
+    },
+    {
+      "file": "jakarta.validation-api-3.1.1.jar",
+      "sha256": "63ce00156388c365f3ac1be71fcfaf114682fc0c452020b5df6e7ec236e142ab"
+    },
+    {
+      "file": "uadetector-resources-2.6.0.jar",
+      "sha256": "4acdde2d15e2fb12da2689f4a5b7722b581c4cabd936d155649abbee69ca618a"
+    },
+    {
+      "file": "inject-2.6.0.jar",
+      "sha256": "fa69f391ef8c733e95b0eea312003e78e18b7d383d226834f30e0c2833022c90"
+    },
+    {
+      "file": "vertx-2.6.0.jar",
+      "sha256": "d1dd819761410c88afbff8b8360d9fc690edf66d78b703629621fc2b30950952"
+    },
+    {
+      "file": "jakarta.enterprise.cdi-api-4.1.0.jar",
+      "sha256": "c42c808f17925129a0800f618febe050d966e181a4c7384c8a5e7a0283d68699"
+    },
+    {
+      "file": "jakarta.enterprise.lang-model-4.1.0.jar",
+      "sha256": "bb56f571f60d2862b2387d5468fe8f5540f8094727283ed991f89082708095ee"
+    },
+    {
+      "file": "jakarta.el-api-6.0.0.jar",
+      "sha256": "f33d0becf2d5516730ba5cc99a7b5a2b1f62986bf0a3370249cdff9a2f171507"
+    },
+    {
+      "file": "jakarta.interceptor-api-2.2.0.jar",
+      "sha256": "d240d72b4dd38a2e431c804079810010cb97903678fa5f987fb7434878b04398"
+    },
+    {
+      "file": "commons-text-1.15.0.jar",
+      "sha256": "58d2da30f058512a1e7f914e39241deca4dff5c27a085b4ed2faa9e7208067f6"
+    },
+    {
+      "file": "commons-lang3-3.20.0.jar",
+      "sha256": "69e5c9fa35da7a51a5fd2099dfe56a2d8d32cf233e2f6d770e796146440263f4"
+    },
+    {
+      "file": "vertx-web-5.2.3.jar",
+      "sha256": "a73888a49795dd75fc48d36e809d9674b4ea8e15855689f1972df2952e9bdc9e"
+    },
+    {
+      "file": "vertx-web-common-5.2.3.jar",
+      "sha256": "3d38746aaa97f4418ddd63c9351a005a9511f60cccd5319f46c926d4b5ebf9d6"
+    },
+    {
+      "file": "vertx-auth-common-5.2.3.jar",
+      "sha256": "2a938038d4893f27d6d5485df7f407ba03c07fbc0f5e5b61e41b62a1172268a1"
+    },
+    {
+      "file": "vertx-bridge-common-5.2.3.jar",
+      "sha256": "eb419813e2944f19aff35d22ef019911d6710ca3d9df18738fa75d4295f27f61"
+    },
+    {
+      "file": "vertx-eventbus-bridge-common-5.2.3.jar",
+      "sha256": "9ba99a984f2b83465cfd9eab28abda7c6389dd01bea22066123d1b6dbe8eab8f"
+    },
+    {
+      "file": "vertx-core-5.2.3.jar",
+      "sha256": "08039d0e9c197fa3c1bfce3f86be7824602a2e1c22d0f482d2ac63de1a3c59f6"
+    },
+    {
+      "file": "vertx-core-logging-5.2.3.jar",
+      "sha256": "6e9a97fcebf674770f65051a1fe681863c54a86da48d3ca9722b5773eba345af"
+    },
+    {
+      "file": "netty-common-4.2.20.Final.jar",
+      "sha256": "5807fef7eb619bc0a5d1c0e6c83199ea9bca8503203a3eb73cfdccec2d215743"
+    },
+    {
+      "file": "netty-buffer-4.2.20.Final.jar",
+      "sha256": "794136fc6be78e44a286c2b1420a182e135c6d06eb8c397030c1551ee50acccd"
+    },
+    {
+      "file": "netty-transport-4.2.20.Final.jar",
+      "sha256": "ff4f1f8158c714c1b485ef10cf2456fbd3c1b2930256b70287aeb7dc3ad94783"
+    },
+    {
+      "file": "netty-handler-4.2.20.Final.jar",
+      "sha256": "211dbbba074298046b37f841ad9ca89ed91968f6b9e97400c99ab4e6177b1f96"
+    },
+    {
+      "file": "netty-transport-native-unix-common-4.2.20.Final.jar",
+      "sha256": "6f600d5cbd3ce39e50680de66b00d7e6a9652dac7d08a5b022101d717cb7fb52"
+    },
+    {
+      "file": "netty-codec-base-4.2.20.Final.jar",
+      "sha256": "5a66da26b86d7eecedd9e0d8fe0e22ef1733bbf873e476cb9b860afbed22210c"
+    },
+    {
+      "file": "netty-handler-proxy-4.2.20.Final.jar",
+      "sha256": "9fd508051bb39829117e4dbfa2d0b485aafb88d2d627ae6ec1fed5a3faa3842a"
+    },
+    {
+      "file": "netty-codec-socks-4.2.20.Final.jar",
+      "sha256": "8510f0ceee40a4254760b2927431e2403a6588c4068022e2440356acfc5e24c1"
+    },
+    {
+      "file": "netty-codec-http-4.2.20.Final.jar",
+      "sha256": "d08b0d473c48c61ebb2bc4d145111fa1777832aee4d2be1024891e904e36eaf5"
+    },
+    {
+      "file": "netty-codec-compression-4.2.20.Final.jar",
+      "sha256": "7ebae4ac80c01e2d279d0e50d377bcdaf0cf8f2f65797e0578afc810a66ab57d"
+    },
+    {
+      "file": "netty-codec-http2-4.2.20.Final.jar",
+      "sha256": "168790c8d10d2e7cc53fa08906162e3d6c23b4528e7d062eea328d4a281484c6"
+    },
+    {
+      "file": "netty-codec-classes-quic-4.2.20.Final.jar",
+      "sha256": "eb558b7906be9f37cfff0ef71acb0865aa3b7cf2e52ba0a646e6e79d487d1711"
+    },
+    {
+      "file": "netty-codec-http3-4.2.20.Final.jar",
+      "sha256": "9d3698b9787ddb46226c3e3e4d1d51415503b18eb3be9da19b4918b4cb6e63bf"
+    },
+    {
+      "file": "netty-resolver-4.2.20.Final.jar",
+      "sha256": "cb7a6027e4f366fb28dcea7e1f7088ca16bd23c2cc38e8ddfdac77a77bd144dc"
+    },
+    {
+      "file": "netty-resolver-dns-4.2.20.Final.jar",
+      "sha256": "9a1dc5abc7f146bf0ff0938dceb384f7c972dc052cd9cd2f367cb30a0718fa71"
+    },
+    {
+      "file": "netty-codec-dns-4.2.20.Final.jar",
+      "sha256": "8296127e74eb871eea6e17520ad5d12aec37700252a61165057b28df6e5f9499"
+    },
+    {
+      "file": "netty-tcnative-classes-2.0.85.Final.jar",
+      "sha256": "3c1bcba8d80d7002277effe67509979b3a7bd22341bab276b946837f0b76f831"
+    },
+    {
+      "file": "bootstrap-2.0.3-SNAPSHOT.jar",
+      "sha256": "274510c0df4eca486e0eb379a6c195f0c37d1f75ca8ee09d1bf9436d268f1725"
+    },
+    {
+      "file": "angular-2.0.3-SNAPSHOT.jar",
+      "sha256": "fc51d4dd4b5a0cfd42f1efc0ed260bd93f8151cb143c9befa4d314e88c9feaa1"
+    },
+    {
+      "file": "jwebmp-vertx-2.0.3-SNAPSHOT.jar",
+      "sha256": "7479e8badeb0ee503f013325c243789ba5c0549b32585b5b716bd2c5570afba1"
+    },
+    {
+      "file": "web-2.6.0.jar",
+      "sha256": "68e60ae3eb6c7f05105ffa54e2d10b8a3601eeff653d4397db8f8028e391e547"
+    },
+    {
+      "file": "vertx-stomp-5.2.3.jar",
+      "sha256": "cf590c4d278bb249d7e973ab9e6576379d68d94961c6198657e3809718bd4dab"
+    },
+    {
+      "file": "angular-forms-2.0.3-SNAPSHOT.jar",
+      "sha256": "67f8924c8349c02e356ccfce34494e3bdcb2b057696f7b4e6eebeb3f647ecb7d"
+    },
+    {
+      "file": "typescript-client-2.0.3-SNAPSHOT.jar",
+      "sha256": "87414048b52ff1db983e4a23d43b692bc8485c28b9c602cc8b3dc9bba01602d0"
+    },
+    {
+      "file": "jackson-databind-3.3.0.jar",
+      "sha256": "856b7348bd08efe5791cf617cc3bed21f5f4a02569507c61e946666d13c33ba4"
+    },
+    {
+      "file": "jackson-annotations-2.23.jar",
+      "sha256": "e5b60c3088e0887b290ff9226394354589a1dad583743944b7f5538661056b4c"
+    },
+    {
+      "file": "jackson-core-3.3.0.jar",
+      "sha256": "1496eda4c353276416bd4f672fb3f98be95fb4c86707e8ffcebe04425d63aa63"
+    },
+    {
+      "file": "teavm-interop-0.13.0.jar",
+      "sha256": "8c2ba610a6cde8ddf4a4b077519a6ae1dc0145348ebb84c78b53575419f76114"
+    }
+  ],
+  "bootstrap_profile": {
+    "angular_generation_hooks": "explicitly excluded on both runtimes",
+    "npm_bootstrap": "5.3.8",
+    "browser_assets": "host supplied; not generated in WASI"
+  },
+  "jvm_request_counts": {
+    "/render/alpha": 2,
+    "/render/beta": 1,
+    "/render/empty": 1,
+    "/render/malformed": 1
+  },
+  "jackson_profile": {
+    "version": "3.3.0-guicedee-wasi-1",
+    "source_archives": {
+      "jackson-core": "a297eb4641231dbc0f3d8f196f6d70416618e3991b5d9a9309a7ba37704c8ad1",
+      "jackson-databind": "f3fcbbf4e2a52840136294bc1edd046eefecdacf13007f1ced93396db5106a67"
+    },
+    "original_binaries": {
+      "tools/jackson/core/jackson-core/3.3.0/jackson-core-3.3.0.jar": "1496eda4c353276416bd4f672fb3f98be95fb4c86707e8ffcebe04425d63aa63",
+      "tools/jackson/core/jackson-databind/3.3.0/jackson-databind-3.3.0.jar": "856b7348bd08efe5791cf617cc3bed21f5f4a02569507c61e946666d13c33ba4",
+      "com/fasterxml/jackson/core/jackson-annotations/2.22/jackson-annotations-2.22.jar": "21ddb598807d3a51a876704eb979d9296e1c6a6f47ab1826ff88c6d6a127a2d0"
+    },
+    "adapted_jars": {
+      "jackson-core-3.3.0-guicedee-wasi-1.jar": "26428e8afa1ddc21dc188cc228d10ef2e172519138f80844eae0761e3ca46a63",
+      "jackson-databind-3.3.0-guicedee-wasi-1.jar": "5216a3dd59c0c74d839de77e67dbf11bb0123a5623e5434b3699cf5cc038adf8"
+    },
+    "changes": {
+      "tools/jackson/databind/introspect/AnnotatedConstructor.java": {
+        "source_sha256": "f5fe27fe0f814fadc73bbd6630250a1edbabba0812bea6e820cd1ed857fbb3d6",
+        "adapted_sha256": "a9f80f64a8d3c03141b167f650a6183658841aceb17112539423842ba0c1d60a"
+      },
+      "tools/jackson/databind/introspect/AnnotatedMethod.java": {
+        "source_sha256": "e334583372507785522f0b1e6b7cb4b04dac9fb09440a6ba01cce16244f29482",
+        "adapted_sha256": "5d00a212bc988cd3f2df20ad6b3da4d0366fa724b41ff2efe05eb2671a4856ac"
+      },
+      "tools/jackson/databind/ser/BeanPropertyWriter.java": {
+        "source_sha256": "916f336ef24cdc2040345f8725bcdc997b726ddc908990487a9767d5f0c13c61",
+        "adapted_sha256": "30a286ca535ab8ad74ca8c4c8a212f3695c2c703b05c8a6890f0012c64e55f7d"
+      },
+      "tools/jackson/databind/deser/impl/MethodProperty.java": {
+        "source_sha256": "4ab2342ecfa60f749f4911c19451f952556deaa984d31bfef13dbe281f219453",
+        "adapted_sha256": "d77a6c43ca3829eb6bcdf7236679117a4af9cf3967c25523aca099b1e9a90f4c"
+      },
+      "tools/jackson/databind/introspect/AnnotatedCreatorCollector.java": {
+        "source_sha256": "e05a7aa874780472009f35ae54b513fa8255dde0acc92b708646b7e40bc9c899",
+        "adapted_sha256": "16f0318b80d50e944759686330c06e621177a25c18ced1c9626c6bc684bf6efa"
+      },
+      "tools/jackson/databind/util/SimpleLookupCache.java": {
+        "source_sha256": "1dfabc8e4c9cddbef0ce58e2322d2d7654f6e89aa1606bc6a7b09e5ac908f168",
+        "adapted_sha256": "198d615b5946ff3c0b9456af2ad387bc7241aace08f79658cb74a567d897270c"
+      },
+      "tools/jackson/core/util/JsonRecyclerPools.java": {
+        "source_sha256": "2ad54fc7dd89b683ecb81a339a58917e4f69fce3852e3dd27ababbcd44c6c741",
+        "adapted_sha256": "e59a01ee5fc24f8b87cc3936b98479a268d60b8e219223604bef3703abf0bfbc"
+      },
+      "tools/jackson/core/util/BufferRecycler.java": {
+        "source_sha256": "181c4f89d2c24d2eb23d00cfa818529b016105de6e7bf445a5725fb3f8ab892f",
+        "adapted_sha256": "38c873f48b052cc2aebdc7c69ae0af72219f2326be62f92e153eb6ef75d008dc"
+      },
+      "tools/jackson/core/io/NumberOutput.java": {
+        "source_sha256": "bbd37bb9d7116977188045565f2cf3dfbe1a613a93e7ed8e7f5c44a15be008d5",
+        "adapted_sha256": "e245f857b960e3d19c8666126ebadd35f5e365675ff6fa6931c9713515b211c7"
+      },
+      "tools/jackson/core/json/UTF8JsonGenerator.java": {
+        "source_sha256": "c90f26b8ee3101affe9459c76f8028e1b09438654000f56a4e8a2ecdab22933b",
+        "adapted_sha256": "8fc6c7d4003042b0491c27f122e3ee7c6ad4bca6f3954b155742ede049225091"
+      },
+      "tools/jackson/databind/ext/beans/JavaBeansAnnotations.java": {
+        "source_sha256": "ac30adcccc86801a60a4dc51692ae5ecb44546341527893db21dfb2dfb87581c",
+        "adapted_sha256": "52204881aca777b92f3960c7aa0b570c007b7129a95d50ffaa7677b482123cfb"
+      },
+      "tools/jackson/databind/cfg/MapperBuilder.java": {
+        "source_sha256": "93dbd0c2830626ece1d58acb0f16e043eadbd8bfa8f1cd8c2dd45be7a5b06b0e",
+        "adapted_sha256": "6b242270e3557ec834ac5d9367ccc5b6e68b0719eef2fbaefe210df9b7cebd8b"
+      },
+      "tools/jackson/databind/ext/OptionalHandlerFactory.java": {
+        "source_sha256": "01d9c8afeec6fcec4ef77eade89eaded5867fd00f5743e22e6cf6109de7a3e84",
+        "adapted_sha256": "96a185f875b1dea4c839464ebc53f6697f117943465fd72e302b1c787eb6b8cb"
+      },
+      "tools/jackson/databind/deser/BasicDeserializerFactory.java": {
+        "source_sha256": "ba5007f8537d6bcbd8da6026304ee55bb0f81cab9734dfac3787d4b58756eb00",
+        "adapted_sha256": "f77c645cddf5d7e7defdb7c09b749d1762bf25be6b10274b72f7d94713414b23"
+      },
+      "tools/jackson/databind/ser/BasicSerializerFactory.java": {
+        "source_sha256": "b9268c7ca92252c189bef169937aff98b143c5296a0de887c65bb2487405ed63",
+        "adapted_sha256": "3b1e9209a5c71d9b2d42ff5e104d3c14c0f342b8a10736359a453d117a907581"
+      },
+      "tools/jackson/databind/deser/jdk/JDKMiscDeserializers.java": {
+        "source_sha256": "fe324b35bdd18142220569e7faf27db0d46e42f5fb35be84199859b94100277e",
+        "adapted_sha256": "fcab329afe57312ee70d4cd88cc9fe57944fd39d47b67c47fbd938e6ef6cdd18"
+      },
+      "tools/jackson/databind/ser/jdk/JDKMiscSerializers.java": {
+        "source_sha256": "82fe495535b37bfbe740aa8bd4e32c67e7b86af684ae446ae71aace8d1b22ff4",
+        "adapted_sha256": "43cbf2f29a3ec15e43e159aaf91f084068d1d18b8ddb13359bb5a6d6e5b5ef47"
+      },
+      "tools/jackson/databind/deser/jdk/JDKFromStringDeserializer.java": {
+        "source_sha256": "e9a23f909c29a77032caaa16b52bd68c7f606c16cf9cdac97343d97cc7d236c0",
+        "adapted_sha256": "7a1ff31807a04c16402ce29146f8e25b67d96871f856da1d508bd4f8457dd20b"
+      },
+      "tools/jackson/databind/ser/jdk/JDKKeySerializers.java": {
+        "source_sha256": "c1f9a1cb9078a5b87c3eaf1f1371be648deac666dab0a1fe31551c469fcbc585",
+        "adapted_sha256": "478aeb2fa463905c61d47bcab69934f820e9e89ef6974ce57be5426a1bcedfa8"
+      },
+      "tools/jackson/databind/util/RecordUtil.java": {
+        "source_sha256": "663301221fc65d497518317f02a571893cbc8bb8b3194b09d95d639db0e4f98e",
+        "adapted_sha256": "6a68ed01068028b6b7b0e91204da7f9bf676ecb525f4d3ac7de4e6a7109cf113"
+      },
+      "tools/jackson/databind/deser/bean/BeanDeserializer.java": {
+        "source_sha256": "f2f0cf8428dc3ebe00ae4cefb0e0b998fb82dd9ebfc64d74845d8f6c9283918c",
+        "adapted_sha256": "f3748008bafec090a6d5b4d0ab487ed03144357c66621bd438e72f5c2f6f3e88"
+      },
+      "tools/jackson/databind/deser/BeanDeserializerFactory.java": {
+        "source_sha256": "a76a057acad124e876b158d7b12850d2cddba6362d470d0a36e0f3cd31378743",
+        "adapted_sha256": "375d195db31420064215c8c18c2606f8d6b79a4729efa2835ec9ddfbf8637330"
+      },
+      "tools/jackson/databind/util/ClassUtil.java": {
+        "source_sha256": "9744239390faf4914e75b9a3f255220c155f3d6b4663288e3f4394344e11c071",
+        "adapted_sha256": "20e90a74f377b7a4c080da4ace438a297c5280aa9967c7f9db955a7d8e60ca13"
+      }
+    }
+  },
+  "compiler_backport": {
+    "version": "0.16.0-guicedee-wasi-4",
+    "original_jar_sha256": "c94539912c1b951fa741aecfcb6b4acad75c2e2360dc8859b1edd0c44175608a",
+    "original_sources_sha256": "687cabf23e0d17a15be30fbc070809c2931714340aca224120fe31579f95519b",
+    "upstream_reference": "5e8f489fa49676ca166bd98625ac8a65dc44c883",
+    "fixes": [
+      "upstream: entry-block coroutine liveness",
+      "local: restore SSA before irreducible-graph cloning",
+      "local: sparse phi lookup tables preserve insertion indexes without blocks times variables allocation",
+      "local: retain redundant copies above 8192 variables to bound optional coalescing cost",
+      "local: file-scope metadata storage for nonincremental deep-inheritance vtables",
+      "local: separate annotated generic parameter C initializers",
+      "local: infer primitive array loads from their opcode after coroutine restoration"
+    ],
+    "patched_source_sha256": "cfed27e3fb874dcdc0b52c51707a03bcf77031f698a6852573bb923001ea8997",
+    "patched_sources_sha256": {
+      "org\\teavm\\backend\\lowlevel\\transform\\CoroutineTransformation.java": "cfed27e3fb874dcdc0b52c51707a03bcf77031f698a6852573bb923001ea8997",
+      "org\\teavm\\model\\util\\PhiUpdater.java": "d670c0feacb043fed538bb4a36115d4332d12b25ac2d23d0a02199aa3d077258",
+      "org\\teavm\\model\\util\\RegisterAllocator.java": "ecca4b9039f47a29e86e099359ace73b85198b7c63b5e5ca47d778ba5054f62e",
+      "org\\teavm\\backend\\c\\generate\\ClassGenerator.java": "eee9e9ad86411b023fa5d2c95ac116da28c4b06347f60686d3cf4ef5ded4067c",
+      "org\\teavm\\backend\\c\\generate\\ClassReflectionGenerator.java": "b981e39eff835e168acf91a7190119600a26458430520180cd4bf0291250511b",
+      "org\\teavm\\model\\util\\TypeInferer.java": "1ec6b57a65b74f97d35af041f1938bd26b234ba1ade8eba6c2948ce4a1e4ac5e"
+    },
+    "patched_jar_sha256": "795dc540d454174c2691a40c6341b442f6de02510ef490c888dadfe17163c986",
+    "replacement_classes": [
+      "org/teavm/backend/c/generate/ClassGenerator$1.class",
+      "org/teavm/backend/c/generate/ClassGenerator$FieldInitializer.class",
+      "org/teavm/backend/c/generate/ClassGenerator$HeapDumpField.class",
+      "org/teavm/backend/c/generate/ClassGenerator.class",
+      "org/teavm/backend/c/generate/ClassReflectionGenerator$1.class",
+      "org/teavm/backend/c/generate/ClassReflectionGenerator.class",
+      "org/teavm/backend/lowlevel/transform/CoroutineTransformation$1.class",
+      "org/teavm/backend/lowlevel/transform/CoroutineTransformation$SplittingBackend.class",
+      "org/teavm/backend/lowlevel/transform/CoroutineTransformation.class",
+      "org/teavm/model/util/PhiUpdater$1.class",
+      "org/teavm/model/util/PhiUpdater.class",
+      "org/teavm/model/util/RegisterAllocator.class",
+      "org/teavm/model/util/TypeInferer$1.class",
+      "org/teavm/model/util/TypeInferer$2.class",
+      "org/teavm/model/util/TypeInferer$InferenceKind.class",
+      "org/teavm/model/util/TypeInferer$InferenceType.class",
+      "org/teavm/model/util/TypeInferer.class"
+    ]
+  },
+  "component_inputs": {
+    "tools": {
+      "wit-bindgen": [
+        "0.63.0",
+        {
+          "Windows": "213393e4a8b4875a3f19856e943e43067d0315141fca5743e4cfb7795bc9af14",
+          "Linux": "bf4efe883ab70d34a4740253911dda20caf895d58a003af58369506b04684cbe"
+        }
+      ],
+      "wasm-tools": [
+        "1.263.0",
+        {
+          "Windows": "0803df158b4dbea6b029d11f4206c414f432f0447af91542817061e4f0bd912e",
+          "Linux": "21c036c1740a0552124c79c6e2170cb61c5b016005671a6d5bc06cf642165431"
+        }
+      ]
+    },
+    "adapter_sha256": "0b4fe490390ecc9c2222f969f65b179e658a3327e005efd4ddc959766132a3c4",
+    "wit_archive_sha256": "1296925df956a326b1a23dccb7bbcf7cd24b8e4618dd8e6bd8e7ed6e31e98acc"
+  },
+  "artifact": {
+    "bytes": 62103617,
+    "sha256": "4d556677713dc3edd1eaf9fab700cb78229b7f9657004c4a1df8567b3a2e6a1c"
+  },
+  "wasi_request_counts": {
+    "/render/alpha": 2,
+    "/render/beta": 1,
+    "/render/empty": 1,
+    "/render/malformed": 1
+  },
+  "comparisons": {
+    "alpha.html": {
+      "exact_utf8_equal": true,
+      "jvm_sha256": "fd792abe15220f13c576ce937249929dc396b83904f62dcb8497ae7b7d1b9324",
+      "wasi_sha256": "fd792abe15220f13c576ce937249929dc396b83904f62dcb8497ae7b7d1b9324"
+    },
+    "alpha.css": {
+      "exact_utf8_equal": true,
+      "jvm_sha256": "4fe873f9fd8471e2dc0c1ff1b1904e86c1ae109ae59f67fb8e4cc32d8eb8694e",
+      "wasi_sha256": "4fe873f9fd8471e2dc0c1ff1b1904e86c1ae109ae59f67fb8e4cc32d8eb8694e"
+    },
+    "beta.html": {
+      "exact_utf8_equal": true,
+      "jvm_sha256": "7c6a55adeed302c9bda37b1c3db05ccbe37d2b89b59247b49fcd1fa06121360c",
+      "wasi_sha256": "7c6a55adeed302c9bda37b1c3db05ccbe37d2b89b59247b49fcd1fa06121360c"
+    },
+    "beta.css": {
+      "exact_utf8_equal": true,
+      "jvm_sha256": "e139cbe0b2d9857fa8e8f97fac32a4a46617feec880741edac14f3dc0e1d2efb",
+      "wasi_sha256": "e139cbe0b2d9857fa8e8f97fac32a4a46617feec880741edac14f3dc0e1d2efb"
+    },
+    "empty.html": {
+      "exact_utf8_equal": true,
+      "jvm_sha256": "35e0e43600fb71269bf4056f03a59fdec67fd931363105199a714a2b7da30b33",
+      "wasi_sha256": "35e0e43600fb71269bf4056f03a59fdec67fd931363105199a714a2b7da30b33"
+    },
+    "empty.css": {
+      "exact_utf8_equal": true,
+      "jvm_sha256": "60839ed8c3a6e4a4c85a5b0f550d776a067384ea0eeb55a8351abfd4ede37676",
+      "wasi_sha256": "60839ed8c3a6e4a4c85a5b0f550d776a067384ea0eeb55a8351abfd4ede37676"
+    },
+    "recovery.html": {
+      "exact_utf8_equal": true,
+      "jvm_sha256": "fd792abe15220f13c576ce937249929dc396b83904f62dcb8497ae7b7d1b9324",
+      "wasi_sha256": "fd792abe15220f13c576ce937249929dc396b83904f62dcb8497ae7b7d1b9324"
+    },
+    "recovery.css": {
+      "exact_utf8_equal": true,
+      "jvm_sha256": "4fe873f9fd8471e2dc0c1ff1b1904e86c1ae109ae59f67fb8e4cc32d8eb8694e",
+      "wasi_sha256": "4fe873f9fd8471e2dc0c1ff1b1904e86c1ae109ae59f67fb8e4cc32d8eb8694e"
+    }
+  },
+  "fixture_cleanup": "threads joined and sockets closed",
+  "source_sha256": {
+    "bootstrap-render/local-inputs.lock.json": "7c1475fa3b4cfd830668bddeecbe562534c0bac912b2c29e6727b9bf6864118a",
+    "bootstrap-render/pom.xml": "ff512e4449000830f641fbbea022c7323c81a98329287973bbc5aff728f81521",
+    "bootstrap-render/src/main/java/com/guicedee/wasi/render/bootstrap/BootstrapCatalog.java": "92dafd956edc0b4781fb08163fefe077dc682421f90e4ece043427711148c5c7",
+    "bootstrap-render/src/main/java/com/guicedee/wasi/render/bootstrap/BootstrapRenderer.java": "01a9f2371d539040c5a32bcc32597be5d41f2ec4021b4b523436e2e8c5dad112",
+    "bootstrap-render/src/main/java/com/guicedee/wasi/render/bootstrap/BootstrapRuntime.java": "5de615fd1259424a49282d694337b2158070d9373cb317057b4bc3efe8a80063",
+    "bootstrap-render/src/main/java/com/guicedee/wasi/render/bootstrap/JvmBootstrapProbe.java": "117137b5ae513a7465ab8c1071b283ee59c42201c94b7f2843df530feaa3daa8",
+    "bootstrap-render/src/main/java/com/guicedee/wasi/render/bootstrap/WasiBootstrapProbe.java": "2efa7124629d5ee30bf619af4e22f9a409c68fc91a4a0e2469488056788d894a",
+    "bootstrap-render/src/main/java/module-info.java": "dcece33f826e0a35988326324211ccf768dd42015f69ff39285561f6501e776b",
+    "classlib/src/main/java/org/teavm/classlib/java/io/TCharConversionException.java": "debb31263fffa92dd1081a3130eef2fdaa2d968e622c60d2f68aeb2787062340",
+    "classlib/src/main/java/org/teavm/classlib/java/io/TFilterWriter.java": "091960c2ea796a807266adf61039834f9ffc3ccbce1b147234e39a17055da1e6",
+    "classlib/src/main/java/org/teavm/classlib/java/lang/reflect/TMalformedParametersException.java": "e4af7b74d81095ef215f175de871cac36fba9e56dc12376361cbdae8b1f2b60d",
+    "classlib/src/main/java/org/teavm/classlib/java/util/concurrent/atomic/TAtomicReferenceArray.java": "e0008e4cf47866bbc5a50e440af3f9fbaca2a7703bc84a4a7ea19a52e08900b1",
+    "classlib/src/main/java/org/teavm/classlib/java/util/concurrent/locks/TCondition.java": "e3a108cdcced2370016e10f9e08cd69f348625bf0df9c57e7b53a849c634c4e2",
+    "classlib/src/main/java/org/teavm/classlib/java/util/concurrent/locks/TLock.java": "d6f8cedb255ba4fcd85ab80d3750c8165e4a8a4d107c2a88bdd66f5e45378ecc",
+    "classlib/src/main/java/org/teavm/classlib/java/util/concurrent/locks/TLockSupport.java": "a0ad8005a2465efe13496ab78a25776fafaa3fcec63daaf5ed1488f8b00b8f90",
+    "classlib/src/main/java/org/teavm/classlib/java/util/concurrent/locks/TReentrantLock.java": "a9cf0b4b655cd6132e248934fa799aecb8cbf8b29cfdfcb3d20c409bbbbd83d2",
+    "classlib/src/main/java/org/teavm/classlib/java/util/concurrent/TConcurrentLinkedQueue.java": "3e98ede30289349a3babeeb8ced938bb9f00f1f5978f1da2a6f93544703944e8",
+    "classlib/src/main/java/org/teavm/classlib/java/util/concurrent/TFuture.java": "9637387a140ea44b32db1a1d57971c571591a0bf5248dd2de9445cea85c0260d",
+    "classlib/src/main/java/org/teavm/classlib/java/util/concurrent/TRejectedExecutionException.java": "42f97882734ba6baaf081ce5037a4ae915ba1c80264e0cfe9d2554954e2fad9b",
+    "classlib/src/main/java/org/teavm/classlib/java/util/concurrent/TTimeoutException.java": "c0b4e720bf96a5586771255d2b92c1f83bbe8f980193fec3d00af5dc2ac2a736",
+    "compatibility/src/main/java/com/guicedee/wasi/compiler/FiberFailureMode.java": "d5b4e0ed7988ede3f49054a4bfa38c70e52a87f8853fa35829bf7615773e697d",
+    "compatibility/src/main/java/com/guicedee/wasi/compiler/GuavaFutureMode.java": "5b32e1f010a9dc43adbdc07984a2a9833f6bd7035b080b37ac34b8935f8881f6",
+    "compatibility/src/main/java/com/guicedee/wasi/compiler/GuiceReflectionMode.java": "2e7c01fd98240a2960aeabcd9e14b3734c2a787fe464220c0ef62a948f7ba7a3",
+    "compatibility/src/main/java/com/guicedee/wasi/compiler/JWebMPRenderMode.java": "46055087c6fdbcff28ae36f521b147b0ea3468b4c3725d4cfada6819989aaf73",
+    "compatibility/src/main/java/com/guicedee/wasi/compiler/JWebMPRenderPlatform.java": "a752509ce7ab0a7b7997b8e2761e2bbd03813b51ee62b569b11394c40a16eb07",
+    "compatibility/src/main/java/com/guicedee/wasi/compiler/MonitorQueue.java": "a163f75a2b04faad98e5ff6d5dc07d34d04b9d14b71f563bf12f3a5db2224946",
+    "compatibility/src/main/java/com/guicedee/wasi/compiler/MonitorQueueMode.java": "2838b13ffae4d9db3eb644b0dd956e724e055a79d8e774aead28332bcd8be2af",
+    "compatibility/src/main/java/com/guicedee/wasi/compiler/ProbeReflectionPolicy.java": "a7a32d5bbde26935a39c34a8818163fe5ccd0c523b259e58f7d9536e27a780ae",
+    "compatibility/src/main/java/com/guicedee/wasi/compiler/ReflectionInvocation.java": "5fd8040ddd946cffa0c55e713484986168d28374957ca27996b2044832d2035d",
+    "compatibility/src/main/java/com/guicedee/wasi/compiler/SubnormalNumberMode.java": "64bd9eed45d9516f377697087e0f5e7c594badd71956860e9cc8c8d3a65f26b4",
+    "compatibility/src/main/java/com/guicedee/wasi/compiler/SubnormalNumbers.java": "14cd991a78ebd5567913b478b1e851e554db6c56861b39638c733ba78362f07b",
+    "compiler-tests/PhiStorageProbe.java": "651bc11b0d35f4bf344cdabffedb4e6d49051fef391e7cbc5b03e8168a4f3cc8",
+    "metadata/src/main/java/com/guicedee/wasi/metadata/AnnotatedValues.java": "136622936c19acf4ad47a01fc67bac1c1ec3fcd35e744db1021af181ae4b4275",
+    "metadata/src/main/java/com/guicedee/wasi/metadata/InputMetadata.java": "d3a874cd5b75175e1f9a47f150d2389a9b39e77b4e13063db217e52d9773790e",
+    "metadata/src/main/java/com/guicedee/wasi/metadata/KeySets.java": "d10b3d520a4f968f172ac20fbae790806f587140bfd18bf99363d51c929e2f46",
+    "metadata/src/main/java/com/guicedee/wasi/metadata/MetadataResult.java": "e73fd36ff7490d54dd2d5de26c94cd324df8b1d98f28a7def7a3bd140cf39cd1",
+    "metadata/src/main/java/com/guicedee/wasi/metadata/MetadataValues.java": "e9c00baa69444c0326b3a00974b365420a2428e4091bbb46b13797a543acd3ae",
+    "metadata/src/main/java/com/guicedee/wasi/metadata/ReflectionMetadataMode.java": "54ff9663ed2042fa943d562eb02bcc07e51deef02bdf08e6be9b315f4717605e",
+    "metadata/src/main/java/com/guicedee/wasi/metadata/RuntimeTypes.java": "f98e43bf2287887e18be8354dca58d7fe9daf562a7db0e9627bbf617c4e8c756",
+    "metadata/src/main/java/com/guicedee/wasi/metadata/WasiMetadata.java": "90d1f0420728d779cd21b1eddf63d631c4ac6bf260fe07a6b0f90224d6379b23",
+    "metadata/src/main/java/org/teavm/classlib/java/lang/annotation/TRepeatable.java": "e4f8b385c6fb17a17da316c146ecde0632afc94dbe4e4e8e8542fab02ef7dcb8",
+    "metadata/src/main/java/org/teavm/classlib/java/lang/reflect/TAnnotatedArrayType.java": "6a4b763f052dd07333b5e1e4652c81dc017056e71fe98a346152defc6549d94b",
+    "metadata/src/main/java/org/teavm/classlib/java/lang/reflect/TAnnotatedParameterizedType.java": "a1482a51765c1f848b1818673c708ea57839b2212f10482ea705a15ec0c0f5a3",
+    "metadata/src/main/java/org/teavm/classlib/java/lang/reflect/TAnnotatedType.java": "0de959761f8897470e91f851bf34898a4626ef4174f7af118ea80ac599744f4a",
+    "metadata/src/main/java/org/teavm/classlib/java/lang/reflect/TAnnotatedTypeVariable.java": "afbf953b161ddacacf14c5090ea83ebacda95e1081b79efd5befce1efd1621d4",
+    "metadata/src/main/java/org/teavm/classlib/java/lang/reflect/TAnnotatedWildcardType.java": "27f98fab48a69d43b7de7cd4252ff207935afb23af8298ada572b0626cd4cb81",
+    "metadata/src/main/java/org/teavm/classlib/java/lang/reflect/TParameter.java": "8e8432397c9769b2d25872bb13e2f3dc925051bb49c10646dac414cf136505df",
+    "metadata/src/main/java/org/teavm/classlib/java/util/concurrent/TConcurrentHashMap$KeySetView.java": "e460aaea527836212a14c01ca67996ee7f5f32de3b68399f671430fccfc7d5fd",
+    "pom.xml": "6597eaeb9aaaccf1e2e317493559fc9ecdc347c1fbfe4ed187c2f70bc7725934",
+    "render/local-inputs.lock.json": "096e9377af55373bb0bab086e1ab1bdd119d0dca7f7c5da9d55ea4ee78ca9695",
+    "render/pom.xml": "aff0d0f90c03263fded09680772762f4c5b3e03470ba2747e94dae49630c1d32",
+    "render/src/main/java/com/guicedee/wasi/render/InventoryRenderer.java": "d7a800c092d49fe30db4220c7f8414b0918fb0fb5d0d49d5802fa3774a9a10d9",
+    "render/src/main/java/com/guicedee/wasi/render/JvmHttpTransport.java": "e5f32dfb3b16170847b43b20c10b906ed5017cc57a4ef49f5430e503394f1408",
+    "render/src/main/java/com/guicedee/wasi/render/JvmRenderingProbe.java": "a6853d078ae91134bde88c65594a1133fc9c0fd21454eb3c16372fd00dbc592e",
+    "render/src/main/java/com/guicedee/wasi/render/RenderBindings.java": "5684dcd6e453188c0bd8785d6b996790d9264c7924935a8b180bbe52a5e77a05",
+    "render/src/main/java/com/guicedee/wasi/render/RenderingApplication.java": "24c0e67766a1ec9b948bee6469e473750eea3e0283fa34ad98ff5bcd35e4498b",
+    "render/src/main/java/com/guicedee/wasi/render/RenderRuntime.java": "ba73a27b03211ca6b78fade139ab515032ee577b2adfdfedb05389f542da599f",
+    "render/src/main/java/com/guicedee/wasi/render/WasiRenderingProbe.java": "c0b1becbe41564797b665d8011c5593000298ae64d5854bdbb824ba98aee93f6",
+    "render/src/main/java/module-info.java": "6116912079285535b6012914079bf8bda29d41cde48f7c9eb0853ea5ed0eb097",
+    "runtime/wasi_fiber.c": "5a499172decb3570f0048bf36c1b96a4da4e95b2dcee9eaae313408e420bf5dc",
+    "runtime/wasi_http_probe.c": "47236feb16274c45a5db461a8961001ead5efd9c4d9831e1fe0ec323554cd399",
+    "runtime/wasi_http_probe.h": "129bffec04af89f72e4226fed0f1cdc3a6a111464e6d7c079660e10d5f47ba08",
+    "runtime/wasi_memory.h": "496373f15d2d6b0c61faf51fc20192db983ada3a55e37f0467c37f6e2ff2d44f",
+    "runtime/wasi_properties.c": "bc99237b7da902e40d2a22d3abf0dbfb862d975d4ebaedd6d1b5a04c266398ef",
+    "scripts/bootstrap_fixture.py": "1812db0a0b595745db1c43d1d34ae7406d6a884473beccaedd6478aa659da473",
+    "scripts/build_jackson_profile.py": "9882d85e85ce33730479ca9fd61a732f687602b121fb4d31bf9cbab9c6ace5c6",
+    "scripts/build_teavm_fix.py": "f011ef5b89a668a83e0ec51284a26534406925d18f6ef8b25105ce617b4abe0b",
+    "scripts/check_bootstrap_browser.py": "a2d7f2ec15d2cb8736352bd8384d1a28348cc31b621c57482d663496d59b4daf",
+    "scripts/http_tools.py": "fb49746faac63c9a302b0112077ec4461bf18f7fcd59eeee871751d5e09200b3",
+    "scripts/prepare_c.py": "f6300e3cb333390bba8aa6f1b8df44e842ec744c36259e7ae6aa072dc3d4bda7",
+    "scripts/prepare_render_inputs.py": "6bec307117b64151dab50f9626c3d3e06a42eb9742a71fe283cb6d81ac3a7088",
+    "scripts/render_fixture.py": "f33f313e97491a9377bd41080f820091e72a4f896ff4876079f68ad391dc4e2e",
+    "scripts/run_http_probe.py": "8e87158c73dd882cd04b9e2dee4ef11ca68039a9dcfeb000ebc133328fb8f6bd",
+    "scripts/run_probe.py": "9cc81eb2a6250f0963c7fc0edd71b5dd29483024d99b64c041f207b9a2277e9c",
+    "scripts/run_render_probe.py": "e5f2ed2f804eca5fc5d78c57d4be00307272c2cc08b6d279c84bfa82d493d3f1",
+    "scripts/typed_http_fixture.py": "e6ec8a1eabf29a7f83d8f91d05d4f09085b69efe2d4d755846ae81467bd9d8f5",
+    "scripts/verify_phi_storage.py": "b5cb26e924c2a89536e745257ba526b275b347a5faa57292ec7dec8364aa6524",
+    "scripts/wasi_sdk_tool.py": "5c3aa972ba863b4843b93f9016915e4e09fd1a74604debfe5fbce3935a785cc6",
+    "scripts/wasmtime_tool.py": "82438406d366ce2f78253a6ba1449ab3ac34ebf14e2e5519475aa1f307b463ac",
+    "src/main/java/com/guicedee/wasi/experiment/AnnotationMetadataProbe.java": "8cea12a15c6410545389d1a358727d329855a0938a90de8ce0beb2497848bd69",
+    "src/main/java/com/guicedee/wasi/experiment/BaselineProbe.java": "e081c77c488caeb647f8698429a5e6dbbb942bd6e38f09bd2c2ad806fa7e54dc",
+    "src/main/java/com/guicedee/wasi/experiment/ConcurrencyProbe.java": "0f9b75b1ac08293bb2940480bb1280d9defcdde32b7a950d3985061176662eb4",
+    "src/main/java/com/guicedee/wasi/experiment/CoroutineProbe.java": "730b9e01dc5951d714bd3ee50a539537ce090432fee5ecbc2dcf17da01fe2181",
+    "src/main/java/com/guicedee/wasi/experiment/DeepReflectionProbe.java": "8bb95d46e98b3bf353e27304e9b1be6bda453bbcded56c6b1aac5a2f59b3b7fc",
+    "src/main/java/com/guicedee/wasi/experiment/FiberFailureProbe.java": "6fe3d06c9796d0b093e720de587749455643ba5a1ffc581c51be3979b61cb122",
+    "src/main/java/com/guicedee/wasi/experiment/FutureProbe.java": "4b33236dbb300bb122b449c57a3e7184613e0f4812db5a95ed6dcd91ace1be7d",
+    "src/main/java/com/guicedee/wasi/experiment/GuiceMinimalProbe.java": "ac40f99bcd7e2e1f8a9d926d700fb62d1391e9ab30c8ada2bce535a5d14556be",
+    "src/main/java/com/guicedee/wasi/experiment/GuiceProbe.java": "b2bb3469e7c4777f0514fd69fd782b4f24f29d37323a3397c0b74c30d06c8bf8",
+    "src/main/java/com/guicedee/wasi/experiment/GuiceScopeProbe.java": "7e191b12801a9599dc30b9a2b0e28e615563fa2d33c889d09dde5a6b90a4d7cb",
+    "src/main/java/com/guicedee/wasi/experiment/HttpProbe.java": "46cde52a75015ca737a72c9828a508f2438a50dc6be9b53b9735a9cb9aa27603",
+    "src/main/java/com/guicedee/wasi/experiment/HttpTransport.java": "e572969b23420f3cae7b3628b6f2d8131ca0bd6033a6e7b3efa797d738bf5d07",
+    "src/main/java/com/guicedee/wasi/experiment/JacksonProbe.java": "e0c6bdcd979d5778da4021298405fe5bac0dec6fc25bcded5fa402e160bd814f",
+    "src/main/java/com/guicedee/wasi/experiment/KeySetProbe.java": "4911299b26423fe56599d7f8d1ba64ad253da9118596aed38297e3da62f8789f",
+    "src/main/java/com/guicedee/wasi/experiment/ManagedRequestScope.java": "885f76d3ebe56fe49abfc09d7537040f9a28add051f35c917927ad104ffc058b",
+    "src/main/java/com/guicedee/wasi/experiment/MetadataProbe.java": "b619e8b64a3f982795dfa5a0c4962eabd0d24ddc3fe879a645768b7f7d1c33f9",
+    "src/main/java/com/guicedee/wasi/experiment/MonitorProbe.java": "ef0252d9a93bc086aaab4ac2656352b5dd3d7b1fcb6ed5e2e0aa0b5f1a679958",
+    "src/main/java/com/guicedee/wasi/experiment/NumericProbe.java": "9e722dc885482fefebc1bb7ada34375d96d3f50dfde313a7a7ea3722804c17c9",
+    "src/main/java/com/guicedee/wasi/experiment/ParkingProbe.java": "fbfb5d456b98efb2bf9ea53b403763b89ad919c6ddc9adae0189f98d680cf37a",
+    "src/main/java/com/guicedee/wasi/experiment/PropertiesProbe.java": "1aa742dc09def819deed977d7b2dc659112e399db10926c15a0c9d93bb9e9816",
+    "src/main/java/com/guicedee/wasi/experiment/ReflectionProbe.java": "9b7a8c021bf3f06feae9051d33b1bd4f3255819764570835aa61df386229b6d5",
+    "src/main/java/com/guicedee/wasi/experiment/RuntimeProbe.java": "ac50531fa361043f60a231c718e66b3a0aed8037dc97a00048464485aca33c94",
+    "src/main/java/com/guicedee/wasi/experiment/TypedCompilerProbe.java": "f0122dafaf7922fe72b4e97f003edea2fe71a4400f8c5fdefce0c69d583af47f",
+    "src/main/java/com/guicedee/wasi/experiment/TypedHttpProbe.java": "c2cd13d2969c09a4067d24ca4ea2c656f03fb617af25b21ed1f15885b5276370",
+    "src/main/java/com/guicedee/wasi/experiment/WasiHttpTransport.java": "6df6931d2ecde90c759b041d9ea1b5052f0ef5ae93c0edc24552f112968ec9b5",
+    "src/main/java/com/guicedee/wasi/experiment/WasiRestClient.java": "f7c46da4eba399ca51f19b1535ebb33d215927d1f72c6c48479ceab16b2f8a05",
+    "src/main/java/com/guicedee/wasi/runtime/NativeHttp.java": "35b7cc398d9b75f13f8a54742ebccd4b60c261e185a4fa5d5367b75e729c0ab9",
+    "src/main/java/com/guicedee/wasi/runtime/NativeLog.java": "9d8171eeade9a8b91c8e3f3ffb548138affc13c8c0a918ad8a3a4ed572bdbaa7",
+    "src/main/java/module-info.java": "9a5dab8a7ebb9fe97a438206103d749d822bbe729a5350af899445f6a7fd47a2"
+  }
+}

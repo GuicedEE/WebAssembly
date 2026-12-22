@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "checks": {
+    "workDirectory": {
+      "exit_code": 3,
+      "explicit_abort": true
+    },
+    "isDirectory": {
+      "exit_code": 3,
+      "explicit_abort": true
+    },
+    "isFile": {
+      "exit_code": 3,
+      "explicit_abort": true
+    },
+    "createDirectory": {
+      "exit_code": 3,
+      "explicit_abort": true
+    }
+  }
+}

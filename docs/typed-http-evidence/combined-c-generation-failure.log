@@ -1,0 +1,845 @@
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\wasi_all.c:19:
+com/fasterxml/jackson/annotation/JacksonInject.java:134:58: warning: left operand of comma operator has no effect [-Wunused-value]
+  134 |         teavm_local_2 = TEAVM_WITH_CALL_SITE_ID(316640, (teavm_local_1, NULL));
+      |                                                          ^~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\wasi_all.c:19:
+com/fasterxml/jackson/annotation/JacksonInject.java:134:58: warning: left operand of comma operator has no effect [-Wunused-value]
+  134 |         teavm_local_3 = TEAVM_WITH_CALL_SITE_ID(316641, (teavm_local_1, NULL));
+      |                                                          ^~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\wasi_all.c:19:
+com/fasterxml/jackson/annotation/JacksonInject.java:134:58: warning: left operand of comma operator has no effect [-Wunused-value]
+  134 |         teavm_local_4 = TEAVM_WITH_CALL_SITE_ID(316644, (teavm_local_1, NULL));
+      |                                                          ^~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\wasi_all.c:27:
+com/fasterxml/jackson/annotation/JsonAutoDetect.java:209:53: warning: left operand of comma operator has no effect [-Wunused-value]
+  209 |     teavm_local_2 = TEAVM_WITH_CALL_SITE_ID(84841, (teavm_local_1, NULL));
+      |                                                     ^~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\wasi_all.c:27:
+com/fasterxml/jackson/annotation/JsonAutoDetect.java:210:53: warning: left operand of comma operator has no effect [-Wunused-value]
+  210 |     teavm_local_3 = TEAVM_WITH_CALL_SITE_ID(84842, (teavm_local_1, NULL));
+      |                                                     ^~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\wasi_all.c:27:
+com/fasterxml/jackson/annotation/JsonAutoDetect.java:210:53: warning: left operand of comma operator has no effect [-Wunused-value]
+  210 |     teavm_local_4 = TEAVM_WITH_CALL_SITE_ID(84843, (teavm_local_1, NULL));
+      |                                                     ^~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\wasi_all.c:27:
+com/fasterxml/jackson/annotation/JsonAutoDetect.java:210:53: warning: left operand of comma operator has no effect [-Wunused-value]
+  210 |     teavm_local_5 = TEAVM_WITH_CALL_SITE_ID(84844, (teavm_local_1, NULL));
+      |                                                     ^~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\wasi_all.c:27:
+com/fasterxml/jackson/annotation/JsonAutoDetect.java:211:53: warning: left operand of comma operator has no effect [-Wunused-value]
+  211 |     teavm_local_6 = TEAVM_WITH_CALL_SITE_ID(84845, (teavm_local_1, NULL));
+      |                                                     ^~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\wasi_all.c:27:
+com/fasterxml/jackson/annotation/JsonAutoDetect.java:211:53: warning: left operand of comma operator has no effect [-Wunused-value]
+  211 |     teavm_local_7 = TEAVM_WITH_CALL_SITE_ID(84846, (teavm_local_1, NULL));
+      |                                                     ^~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\wasi_all.c:37:
+com/fasterxml/jackson/annotation/JsonFormat.java:444:54: warning: left operand of comma operator has no effect [-Wunused-value]
+  444 |     teavm_local_2 = TEAVM_WITH_CALL_SITE_ID(249923, (teavm_local_1, NULL));
+      |                                                      ^~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\wasi_all.c:37:
+com/fasterxml/jackson/annotation/JsonFormat.java:444:54: warning: left operand of comma operator has no effect [-Wunused-value]
+  444 |     teavm_local_3 = TEAVM_WITH_CALL_SITE_ID(249924, (teavm_local_1, NULL));
+      |                                                      ^~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\wasi_all.c:39:
+com/fasterxml/jackson/annotation/JsonFormat.java:582:54: warning: left operand of comma operator has no effect [-Wunused-value]
+  582 |     teavm_local_2 = TEAVM_WITH_CALL_SITE_ID(403056, (teavm_local_1, NULL));
+      |                                                      ^~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\wasi_all.c:39:
+com/fasterxml/jackson/annotation/JsonFormat.java:582:54: warning: left operand of comma operator has no effect [-Wunused-value]
+  582 |     teavm_local_3 = TEAVM_WITH_CALL_SITE_ID(403057, (teavm_local_1, NULL));
+      |                                                      ^~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\wasi_all.c:39:
+com/fasterxml/jackson/annotation/JsonFormat.java:582:54: warning: left operand of comma operator has no effect [-Wunused-value]
+  582 |     teavm_local_4 = TEAVM_WITH_CALL_SITE_ID(403058, (teavm_local_1, NULL));
+      |                                                      ^~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\wasi_all.c:39:
+com/fasterxml/jackson/annotation/JsonFormat.java:582:54: warning: left operand of comma operator has no effect [-Wunused-value]
+  582 |     teavm_local_5 = TEAVM_WITH_CALL_SITE_ID(403059, (teavm_local_1, NULL));
+      |                                                      ^~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\wasi_all.c:39:
+com/fasterxml/jackson/annotation/JsonFormat.java:583:54: warning: left operand of comma operator has no effect [-Wunused-value]
+  583 |     teavm_local_7 = TEAVM_WITH_CALL_SITE_ID(403061, (teavm_local_1, NULL));
+      |                                                      ^~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\wasi_all.c:39:
+com/fasterxml/jackson/annotation/JsonFormat.java:583:54: warning: left operand of comma operator has no effect [-Wunused-value]
+  583 |     teavm_local_8 = TEAVM_WITH_CALL_SITE_ID(403064, (teavm_local_1, 0));
+      |                                                      ^~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\wasi_all.c:45:
+com/fasterxml/jackson/annotation/JsonIgnoreProperties.java:151:54: warning: left operand of comma operator has no effect [-Wunused-value]
+  151 |     teavm_local_8 = TEAVM_WITH_CALL_SITE_ID(384652, (teavm_local_1, NULL));
+      |                                                      ^~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\wasi_all.c:45:
+com/fasterxml/jackson/annotation/JsonIgnoreProperties.java:152:54: warning: left operand of comma operator has no effect [-Wunused-value]
+  152 |     teavm_local_5 = TEAVM_WITH_CALL_SITE_ID(384657, (teavm_local_1, 0));
+      |                                                      ^~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\wasi_all.c:45:
+com/fasterxml/jackson/annotation/JsonIgnoreProperties.java:152:54: warning: left operand of comma operator has no effect [-Wunused-value]
+  152 |     teavm_local_4 = TEAVM_WITH_CALL_SITE_ID(384658, (teavm_local_1, 0));
+      |                                                      ^~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\wasi_all.c:45:
+com/fasterxml/jackson/annotation/JsonIgnoreProperties.java:152:54: warning: left operand of comma operator has no effect [-Wunused-value]
+  152 |     teavm_local_3 = TEAVM_WITH_CALL_SITE_ID(384659, (teavm_local_1, 0));
+      |                                                      ^~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\wasi_all.c:49:
+com/fasterxml/jackson/annotation/JsonInclude.java:509:56: warning: left operand of comma operator has no effect [-Wunused-value]
+  509 |         teavm_local_3 = TEAVM_WITH_CALL_SITE_ID(3308, (teavm_local_1, NULL));
+      |                                                        ^~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\wasi_all.c:49:
+com/fasterxml/jackson/annotation/JsonInclude.java:510:56: warning: left operand of comma operator has no effect [-Wunused-value]
+  510 |         teavm_local_4 = TEAVM_WITH_CALL_SITE_ID(3309, (teavm_local_1, NULL));
+      |                                                        ^~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\wasi_all.c:49:
+com/fasterxml/jackson/annotation/JsonInclude.java:515:60: warning: left operand of comma operator has no effect [-Wunused-value]
+  515 |             teavm_local_5 = TEAVM_WITH_CALL_SITE_ID(3311, (teavm_local_1, NULL));
+      |                                                            ^~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\wasi_all.c:49:
+com/fasterxml/jackson/annotation/JsonInclude.java:519:60: warning: left operand of comma operator has no effect [-Wunused-value]
+  519 |             teavm_local_6 = TEAVM_WITH_CALL_SITE_ID(3312, (teavm_local_1, NULL));
+      |                                                            ^~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\wasi_all.c:51:
+com/fasterxml/jackson/annotation/JsonIncludeProperties.java:112:53: warning: left operand of comma operator has no effect [-Wunused-value]
+  112 |     teavm_local_3 = TEAVM_WITH_CALL_SITE_ID(46339, (teavm_local_1, NULL));
+      |                                                     ^~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\wasi_all.c:51:
+com/fasterxml/jackson/annotation/JsonIncludeProperties.java:112:57: warning: left operand of comma operator has no effect [-Wunused-value]
+  112 |         teavm_local_2 = TEAVM_WITH_CALL_SITE_ID(46341, (teavm_local_1, NULL));
+      |                                                         ^~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\wasi_all.c:64:
+com/fasterxml/jackson/annotation/JsonSetter.java:99:57: warning: left operand of comma operator has no effect [-Wunused-value]
+   99 |         teavm_local_2 = TEAVM_WITH_CALL_SITE_ID(98815, (teavm_local_1, NULL));
+      |                                                         ^~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\wasi_all.c:64:
+com/fasterxml/jackson/annotation/JsonSetter.java:99:57: warning: left operand of comma operator has no effect [-Wunused-value]
+   99 |         teavm_local_3 = TEAVM_WITH_CALL_SITE_ID(98816, (teavm_local_1, NULL));
+      |                                                         ^~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\wasi_all.c:70:
+com/fasterxml/jackson/annotation/JsonTypeInfo.java:500:58: warning: left operand of comma operator has no effect [-Wunused-value]
+  500 |         teavm_local_2 = TEAVM_WITH_CALL_SITE_ID(330854, (teavm_local_1, NULL));
+      |                                                          ^~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\wasi_all.c:70:
+com/fasterxml/jackson/annotation/JsonTypeInfo.java:500:58: warning: left operand of comma operator has no effect [-Wunused-value]
+  500 |         teavm_local_3 = TEAVM_WITH_CALL_SITE_ID(330855, (teavm_local_1, NULL));
+      |                                                          ^~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\wasi_all.c:70:
+com/fasterxml/jackson/annotation/JsonTypeInfo.java:501:58: warning: left operand of comma operator has no effect [-Wunused-value]
+  501 |         teavm_local_4 = TEAVM_WITH_CALL_SITE_ID(330856, (teavm_local_1, NULL));
+      |                                                          ^~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\wasi_all.c:70:
+com/fasterxml/jackson/annotation/JsonTypeInfo.java:501:58: warning: left operand of comma operator has no effect [-Wunused-value]
+  501 |         teavm_local_5 = TEAVM_WITH_CALL_SITE_ID(330857, (teavm_local_1, NULL));
+      |                                                          ^~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\wasi_all.c:70:
+com/fasterxml/jackson/annotation/JsonTypeInfo.java:501:58: warning: left operand of comma operator has no effect [-Wunused-value]
+  501 |         teavm_local_6 = TEAVM_WITH_CALL_SITE_ID(330858, (teavm_local_1, 0));
+      |                                                          ^~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\wasi_all.c:70:
+com/fasterxml/jackson/annotation/JsonTypeInfo.java:502:58: warning: left operand of comma operator has no effect [-Wunused-value]
+  502 |         teavm_local_7 = TEAVM_WITH_CALL_SITE_ID(330859, (teavm_local_1, NULL));
+      |                                                          ^~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\wasi_all.c:70:
+com/fasterxml/jackson/annotation/JsonTypeInfo.java:503:58: warning: left operand of comma operator has no effect [-Wunused-value]
+  503 |         teavm_local_8 = TEAVM_WITH_CALL_SITE_ID(330862, (teavm_local_1, NULL));
+      |                                                          ^~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\wasi_all.c:429:
+com/google/common/collect/Multisets.java:910:42: warning: left operand of comma operator has no effect [-Wunused-value]
+  910 |         TEAVM_WITH_CALL_SITE_ID(132978, (teavm_local_2, teavm_local_3, NULL));
+      |                                          ^~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\wasi_all.c:429:
+com/google/common/collect/Multisets.java:910:57: warning: left operand of comma operator has no effect [-Wunused-value]
+  910 |         TEAVM_WITH_CALL_SITE_ID(132978, (teavm_local_2, teavm_local_3, NULL));
+      |                                                         ^~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\wasi_all.c:571:
+com/google/inject/gee/BindingAnnotationProvider.java:21:56: warning: left operand of comma operator has no effect [-Wunused-value]
+   21 |         teavm_local_5 = TEAVM_WITH_CALL_SITE_ID(6910, (teavm_local_7, NULL));
+      |                                                        ^~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\wasi_all.c:572:
+com/google/inject/gee/InjectionPoint.java:547:54: warning: left operand of comma operator has no effect [-Wunused-value]
+  547 |     teavm_local_5 = TEAVM_WITH_CALL_SITE_ID(343290, (teavm_local_3, teavm_local_1, NULL));
+      |                                                      ^~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\wasi_all.c:572:
+com/google/inject/gee/InjectionPoint.java:547:69: warning: left operand of comma operator has no effect [-Wunused-value]
+  547 |     teavm_local_5 = TEAVM_WITH_CALL_SITE_ID(343290, (teavm_local_3, teavm_local_1, NULL));
+      |                                                                     ^~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\wasi_all.c:588:
+com/google/inject/gee/InjectorAnnotationsProvider.java:18:58: warning: left operand of comma operator has no effect [-Wunused-value]
+   18 |         teavm_local_8 = TEAVM_WITH_CALL_SITE_ID(304807, (teavm_local_7, teavm_local_1, 0));
+      |                                                          ^~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\wasi_all.c:588:
+com/google/inject/gee/InjectorAnnotationsProvider.java:18:73: warning: left operand of comma operator has no effect [-Wunused-value]
+   18 |         teavm_local_8 = TEAVM_WITH_CALL_SITE_ID(304807, (teavm_local_7, teavm_local_1, 0));
+      |                                                                         ^~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\wasi_all.c:590:
+com/google/inject/gee/ScopeAnnotationProvider.java:23:58: warning: left operand of comma operator has no effect [-Wunused-value]
+   23 |         teavm_local_5 = TEAVM_WITH_CALL_SITE_ID(331589, (teavm_local_7, NULL));
+      |                                                          ^~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\wasi_all.c:598:
+com/google/inject/internal/Annotations.java:423:57: warning: left operand of comma operator has no effect [-Wunused-value]
+  423 |         teavm_local_8 = TEAVM_WITH_CALL_SITE_ID(41152, (teavm_local_7, teavm_local_1, NULL));
+      |                                                         ^~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\wasi_all.c:598:
+com/google/inject/internal/Annotations.java:423:72: warning: left operand of comma operator has no effect [-Wunused-value]
+  423 |         teavm_local_8 = TEAVM_WITH_CALL_SITE_ID(41152, (teavm_local_7, teavm_local_1, NULL));
+      |                                                                        ^~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\wasi_all.c:691:
+com/google/inject/internal/InjectorImpl.java:789:54: warning: left operand of comma operator has no effect [-Wunused-value]
+  789 |     teavm_local_11 = TEAVM_WITH_CALL_SITE_ID(29189, (teavm_local_3, NULL));
+      |                                                      ^~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\wasi_all.c:691:
+com/google/inject/internal/InjectorImpl.java:836:53: warning: left operand of comma operator has no effect [-Wunused-value]
+  836 |     teavm_local_8 = TEAVM_WITH_CALL_SITE_ID(29270, (teavm_local_3, NULL));
+      |                                                     ^~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\wasi_all.c:708:
+com/google/inject/internal/InjectorShell.java:342:42: warning: left operand of comma operator has no effect [-Wunused-value]
+  342 |         TEAVM_WITH_CALL_SITE_ID(153180, (teavm_local_8, teavm_local_4, NULL));
+      |                                          ^~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\wasi_all.c:708:
+com/google/inject/internal/InjectorShell.java:342:57: warning: left operand of comma operator has no effect [-Wunused-value]
+  342 |         TEAVM_WITH_CALL_SITE_ID(153180, (teavm_local_8, teavm_local_4, NULL));
+      |                                                         ^~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\wasi_all.c:748:
+com/google/inject/internal/MembersInjectorImpl.java:130:46: warning: left operand of comma operator has no effect [-Wunused-value]
+  130 |             TEAVM_WITH_CALL_SITE_ID(126126, (teavm_local_9, teavm_local_1, NULL));
+      |                                              ^~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\wasi_all.c:748:
+com/google/inject/internal/MembersInjectorImpl.java:130:61: warning: left operand of comma operator has no effect [-Wunused-value]
+  130 |             TEAVM_WITH_CALL_SITE_ID(126126, (teavm_local_9, teavm_local_1, NULL));
+      |                                                             ^~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\wasi_all.c:750:
+com/google/inject/internal/MembersInjectorStore.java:111:46: warning: left operand of comma operator has no effect [-Wunused-value]
+  111 |             TEAVM_WITH_CALL_SITE_ID(273397, (teavm_local_10, teavm_local_1, teavm_local_6, NULL));
+      |                                              ^~~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\wasi_all.c:750:
+com/google/inject/internal/MembersInjectorStore.java:111:62: warning: left operand of comma operator has no effect [-Wunused-value]
+  111 |             TEAVM_WITH_CALL_SITE_ID(273397, (teavm_local_10, teavm_local_1, teavm_local_6, NULL));
+      |                                                              ^~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\wasi_all.c:750:
+com/google/inject/internal/MembersInjectorStore.java:111:77: warning: left operand of comma operator has no effect [-Wunused-value]
+  111 |             TEAVM_WITH_CALL_SITE_ID(273397, (teavm_local_10, teavm_local_1, teavm_local_6, NULL));
+      |                                                                             ^~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\wasi_all.c:793:
+com/google/inject/internal/ProviderMethod.java:199:123: warning: left operand of comma operator has no effect [-Wunused-value]
+  199 |         teavm_local_4 = TEAVM_WITH_CALL_SITE_ID(140555, (TEAVM_WITH_CALL_SITE_ID(140556, teavm_nullCheck(teavm_local_3)), teavm_this_, NULL));
+      |                                                                                                                           ^~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\wasi_all.c:800:
+com/google/inject/internal/ProvidesMethodScanner.java:127:50: warning: left operand of comma operator has no effect [-Wunused-value]
+  127 |             if (TEAVM_WITH_CALL_SITE_ID(152598, (teavm_local_19, 0))) {
+      |                                                  ^~~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\wasi_all.c:808:
+com/google/inject/internal/ProvisionListenerStackCallback.java:117:111: warning: left operand of comma operator has no effect [-Wunused-value]
+  117 |             TEAVM_WITH_CALL_SITE_ID(391559, (TEAVM_WITH_CALL_SITE_ID(391560, teavm_nullCheck(teavm_local_5)), teavm_this_, NULL));
+      |                                                                                                               ^~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\wasi_all.c:810:
+com/google/inject/internal/ProxyFactory.java:76:55: warning: left operand of comma operator has no effect [-Wunused-value]
+   76 |     teavm_local_28 = TEAVM_WITH_CALL_SITE_ID(107958, (teavm_local_20, NULL));
+      |                                                       ^~~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\wasi_all.c:810:
+com/google/inject/internal/ProxyFactory.java:110:59: warning: left operand of comma operator has no effect [-Wunused-value]
+  110 |         teavm_local_12 = TEAVM_WITH_CALL_SITE_ID(108048, (teavm_local_20, teavm_local_17, NULL));
+      |                                                           ^~~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\wasi_all.c:810:
+com/google/inject/internal/ProxyFactory.java:110:75: warning: left operand of comma operator has no effect [-Wunused-value]
+  110 |         teavm_local_12 = TEAVM_WITH_CALL_SITE_ID(108048, (teavm_local_20, teavm_local_17, NULL));
+      |                                                                           ^~~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\wasi_all.c:817:
+com/google/inject/internal/RealMapBinder.java:837:123: warning: left operand of comma operator has no effect [-Wunused-value]
+  837 |         teavm_local_4 = TEAVM_WITH_CALL_SITE_ID(331079, (TEAVM_WITH_CALL_SITE_ID(331080, teavm_nullCheck(teavm_local_3)), teavm_this_, NULL));
+      |                                                                                                                           ^~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\wasi_all.c:827:
+com/google/inject/internal/RealMultibinder.java:285:123: warning: left operand of comma operator has no effect [-Wunused-value]
+  285 |         teavm_local_4 = TEAVM_WITH_CALL_SITE_ID(264760, (TEAVM_WITH_CALL_SITE_ID(264761, teavm_nullCheck(teavm_local_3)), teavm_this_, NULL));
+      |                                                                                                                           ^~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\wasi_all.c:836:
+com/google/inject/internal/RealOptionalBinder.java:288:123: warning: left operand of comma operator has no effect [-Wunused-value]
+  288 |         teavm_local_4 = TEAVM_WITH_CALL_SITE_ID(304140, (TEAVM_WITH_CALL_SITE_ID(304141, teavm_nullCheck(teavm_local_3)), teavm_this_, NULL));
+      |                                                                                                                           ^~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\wasi_all.c:840:
+com/google/inject/internal/RealOptionalBinder.java:475:123: warning: left operand of comma operator has no effect [-Wunused-value]
+  475 |         teavm_local_4 = TEAVM_WITH_CALL_SITE_ID(146682, (TEAVM_WITH_CALL_SITE_ID(146683, teavm_nullCheck(teavm_local_3)), teavm_this_, NULL));
+      |                                                                                                                           ^~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\wasi_all.c:939:
+com/google/inject/spi/BindingSourceRestriction.java:74:54: warning: left operand of comma operator has no effect [-Wunused-value]
+   74 |     teavm_local_4 = TEAVM_WITH_CALL_SITE_ID(349939, (teavm_local_7, NULL));
+      |                                                      ^~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\wasi_all.c:939:
+com/google/inject/spi/BindingSourceRestriction.java:143:55: warning: left operand of comma operator has no effect [-Wunused-value]
+  143 |     teavm_local_16 = TEAVM_WITH_CALL_SITE_ID(350041, (teavm_local_14, NULL));
+      |                                                       ^~~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\wasi_all.c:939:
+com/google/inject/spi/BindingSourceRestriction.java:145:54: warning: left operand of comma operator has no effect [-Wunused-value]
+  145 |     teavm_local_3 = TEAVM_WITH_CALL_SITE_ID(350069, (teavm_local_14, NULL));
+      |                                                      ^~~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\wasi_all.c:939:
+com/google/inject/spi/BindingSourceRestriction.java:150:54: warning: left operand of comma operator has no effect [-Wunused-value]
+  150 |     teavm_local_3 = TEAVM_WITH_CALL_SITE_ID(350078, (teavm_local_14, NULL));
+      |                                                      ^~~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\wasi_all.c:939:
+com/google/inject/spi/BindingSourceRestriction.java:151:54: warning: left operand of comma operator has no effect [-Wunused-value]
+  151 |     teavm_local_3 = TEAVM_WITH_CALL_SITE_ID(350089, (teavm_local_14, NULL));
+      |                                                      ^~~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\wasi_all.c:1007:
+com/guicedee/wasi/experiment/JacksonProbe.java:47:5: error: assigning to 'void *' from incompatible type 'double'
+   47 |     TEAVM_GC_ROOT(INT32_C(0), teavm_local_20);
+      |     ^                         ~~~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\classes/java/lang\../../..\stack.h:90:65: note: expanded from macro 'TEAVM_GC_ROOT'
+   90 | #define TEAVM_GC_ROOT(index, ptr) teavm_shadowStack.data[index] = ptr
+      |                                                                 ^ ~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\wasi_all.c:1007:
+com/guicedee/wasi/experiment/JacksonProbe.java:47:5: error: assigning to 'void *' from incompatible type 'double'
+   47 |     TEAVM_GC_ROOT(INT32_C(5), teavm_local_20);
+      |     ^                         ~~~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\classes/java/lang\../../..\stack.h:90:65: note: expanded from macro 'TEAVM_GC_ROOT'
+   90 | #define TEAVM_GC_ROOT(index, ptr) teavm_shadowStack.data[index] = ptr
+      |                                                                 ^ ~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\wasi_all.c:1007:
+com/guicedee/wasi/experiment/JacksonProbe.java:48:9: error: assigning to 'void *' from incompatible type 'double'
+   48 |         TEAVM_GC_ROOT(INT32_C(7), teavm_local_20);
+      |         ^                         ~~~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\classes/java/lang\../../..\stack.h:90:65: note: expanded from macro 'TEAVM_GC_ROOT'
+   90 | #define TEAVM_GC_ROOT(index, ptr) teavm_shadowStack.data[index] = ptr
+      |                                                                 ^ ~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\wasi_all.c:1007:
+com/guicedee/wasi/experiment/JacksonProbe.java:47:9: error: assigning to 'void *' from incompatible type 'double'
+   47 |         TEAVM_GC_ROOT(INT32_C(0), teavm_local_20);
+      |         ^                         ~~~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\classes/java/lang\../../..\stack.h:90:65: note: expanded from macro 'TEAVM_GC_ROOT'
+   90 | #define TEAVM_GC_ROOT(index, ptr) teavm_shadowStack.data[index] = ptr
+      |                                                                 ^ ~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\wasi_all.c:1012:
+classes/com/guicedee/wasi/experiment/TypedHttpProbe@dApplication.c:5527:44: error: no member named 'genericType' in 'struct (unnamed at classes/com/guicedee/wasi/experiment/TypedHttpProbe@dApplication.c:5518:88)'
+ 5518 |                                         { .annotations = (TeaVM_AnnotationInfoList*) &(struct { int32_t count; TeaVM_AnnotationInfo data[1]; }) {
+      |                                                                                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+ 5519 |                                             .count = 1,
+      |                                             ~~~~~~~~~~~
+ 5520 |                                             .data = {
+      |                                             ~~~~~~~~~
+ 5521 |                                                 {
+      |                                                 ~
+ 5522 |                                                     .constructor = &meth_cgin_Named___impl_create,
+      |                                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+ 5523 |                                                     .data = &(cls_cgin_Named___nativeData) {
+      |                                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+ 5524 |                                                         .fld_value = (TeaVM_Object**) TEAVM_GET_STRING_ADDRESS(17611)}
+      |                                                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+ 5525 |                                                 }
+      |                                                 ~
+ 5526 |                                             }
+      |                                             ~
+ 5527 |                                         } .genericType = &(TeaVM_GenericTypeInfo) { .kind = 0, .parameterized = {
+      |                                         ~  ^
+classes/com/guicedee/wasi/experiment/TypedHttpProbe@dApplication.c:5527:56: error: expression is not assignable
+ 5518 |                                         { .annotations = (TeaVM_AnnotationInfoList*) &(struct { int32_t count; TeaVM_AnnotationInfo data[1]; }) {
+      |                                                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+ 5519 |                                             .count = 1,
+      |                                             ~~~~~~~~~~~
+ 5520 |                                             .data = {
+      |                                             ~~~~~~~~~
+ 5521 |                                                 {
+      |                                                 ~
+ 5522 |                                                     .constructor = &meth_cgin_Named___impl_create,
+      |                                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+ 5523 |                                                     .data = &(cls_cgin_Named___nativeData) {
+      |                                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+ 5524 |                                                         .fld_value = (TeaVM_Object**) TEAVM_GET_STRING_ADDRESS(17611)}
+      |                                                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+ 5525 |                                                 }
+      |                                                 ~
+ 5526 |                                             }
+      |                                             ~
+ 5527 |                                         } .genericType = &(TeaVM_GenericTypeInfo) { .kind = 0, .parameterized = {
+      |                                         ~~~~~~~~~~~~~~ ^
+classes/com/guicedee/wasi/experiment/TypedHttpProbe@dApplication.c:5546:44: error: no member named 'genericType' in 'struct (unnamed at classes/com/guicedee/wasi/experiment/TypedHttpProbe@dApplication.c:5537:88)'
+ 5537 |                                         { .annotations = (TeaVM_AnnotationInfoList*) &(struct { int32_t count; TeaVM_AnnotationInfo data[1]; }) {
+      |                                                                                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+ 5538 |                                             .count = 1,
+      |                                             ~~~~~~~~~~~
+ 5539 |                                             .data = {
+      |                                             ~~~~~~~~~
+ 5540 |                                                 {
+      |                                                 ~
+ 5541 |                                                     .constructor = &meth_cgin_Named___impl_create,
+      |                                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+ 5542 |                                                     .data = &(cls_cgin_Named___nativeData) {
+      |                                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+ 5543 |                                                         .fld_value = (TeaVM_Object**) TEAVM_GET_STRING_ADDRESS(17612)}
+      |                                                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+ 5544 |                                                 }
+      |                                                 ~
+ 5545 |                                             }
+      |                                             ~
+ 5546 |                                         } .genericType = &(TeaVM_GenericTypeInfo) { .kind = 0, .parameterized = {
+      |                                         ~  ^
+classes/com/guicedee/wasi/experiment/TypedHttpProbe@dApplication.c:5546:56: error: expression is not assignable
+ 5537 |                                         { .annotations = (TeaVM_AnnotationInfoList*) &(struct { int32_t count; TeaVM_AnnotationInfo data[1]; }) {
+      |                                                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+ 5538 |                                             .count = 1,
+      |                                             ~~~~~~~~~~~
+ 5539 |                                             .data = {
+      |                                             ~~~~~~~~~
+ 5540 |                                                 {
+      |                                                 ~
+ 5541 |                                                     .constructor = &meth_cgin_Named___impl_create,
+      |                                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+ 5542 |                                                     .data = &(cls_cgin_Named___nativeData) {
+      |                                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+ 5543 |                                                         .fld_value = (TeaVM_Object**) TEAVM_GET_STRING_ADDRESS(17612)}
+      |                                                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+ 5544 |                                                 }
+      |                                                 ~
+ 5545 |                                             }
+      |                                             ~
+ 5546 |                                         } .genericType = &(TeaVM_GenericTypeInfo) { .kind = 0, .parameterized = {
+      |                                         ~~~~~~~~~~~~~~ ^
+classes/com/guicedee/wasi/experiment/TypedHttpProbe@dApplication.c:5565:44: error: no member named 'genericType' in 'struct (unnamed at classes/com/guicedee/wasi/experiment/TypedHttpProbe@dApplication.c:5556:88)'
+ 5556 |                                         { .annotations = (TeaVM_AnnotationInfoList*) &(struct { int32_t count; TeaVM_AnnotationInfo data[1]; }) {
+      |                                                                                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+ 5557 |                                             .count = 1,
+      |                                             ~~~~~~~~~~~
+ 5558 |                                             .data = {
+      |                                             ~~~~~~~~~
+ 5559 |                                                 {
+      |                                                 ~
+ 5560 |                                                     .constructor = &meth_cgin_Named___impl_create,
+      |                                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+ 5561 |                                                     .data = &(cls_cgin_Named___nativeData) {
+      |                                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+ 5562 |                                                         .fld_value = (TeaVM_Object**) TEAVM_GET_STRING_ADDRESS(17613)}
+      |                                                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+ 5563 |                                                 }
+      |                                                 ~
+ 5564 |                                             }
+      |                                             ~
+ 5565 |                                         } .genericType = &(TeaVM_GenericTypeInfo) { .kind = 0, .parameterized = {
+      |                                         ~  ^
+classes/com/guicedee/wasi/experiment/TypedHttpProbe@dApplication.c:5565:56: error: expression is not assignable
+ 5556 |                                         { .annotations = (TeaVM_AnnotationInfoList*) &(struct { int32_t count; TeaVM_AnnotationInfo data[1]; }) {
+      |                                                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+ 5557 |                                             .count = 1,
+      |                                             ~~~~~~~~~~~
+ 5558 |                                             .data = {
+      |                                             ~~~~~~~~~
+ 5559 |                                                 {
+      |                                                 ~
+ 5560 |                                                     .constructor = &meth_cgin_Named___impl_create,
+      |                                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+ 5561 |                                                     .data = &(cls_cgin_Named___nativeData) {
+      |                                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+ 5562 |                                                         .fld_value = (TeaVM_Object**) TEAVM_GET_STRING_ADDRESS(17613)}
+      |                                                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+ 5563 |                                                 }
+      |                                                 ~
+ 5564 |                                             }
+      |                                             ~
+ 5565 |                                         } .genericType = &(TeaVM_GenericTypeInfo) { .kind = 0, .parameterized = {
+      |                                         ~~~~~~~~~~~~~~ ^
+classes/com/guicedee/wasi/experiment/TypedHttpProbe@dApplication.c:5591:44: error: no member named 'genericType' in 'struct (unnamed at classes/com/guicedee/wasi/experiment/TypedHttpProbe@dApplication.c:5582:88)'
+ 5582 |                                         { .annotations = (TeaVM_AnnotationInfoList*) &(struct { int32_t count; TeaVM_AnnotationInfo data[1]; }) {
+      |                                                                                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+ 5583 |                                             .count = 1,
+      |                                             ~~~~~~~~~~~
+ 5584 |                                             .data = {
+      |                                             ~~~~~~~~~
+ 5585 |                                                 {
+      |                                                 ~
+ 5586 |                                                     .constructor = &meth_cgin_Named___impl_create,
+      |                                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+ 5587 |                                                     .data = &(cls_cgin_Named___nativeData) {
+      |                                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+ 5588 |                                                         .fld_value = (TeaVM_Object**) TEAVM_GET_STRING_ADDRESS(17611)}
+      |                                                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+ 5589 |                                                 }
+      |                                                 ~
+ 5590 |                                             }
+      |                                             ~
+ 5591 |                                         } .genericType = &(TeaVM_GenericTypeInfo) { .kind = 0, .parameterized = {
+      |                                         ~  ^
+classes/com/guicedee/wasi/experiment/TypedHttpProbe@dApplication.c:5591:56: error: expression is not assignable
+ 5582 |                                         { .annotations = (TeaVM_AnnotationInfoList*) &(struct { int32_t count; TeaVM_AnnotationInfo data[1]; }) {
+      |                                                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+ 5583 |                                             .count = 1,
+      |                                             ~~~~~~~~~~~
+ 5584 |                                             .data = {
+      |                                             ~~~~~~~~~
+ 5585 |                                                 {
+      |                                                 ~
+ 5586 |                                                     .constructor = &meth_cgin_Named___impl_create,
+      |                                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+ 5587 |                                                     .data = &(cls_cgin_Named___nativeData) {
+      |                                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+ 5588 |                                                         .fld_value = (TeaVM_Object**) TEAVM_GET_STRING_ADDRESS(17611)}
+      |                                                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+ 5589 |                                                 }
+      |                                                 ~
+ 5590 |                                             }
+      |                                             ~
+ 5591 |                                         } .genericType = &(TeaVM_GenericTypeInfo) { .kind = 0, .parameterized = {
+      |                                         ~~~~~~~~~~~~~~ ^
+classes/com/guicedee/wasi/experiment/TypedHttpProbe@dApplication.c:5516:37: error: initializer element is not a compile-time constant
+ 5516 |                                     .count = 5,
+      |                                     ^
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\wasi_all.c:17060:
+org/teavm/classlib/java/net/TURL.java:287:119: warning: left operand of comma operator has no effect [-Wunused-value]
+  287 |     teavm_local_2 = TEAVM_WITH_CALL_SITE_ID(277470, (TEAVM_WITH_CALL_SITE_ID(277471, teavm_nullCheck(teavm_local_2)), teavm_local_4, NULL));
+      |                                                                                                                       ^~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\wasi_all.c:17219:
+org/teavm/classlib/java/util/TFormatter.java:362:103: warning: left operand of comma operator has no effect [-Wunused-value]
+  362 |     TEAVM_WITH_CALL_SITE_ID(367330, (TEAVM_WITH_CALL_SITE_ID(367331, teavm_nullCheck(teavm_local_7)), teavm_local_3, teavm_local_8, teavm_local_6, teavm_local_9, NULL));
+      |                                                                                                       ^~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\wasi_all.c:17219:
+org/teavm/classlib/java/util/TFormatter.java:362:118: warning: left operand of comma operator has no effect [-Wunused-value]
+  362 |     TEAVM_WITH_CALL_SITE_ID(367330, (TEAVM_WITH_CALL_SITE_ID(367331, teavm_nullCheck(teavm_local_7)), teavm_local_3, teavm_local_8, teavm_local_6, teavm_local_9, NULL));
+      |                                                                                                                      ^~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\wasi_all.c:17219:
+org/teavm/classlib/java/util/TFormatter.java:362:133: warning: left operand of comma operator has no effect [-Wunused-value]
+  362 |     TEAVM_WITH_CALL_SITE_ID(367330, (TEAVM_WITH_CALL_SITE_ID(367331, teavm_nullCheck(teavm_local_7)), teavm_local_3, teavm_local_8, teavm_local_6, teavm_local_9, NULL));
+      |                                                                                                                                     ^~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\wasi_all.c:17219:
+org/teavm/classlib/java/util/TFormatter.java:362:148: warning: left operand of comma operator has no effect [-Wunused-value]
+  362 |     TEAVM_WITH_CALL_SITE_ID(367330, (TEAVM_WITH_CALL_SITE_ID(367331, teavm_nullCheck(teavm_local_7)), teavm_local_3, teavm_local_8, teavm_local_6, teavm_local_9, NULL));
+      |                                                                                                                                                    ^~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\wasi_all.c:17751:
+tools/jackson/core/JsonGenerator.java:650:19: error: assigning to 'double' from incompatible type 'TeaVM_Array *' (aka 'struct TeaVM_Array *')
+  650 |     teavm_local_9 = teavm_local_1;
+      |                   ^ ~~~~~~~~~~~~~
+tools/jackson/core/JsonGenerator.java:650:22: error: operand of type 'double' cannot be cast to a pointer type
+  650 |     teavm_local_11 = TEAVM_ARRAY_LENGTH(teavm_local_9);
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\core.h:175:52: note: expanded from macro 'TEAVM_ARRAY_LENGTH'
+  175 | #define TEAVM_ARRAY_LENGTH(array) (((TeaVM_Array*) (array))->size)
+      |                                                    ^~~~~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\wasi_all.c:17751:
+tools/jackson/core/JsonGenerator.java:650:19: error: assigning to 'void *' from incompatible type 'double'
+  650 |     teavm_local_8 = teavm_local_9;
+      |                   ^ ~~~~~~~~~~~~~
+tools/jackson/core/JsonGenerator.java:653:9: error: assigning to 'void *' from incompatible type 'double'
+  653 |         TEAVM_GC_ROOT(INT32_C(1), teavm_local_9);
+      |         ^                         ~~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\classes/java/lang\../../..\stack.h:90:65: note: expanded from macro 'TEAVM_GC_ROOT'
+   90 | #define TEAVM_GC_ROOT(index, ptr) teavm_shadowStack.data[index] = ptr
+      |                                                                 ^ ~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\wasi_all.c:17776:
+tools/jackson/core/base/DecorableTSFactory.java:195:121: warning: left operand of comma operator has no effect [-Wunused-value]
+  195 |         teavm_local_4 = TEAVM_WITH_CALL_SITE_ID(92668, (TEAVM_WITH_CALL_SITE_ID(92669, teavm_nullCheck(teavm_local_3)), teavm_local_1, teavm_local_2, NULL));
+      |                                                                                                                         ^~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\wasi_all.c:17776:
+tools/jackson/core/base/DecorableTSFactory.java:195:136: warning: left operand of comma operator has no effect [-Wunused-value]
+  195 |         teavm_local_4 = TEAVM_WITH_CALL_SITE_ID(92668, (TEAVM_WITH_CALL_SITE_ID(92669, teavm_nullCheck(teavm_local_3)), teavm_local_1, teavm_local_2, NULL));
+      |                                                                                                                                        ^~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\wasi_all.c:17776:
+tools/jackson/core/base/DecorableTSFactory.java:223:121: warning: left operand of comma operator has no effect [-Wunused-value]
+  223 |         teavm_local_4 = TEAVM_WITH_CALL_SITE_ID(92670, (TEAVM_WITH_CALL_SITE_ID(92671, teavm_nullCheck(teavm_local_3)), teavm_local_1, teavm_local_2, NULL));
+      |                                                                                                                         ^~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\wasi_all.c:17776:
+tools/jackson/core/base/DecorableTSFactory.java:223:136: warning: left operand of comma operator has no effect [-Wunused-value]
+  223 |         teavm_local_4 = TEAVM_WITH_CALL_SITE_ID(92670, (TEAVM_WITH_CALL_SITE_ID(92671, teavm_nullCheck(teavm_local_3)), teavm_local_1, teavm_local_2, NULL));
+      |                                                                                                                                        ^~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\wasi_all.c:17776:
+tools/jackson/core/base/DecorableTSFactory.java:234:121: warning: left operand of comma operator has no effect [-Wunused-value]
+  234 |         teavm_local_4 = TEAVM_WITH_CALL_SITE_ID(92672, (TEAVM_WITH_CALL_SITE_ID(92673, teavm_nullCheck(teavm_local_3)), teavm_local_1, teavm_local_2, NULL));
+      |                                                                                                                         ^~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\wasi_all.c:17776:
+tools/jackson/core/base/DecorableTSFactory.java:234:136: warning: left operand of comma operator has no effect [-Wunused-value]
+  234 |         teavm_local_4 = TEAVM_WITH_CALL_SITE_ID(92672, (TEAVM_WITH_CALL_SITE_ID(92673, teavm_nullCheck(teavm_local_3)), teavm_local_1, teavm_local_2, NULL));
+      |                                                                                                                                        ^~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\wasi_all.c:17776:
+tools/jackson/core/base/DecorableTSFactory.java:245:57: warning: left operand of comma operator has no effect [-Wunused-value]
+  245 |         teavm_local_1 = TEAVM_WITH_CALL_SITE_ID(92689, (teavm_local_6, teavm_this_, teavm_local_1, NULL));
+      |                                                         ^~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\wasi_all.c:17776:
+tools/jackson/core/base/DecorableTSFactory.java:245:72: warning: left operand of comma operator has no effect [-Wunused-value]
+  245 |         teavm_local_1 = TEAVM_WITH_CALL_SITE_ID(92689, (teavm_local_6, teavm_this_, teavm_local_1, NULL));
+      |                                                                        ^~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\wasi_all.c:17776:
+tools/jackson/core/base/DecorableTSFactory.java:245:85: warning: left operand of comma operator has no effect [-Wunused-value]
+  245 |         teavm_local_1 = TEAVM_WITH_CALL_SITE_ID(92689, (teavm_local_6, teavm_this_, teavm_local_1, NULL));
+      |                                                                                     ^~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\wasi_all.c:17780:
+tools/jackson/core/base/TextualTSFactory.java:174:120: warning: left operand of comma operator has no effect [-Wunused-value]
+  174 |         teavm_local_6 = TEAVM_WITH_CALL_SITE_ID(3149, (TEAVM_WITH_CALL_SITE_ID(3150, teavm_nullCheck(teavm_local_11)), teavm_local_7, teavm_local_8, teavm_local_3, teavm_local_4, NULL));
+      |                                                                                                                        ^~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\wasi_all.c:17780:
+tools/jackson/core/base/TextualTSFactory.java:174:135: warning: left operand of comma operator has no effect [-Wunused-value]
+  174 |         teavm_local_6 = TEAVM_WITH_CALL_SITE_ID(3149, (TEAVM_WITH_CALL_SITE_ID(3150, teavm_nullCheck(teavm_local_11)), teavm_local_7, teavm_local_8, teavm_local_3, teavm_local_4, NULL));
+      |                                                                                                                                       ^~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\wasi_all.c:17780:
+tools/jackson/core/base/TextualTSFactory.java:174:150: warning: left operand of comma operator has no effect [-Wunused-value]
+  174 |         teavm_local_6 = TEAVM_WITH_CALL_SITE_ID(3149, (TEAVM_WITH_CALL_SITE_ID(3150, teavm_nullCheck(teavm_local_11)), teavm_local_7, teavm_local_8, teavm_local_3, teavm_local_4, NULL));
+      |                                                                                                                                                      ^~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\wasi_all.c:17780:
+tools/jackson/core/base/TextualTSFactory.java:174:165: warning: left operand of comma operator has no effect [-Wunused-value]
+  174 |         teavm_local_6 = TEAVM_WITH_CALL_SITE_ID(3149, (TEAVM_WITH_CALL_SITE_ID(3150, teavm_nullCheck(teavm_local_11)), teavm_local_7, teavm_local_8, teavm_local_3, teavm_local_4, NULL));
+      |                                                                                                                                                                     ^~~~~~~~~~~~~
+C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\classes/java/lang\../../..\stack.h:95:66: note: expanded from macro 'TEAVM_WITH_CALL_SITE_ID'
+   95 | #define TEAVM_WITH_CALL_SITE_ID(id, expr) (TEAVM_CALL_SITE(id), (expr))
+      |                                                                  ^~~~
+In file included from C:\Java\guicedee-wasi-experiment\target\c\c-typed-http\wasi_all.c:17839:
+tools/jackson/core/json/JsonParserBase.java:807:82: error: invalid operands to binary expression ('TeaVM_Array *' (aka 'struct TeaVM_Array *') and 'int')
+  807 |         TEAVM_ARRAY_AT(teavm_local_5, int32_t, teavm_local_12) = (teavm_local_10 << ((INT32_C(4) - teavm_local_3) << INT32_C(3)));
+      |                                                                   ~~~~~~~~~~~~~~ ^  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+tools/jackson/core/json/JsonParserBase.java:846:38: error: invalid operands to binary expression ('void *' and 'int')
+  846 |     teavm_local_19 = (teavm_local_21 >> ((INT32_C(3) - teavm_local_19) << INT32_C(3)));
+      |                       ~~~~~~~~~~~~~~ ^  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+fatal error: too many errors emitted, stopping now [-ferror-limit=]
+88 warnings and 20 errors generated.

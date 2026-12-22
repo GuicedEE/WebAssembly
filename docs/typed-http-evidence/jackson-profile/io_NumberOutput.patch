@@ -1,0 +1,64 @@
+--- upstream/tools/jackson/core/io/NumberOutput.java
++++ wasi/tools/jackson/core/io/NumberOutput.java
+@@ -329,7 +329,7 @@
+      * @return double as a string
+      */
+     public static String toString(final double v, final boolean useFastWriter) {
+-        return useFastWriter ? XJBWriter.toString(v) : Double.toString(v);
++        return Double.toString(v);
+     }
+ 
+     /**
+@@ -346,7 +346,7 @@
+      * @return float as a string
+      */
+     public static String toString(final float v, final boolean useFastWriter) {
+-        return useFastWriter ? XJBWriter.toString(v) : Float.toString(v);
++        return Float.toString(v);
+     }
+ 
+     /**
+@@ -369,7 +369,9 @@
+      * @since 3.2.2
+      */
+     public static int outputFloat(float v, byte[] b, int off) {
+-        return XJBWriter.writeFloat(v, b, off);
++        String text = Float.toString(v);
++        for (int i = 0; i < text.length(); i++) b[off + i] = (byte) text.charAt(i);
++        return off + text.length();
+     }
+ 
+     /**
+@@ -393,7 +395,9 @@
+      * @since 3.3
+      */
+     public static int outputFloat(float v, char[] b, int off) {
+-        return XJBWriter.writeFloat(v, b, off);
++        String text = Float.toString(v);
++        for (int i = 0; i < text.length(); i++) b[off + i] = text.charAt(i);
++        return off + text.length();
+     }
+ 
+     /**
+@@ -416,7 +420,9 @@
+      * @since 3.2.2
+      */
+     public static int outputDouble(double v, byte[] b, int off) {
+-        return XJBWriter.writeDouble(v, b, off);
++        String text = Double.toString(v);
++        for (int i = 0; i < text.length(); i++) b[off + i] = (byte) text.charAt(i);
++        return off + text.length();
+     }
+ 
+     /**
+@@ -441,7 +447,9 @@
+      * @since 3.3
+      */
+     public static int outputDouble(double v, char[] b, int off) {
+-        return XJBWriter.writeDouble(v, b, off);
++        String text = Double.toString(v);
++        for (int i = 0; i < text.length(); i++) b[off + i] = text.charAt(i);
++        return off + text.length();
+     }
+ 
+     /*

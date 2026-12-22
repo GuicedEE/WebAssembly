@@ -1,0 +1,87 @@
+--- org/teavm/model/util/PhiUpdater.java
++++ org/teavm/model/util/PhiUpdater.java
+@@ -15,12 +15,12 @@
+  */
+ package org.teavm.model.util;
+ 
+-import com.carrotsearch.hppc.IntArrayDeque;
+-import com.carrotsearch.hppc.IntDeque;
+-import com.carrotsearch.hppc.IntHashSet;
+-import com.carrotsearch.hppc.IntObjectHashMap;
+-import com.carrotsearch.hppc.IntObjectMap;
+-import com.carrotsearch.hppc.IntSet;
++import org.teavm.hppc.IntArrayDeque;
++import org.teavm.hppc.IntDeque;
++import org.teavm.hppc.IntHashSet;
++import org.teavm.hppc.IntObjectHashMap;
++import org.teavm.hppc.IntObjectMap;
++import org.teavm.hppc.IntSet;
+ import java.util.ArrayDeque;
+ import java.util.ArrayList;
+ import java.util.BitSet;
+@@ -90,8 +90,8 @@
+     private int[] variableDefinitionCount;
+     private List<List<Variable>> definedVersions = new ArrayList<>();
+     private BasicBlock currentBlock;
+-    private Phi[][] phiMap;
+-    private int[][] phiIndexMap;
++    private IntObjectMap<Phi>[] phiMap;
++    private IntegerArray[] phiIndexMap;
+     private List<List<Phi>> synthesizedPhisByBlock = new ArrayList<>();
+     private IntObjectMap<Phi> phisByReceiver = new IntObjectHashMap<>();
+     private BitSet usedPhis = new BitSet();
+@@ -157,12 +157,9 @@
+         }
+         definedVersions.addAll(Collections.nCopies(program.variableCount(), null));
+ 
+-        phiMap = new Phi[program.basicBlockCount()][];
+-        phiIndexMap = new int[program.basicBlockCount()][];
+-        for (int i = 0; i < phiMap.length; ++i) {
+-            phiMap[i] = new Phi[program.variableCount()];
+-            phiIndexMap[i] = new int[program.variableCount()];
+-        }
++        // Allocate entries only where phis are synthesized, not blocks * variables.
++        phiMap = new IntObjectMap[program.basicBlockCount()];
++        phiIndexMap = new IntegerArray[program.basicBlockCount()];
+         domFrontiers = GraphUtils.findDominanceFrontiers(cfg, domTree);
+ 
+         synthesizedPhisByBlock.clear();
+@@ -409,14 +406,14 @@
+     }
+ 
+     private void renameOutgoingPhis(int successor, boolean allVersions) {
+-        int[] phiIndexes = phiIndexMap[successor];
++        IntegerArray phiIndexes = phiIndexMap[successor];
+         List<Phi> phis = synthesizedPhisByBlock.get(successor);
+ 
+         for (int j = 0; j < phis.size(); ++j) {
+             Phi phi = phis.get(j);
+-            Variable var = variableMap[phiIndexes[j]];
++            Variable var = variableMap[phiIndexes.get(j)];
+             if (var != null) {
+-                List<Variable> versions = definedVersions.get(phiIndexes[j]);
++                List<Variable> versions = definedVersions.get(phiIndexes.get(j));
+                 if (versions != null && allVersions) {
+                     for (Variable version : versions) {
+                         Incoming incoming = new Incoming();
+@@ -528,13 +525,17 @@
+             }
+         }
+ 
+-        Phi phi = phiMap[frontier][var.getIndex()];
++        if (phiMap[frontier] == null) {
++            phiMap[frontier] = new IntObjectHashMap<>();
++            phiIndexMap[frontier] = new IntegerArray(4);
++        }
++        Phi phi = phiMap[frontier].get(var.getIndex());
+         if (phi == null) {
+             phi = new Phi();
+             phi.setReceiver(var);
+-            phiIndexMap[frontier][synthesizedPhisByBlock.get(frontier).size()] = var.getIndex();
++            phiIndexMap[frontier].add(var.getIndex());
+             synthesizedPhisByBlock.get(frontier).add(phi);
+-            phiMap[frontier][var.getIndex()] = phi;
++            phiMap[frontier].put(var.getIndex(), phi);
+             worklist.push(frontierBlock);
+         }
+     }

@@ -1,0 +1,35 @@
+[WARNING] Detected deprecated option use in CLI
+[WARNING] The option -gs,--global-settings is deprecated and will be removed in a future version since Maven 4.0.0
+[INFO] Scanning for projects...
+[WARNING] The top project (C:\Java\guicedee-wasi-experiment\angular-render\pom.xml) cannot be found in the reactor from root project (C:\Java\guicedee-wasi-experiment\pom.xml). Make sure the root directory is correct (a missing '.mvn' directory in the root project is the most common cause) and the project is correctly included in the reactor (missing activated profiles, command line options, etc.). For this build, the top project will be used as the root project.
+[INFO] Loaded 24506 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[INFO] 
+[INFO] -------< com.guicedee.experimental:jwebmp-angular-render-probe >--------
+[INFO] Building JWebMP Angular WASI rendering comparison 0.1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] Loaded 24506 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[INFO] 
+[INFO] --- enforcer:3.6.3:enforce (baseline) @ jwebmp-angular-render-probe ---
+[INFO] Rule 0: org.apache.maven.enforcer.rules.version.RequireMavenVersion passed
+[INFO] Rule 1: org.apache.maven.enforcer.rules.version.RequireJavaVersion passed
+[INFO] 
+[INFO] --- resources:3.5.0:resources (default-resources) @ jwebmp-angular-render-probe ---
+[INFO] skip non existing resourceDirectory C:\Java\guicedee-wasi-experiment\angular-render\src\main\resources
+[INFO] 
+[INFO] --- compiler:3.14.1:compile (default-compile) @ jwebmp-angular-render-probe ---
+[INFO] Loaded 64 auto-discovered prefixes for remote repository apache.snapshots (prefixes-apache.snapshots.txt)
+[INFO] Loaded 64 auto-discovered prefixes for remote repository apache.snapshots (prefixes-apache.snapshots.txt)
+[WARNING] ************************************************************************************************************************************************
+[WARNING] * Required filename-based automodules detected: [teavm-interop-0.13.0.jar]. Please don't publish this project to a public artifact repository! *
+[WARNING] ************************************************************************************************************************************************
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- dependency:3.11.0:build-classpath (default-cli) @ jwebmp-angular-render-probe ---
+[INFO] Wrote classpath file 'C:\Java\guicedee-wasi-experiment\angular-render\target\jvm-classpath.txt'.
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  2.232 s
+[INFO] Finished at: 2026-11-16T19:50:43+02:00
+[INFO] ------------------------------------------------------------------------
